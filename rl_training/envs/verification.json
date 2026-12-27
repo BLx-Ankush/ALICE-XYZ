@@ -1,0 +1,186 @@
+{
+  "python": "3.12.16",
+  "mujoco": "4.2.0",
+  "gymnasium": "1.4.0",
+  "stable_baselines3": "2.9.2",
+  "model_sha256": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6",
+  "physics_hz": 500,
+  "limitations": [
+    "Simulated virtual plant. Sensor acquisition latency, electrical transients and physical motor constants require measurement.",
+    "The pit timing assumes ideal 500 Hz ranges. The jaw pads and two-handle load are contact proxies.",
+    "No trained policy or hardware qualification. The neutral Stewart pose is sensitive to load."
+  ],
+  "integrity_start": {
+    "gate1": {
+      "verified": 361,
+      "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+    },
+    "gate2": {
+      "verified": 257,
+      "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+    }
+  },
+  "sb3": {
+    "AliceLocomotionBalanceEnv": {
+      "check_env": true,
+      "random_actions": 100,
+      "resets": 1,
+      "actuators": 23,
+      "robot_mass_kg": 4.451819871506744,
+      "policy_Hz": 200,
+      "tick_pattern": [
+        2,
+        3
+      ],
+      "observation": 12,
+      "actions": 6,
+      "nonfinite": 0
+    },
+    "AliceWholeBodyArmGraspEnv": {
+      "check_env": true,
+      "random_actions": 100,
+      "resets": 0,
+      "actuators": 23,
+      "robot_mass_kg": 4.451819871506744,
+      "policy_Hz": 50,
+      "tick_pattern": [
+        10
+      ],
+      "observation": 12,
+      "actions": 8,
+      "nonfinite": 0
+    },
+    "AliceStewartGazeStabilizerEnv": {
+      "check_env": true,
+      "random_actions": 100,
+      "resets": 0,
+      "actuators": 23,
+      "robot_mass_kg": 4.451819871506744,
+      "policy_Hz": 50,
+      "tick_pattern": [
+        10
+      ],
+      "observation": 12,
+      "actions": 6,
+      "nonfinite": 0
+    }
+  },
+  "actuation": {
+    "wheel_fifo_ms": 5,
+    "servo_fifo_ms": 20,
+    "rail_limits_A": [
+      14.0,
+      16.4,
+      3.0
+    ],
+    "hip_stall_Nm": 2.5742456249999996,
+    "sample_regen_W": 21.375,
+    "battery_full_regen_W": 0.0,
+    "jaw_cap_N": 10.0
+  },
+  "pit": {
+    "front": {
+      "drop_mm": 179.96227445048024,
+      "time_to_first_ray_upper_bound_ms": 2,
+      "time_to_braking_torque_upper_bound_ms": 4,
+      "wheel_torque_Nm": [
+        -0.95,
+        -0.95
+      ],
+      "axle_margin_mm": 96.71863237745572
+    },
+    "rear": {
+      "drop_mm": 179.95976717123597,
+      "time_to_first_ray_upper_bound_ms": 2,
+      "time_to_braking_torque_upper_bound_ms": 4,
+      "wheel_torque_Nm": [
+        0.95,
+        0.95
+      ],
+      "axle_margin_mm": 105.72631771583174
+    }
+  },
+  "payload": {
+    "payload_lift_m": 0.03404412177235894,
+    "pad_contacts": 4,
+    "com_error_m": -0.0016157119239425533,
+    "counterlean_rad": -0.2159871666241738,
+    "mass_kg": 0.25
+  },
+  "stewart": {
+    "neutral_diagnostic": {
+      "peak_constraint_residual_mm": 0.07852451977606457,
+      "final_pitch_rad": 0.4301997423171997,
+      "mean_tracking_error_rad": 0.43701627254486086,
+      "pelvis_pitch_swing_rad": 0.026000455720350146,
+      "active_loops": 6
+    },
+    "level": {
+      "peak_constraint_residual_mm": 0.04819692659702637,
+      "final_pitch_rad": 0.013356744311749935,
+      "mean_tracking_error_rad": 0.02888026284053922,
+      "pelvis_pitch_swing_rad": 0.02374280313961208,
+      "active_loops": 6
+    }
+  },
+  "balance": {
+    "flat": {
+      "distance_m": 1.017825542318901,
+      "peak_axle_z_m": 0.05493196460690905,
+      "simulated_s": 3.999999999999781,
+      "elapsed_s": 0.564914900023723,
+      "final_speed_m_s": 0.3587424480995818,
+      "target_m_s": 0.34,
+      "final_mean_abs_roll_rad": 2.7542963357518603e-06
+    },
+    "slope": {
+      "distance_m": 1.029965859036156,
+      "peak_axle_z_m": 0.06304235738649175,
+      "simulated_s": 3.999999999999781,
+      "elapsed_s": 0.5481373000075109,
+      "final_speed_m_s": 0.3732878855895661,
+      "target_m_s": 0.34,
+      "final_mean_abs_roll_rad": 0.02778563778847456
+    },
+    "curb": {
+      "distance_m": 0.9093254356187817,
+      "peak_axle_z_m": 0.07358491216636852,
+      "simulated_s": 3.999999999999781,
+      "elapsed_s": 0.5960491999867372,
+      "final_speed_m_s": 0.3635040650867538,
+      "target_m_s": 0.34,
+      "final_mean_abs_roll_rad": 0.034551448859274386
+    },
+    "stair": {
+      "distance_m": 0.8598898458829813,
+      "peak_axle_z_m": 0.08494541808906748,
+      "simulated_s": 3.999999999999781,
+      "elapsed_s": 0.8978388000105042,
+      "final_speed_m_s": 0.3596411001012944,
+      "target_m_s": 0.34,
+      "final_mean_abs_roll_rad": 0.0003597762771096313
+    }
+  },
+  "integrity_end": {
+    "gate1": {
+      "verified": 361,
+      "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+    },
+    "gate2": {
+      "verified": 257,
+      "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+    }
+  },
+  "source_hashes": {
+    "__init__.py": "ad3eae31849210244ddd24b64338a182b494bf878b636c45cd5b800c6e03d339",
+    "baselines.py": "158d29bd4805b884cd66a0386cce5ded3b8be9ff2dcb54c1e497c75fce5d4126",
+    "core.py": "d5f893e203cb7ad598426fca52c5197c4f8d39c3424212da700a8a138543136f",
+    "plant.py": "eef73225c5ba83cf3ac457acf838c5d06d081d4f370a7d07951493f73c5b27f7",
+    "policy_test.py": "9e7c195cbece4f980513dea76f6a4be7d23fe66db8894bdfd4463913b092ba05",
+    "tasks.py": "6104541db050dc244359c8f95ba01f135a8de38a6ce36556b796909eb6efa2a5",
+    "verify.py": "c3369d9762bb5084de93face363ba0c014f6f1857ce1f0410b98c352d653eaed"
+  },
+  "tests": 6,
+  "passed": true,
+  "failures": []
+}

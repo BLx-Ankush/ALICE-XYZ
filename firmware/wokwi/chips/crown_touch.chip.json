@@ -1,0 +1,12 @@
+{
+  "name": "ALICE crown_touch",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "SCL",
+    "SDA",
+    "PET",
+    "SCK",
+    "MOSI",
+    "DISPLAY"
+  ]
+}

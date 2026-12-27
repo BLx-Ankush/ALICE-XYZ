@@ -1,0 +1,38 @@
+{
+  "compiler": "zig.exe",
+  "flags": "-O2 -Wall -Wextra -Werror, assertions enabled",
+  "seed": 63023,
+  "ik_cases": 514,
+  "max_error_rad": 8.971678351177292e-06,
+  "reference": "cad/stewart_ik.py alphas_deg rounded to 0.001 degrees",
+  "checks": [
+    "front and rear veto at >35 mm",
+    "absent range",
+    "airborne and roll",
+    "link loss",
+    "follow with known owner, unknown or stale owner hold, corridor veto, folded command, hungry and park priority",
+    "clock rollover",
+    "signed battery integration",
+    "parking priority over fold and hungry",
+    "rest and loaded boundaries",
+    "nonfinite IMU",
+    "CAN CRC, sequence wrap and stale replay",
+    "unreachable IK",
+    "10000 bounded policy evaluations",
+    "stereo cross-correlation",
+    "pet, voice, hungry, sleep, overload",
+    "LD19 CRC and ground rejection"
+  ],
+  "passed": true,
+  "can_replay": {
+    "scope": "Host paired 4 s protocol replay, identified owner-track input fixture, no physical TWAI",
+    "ticks": 2000,
+    "upper_ticks": 400,
+    "stats": {
+      "status_ok": 360,
+      "crc_rejected": 20,
+      "stale": 28
+    },
+    "trace_sha256": "a45d214b66492a355d04a29173e58a2b9718f53e92ca07f0e747416130d4c7a3"
+  }
+}

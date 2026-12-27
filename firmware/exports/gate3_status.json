@@ -1,0 +1,138 @@
+{
+  "status": "VIRTUAL_TESTS_PASSED_WITH_HOLDS",
+  "gate3_complete": false,
+  "hardware_release": false,
+  "physical_flash": false,
+  "integrity": {
+    "gate1": {
+      "verified": 361,
+      "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+    },
+    "gate2": {
+      "verified": 257,
+      "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+    }
+  },
+  "spec_tests_passed": 18,
+  "pinouts_verified": true,
+  "automated_checks_pass": true,
+  "builds": {
+    "pelvis": true,
+    "torso": true,
+    "pelvis_wokwi": true,
+    "torso_wokwi": true
+  },
+  "wokwi": {
+    "pelvis": true,
+    "torso": true
+  },
+  "sb3": {
+    "AliceLocomotionBalanceEnv": true,
+    "AliceWholeBodyArmGraspEnv": true,
+    "AliceStewartGazeStabilizerEnv": true
+  },
+  "ik_max_rad": 8.971678351177292e-06,
+  "fold": {
+    "knees": {
+      "L": {
+        "needed_rad": -1.369710090637624,
+        "lower_limit_rad": -1.32,
+        "limited_rad": -1.32,
+        "hip_height_difference_mm": 5.715982711180402,
+        "reachable": false
+      },
+      "R": {
+        "needed_rad": -1.369710090637624,
+        "lower_limit_rad": -1.32,
+        "limited_rad": -1.32,
+        "hip_height_difference_mm": 5.715982711180402,
+        "reachable": false
+      }
+    },
+    "gate1_CAD_mm": 338.8276467299939,
+    "estimated_mm_at_limited_travel": 344.5436294411743,
+    "method": "FK at CAD fold hip angle with wheel tangent to a flat floor, unchanged upper pose. Estimate only. Lock, support and pack draw have no physical feedback in this verification."
+  },
+  "holds": [
+    "The frozen CAD fold knee delta lies outside both frozen MJCF limits. Carry lock and standby below 2 W remain unproved.",
+    "The VL53L1X build uses 20 ms ranging. Injected ranges test reaction only. Real acquisition cannot satisfy the 10 ms end-to-end target in this configuration.",
+    "Hardware actuation stays inhibited. Stand support is emulated. No zero-watt holding or power, SoC, motor and sensor calibration measurements.",
+    "The virtual CAN and mic stimuli exercise firmware decoding and synthesized channel timing. TWAI wire arbitration, four real microphones, speaker output and owner identification remain unverified.",
+    "Gate 2 physical holds remain active. No physical flashing or load tests."
+  ],
+  "report_sha256": "a83f9743613edb1f2e8f7827836fb635e5c745895973d2be146de638cbc8fb63",
+  "metrics": {
+    "pelvis": {
+      "frequency_hz": 499.9919,
+      "max_interval_us": 2079,
+      "tick_allocations": 0,
+      "latency_us": [
+        2063
+      ],
+      "logic_analyzer": {
+        "decoded_valid_commands": 1862,
+        "ping_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "cliff_to_brakes_us": [
+          2037.367,
+          2058.092
+        ],
+        "pickup_to_brakes_us": [
+          125.387,
+          131.733
+        ],
+        "kickstand_requested": true,
+        "torque_disabled": true,
+        "sha256": "519ea62aec07f23849297cf1552cdcfab5e291bb93e820ff23dcd7e485283ff8"
+      }
+    },
+    "torso": {
+      "frequency_hz": 100.0001,
+      "max_interval_us": 10013,
+      "tick_allocations": 0,
+      "latency_us": [
+        6642
+      ],
+      "logic_analyzer": {
+        "decoded_valid_commands": 1004,
+        "ping_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "fold_packets": 6,
+        "pet_antenna_wiggle": true,
+        "mic_to_positive_yaw_and_perk_packet_us": 6076.462,
+        "hungry_droop": true,
+        "hungry_amber": true,
+        "speaker_enabled_on_pet": true,
+        "dual_oled_transitions_us": [
+          2064478.45,
+          4026663.492,
+          5033244.742
+        ],
+        "dual_oled_happy": true,
+        "dual_oled_hungry": true,
+        "sha256": "e815c8702b90e52001418b4b46e9706d5eb4c5bf196164b654e5aec13b95e49e"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+version: 1
+name: ALICE pelvis safety and reflex fixtures
+author: ALICE
+steps:
+  - wait-serial: 'BOOT PELVIS OK'
+  - wait-serial: 'CLIFF BRAKE'
+  - wait-serial: 'PICKUP BRAKE'
+  - wait-serial: 'HUNGRY LIFT=0'
+  - wait-serial: 'PARK DEPLOY'
+  - wait-serial: 'PELVIS PASS'
+  - delay: 50ms

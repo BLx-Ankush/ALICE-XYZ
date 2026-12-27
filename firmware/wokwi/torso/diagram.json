@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "author": "ALICE Gate 3",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "left": 0,
+      "top": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "trace",
+      "left": 360,
+      "top": 360,
+      "attrs": {}
+    },
+    {
+      "type": "chip-ina226",
+      "id": "ina226",
+      "left": -340,
+      "top": 0,
+      "attrs": {
+        "upper": "1"
+      }
+    },
+    {
+      "type": "chip-sts_servo_bus",
+      "id": "sts_servo_bus",
+      "left": -340,
+      "top": 180,
+      "attrs": {
+        "upper": "1"
+      }
+    },
+    {
+      "type": "chip-crown_touch",
+      "id": "crown_touch",
+      "left": 350,
+      "top": 0,
+      "attrs": {
+        "upper": "1"
+      }
+    },
+    {
+      "type": "chip-can_loopback_bridge",
+      "id": "can_loopback_bridge",
+      "left": 350,
+      "top": 180,
+      "attrs": {
+        "upper": "1"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "ina226:SCL",
+      "esp:9",
+      "green",
+      []
+    ],
+    [
+      "ina226:SDA",
+      "esp:8",
+      "green",
+      []
+    ],
+    [
+      "ina226:ALERT",
+      "esp:46",
+      "green",
+      []
+    ],
+    [
+      "sts_servo_bus:RX",
+      "esp:17",
+      "blue",
+      []
+    ],
+    [
+      "sts_servo_bus:TX",
+      "esp:18",
+      "blue",
+      []
+    ],
+    [
+      "sts_servo_bus:TXEN",
+      "esp:16",
+      "blue",
+      []
+    ],
+    [
+      "crown_touch:SCL",
+      "esp:9",
+      "purple",
+      []
+    ],
+    [
+      "crown_touch:SDA",
+      "esp:8",
+      "purple",
+      []
+    ],
+    [
+      "can_loopback_bridge:TX",
+      "esp:15",
+      "orange",
+      []
+    ],
+    [
+      "can_loopback_bridge:MIC",
+      "esp:21",
+      "orange",
+      []
+    ],
+    [
+      "crown_touch:PET",
+      "trace:D0",
+      "gray",
+      []
+    ],
+    [
+      "esp:21",
+      "trace:D1",
+      "gray",
+      []
+    ],
+    [
+      "can_loopback_bridge:HUNGRY",
+      "trace:D2",
+      "gray",
+      []
+    ],
+    [
+      "can_loopback_bridge:FOLD",
+      "trace:D3",
+      "gray",
+      []
+    ],
+    [
+      "crown_touch:DISPLAY",
+      "trace:D4",
+      "gray",
+      []
+    ],
+    [
+      "esp:17",
+      "trace:D5",
+      "gray",
+      []
+    ],
+    [
+      "esp:2",
+      "trace:D6",
+      "gray",
+      []
+    ],
+    [
+      "esp:1",
+      "trace:D7",
+      "gray",
+      []
+    ],
+    [
+      "can_loopback_bridge:HUNGRY",
+      "esp:47",
+      "orange",
+      []
+    ],
+    [
+      "can_loopback_bridge:FOLD",
+      "esp:48",
+      "orange",
+      []
+    ],
+    [
+      "crown_touch:SCK",
+      "esp:36",
+      "purple",
+      []
+    ],
+    [
+      "crown_touch:MOSI",
+      "esp:35",
+      "purple",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

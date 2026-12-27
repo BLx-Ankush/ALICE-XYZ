@@ -1,0 +1,21 @@
+[wokwi]
+version = 1
+firmware = "../../../.cache/platformio/build/torso_wokwi/firmware.bin"
+elf = "../../../.cache/platformio/build/torso_wokwi/firmware.elf"
+
+[[chip]]
+name = "ina226"
+binary = "../chips/ina226.chip.wasm"
+
+[[chip]]
+name = "sts_servo_bus"
+binary = "../chips/sts_servo_bus.chip.wasm"
+
+[[chip]]
+name = "crown_touch"
+binary = "../chips/crown_touch.chip.wasm"
+
+[[chip]]
+name = "can_loopback_bridge"
+binary = "../chips/can_loopback_bridge.chip.wasm"
+

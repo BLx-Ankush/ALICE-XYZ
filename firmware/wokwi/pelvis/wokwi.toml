@@ -1,0 +1,21 @@
+[wokwi]
+version = 1
+firmware = "../../../.cache/platformio/build/pelvis_wokwi/firmware.bin"
+elf = "../../../.cache/platformio/build/pelvis_wokwi/firmware.elf"
+
+[[chip]]
+name = "ina226"
+binary = "../chips/ina226.chip.wasm"
+
+[[chip]]
+name = "sts_servo_bus"
+binary = "../chips/sts_servo_bus.chip.wasm"
+
+[[chip]]
+name = "tof_cliff"
+binary = "../chips/tof_cliff.chip.wasm"
+
+[[chip]]
+name = "icm42688"
+binary = "../chips/icm42688.chip.wasm"
+

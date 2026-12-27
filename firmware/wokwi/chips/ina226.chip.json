@@ -1,0 +1,9 @@
+{
+  "name": "ALICE ina226",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "SCL",
+    "SDA",
+    "ALERT"
+  ]
+}

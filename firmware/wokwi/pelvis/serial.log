@@ -1,0 +1,43 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261220-g774b7bd9
+Starting simulation...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x370
+load:0x403c9700,len:0x900
+load:0x403cc700,len:0x2364
+entry 0x403c98ac
+PROBE=1
+ICM=47
+INA=1
+TOF 30=1
+TOF 31=1
+TOF 32=1
+TOF 33=1
+STS 1=1
+STS 2=1
+STS 3=1
+STS 4=1
+STS 5=1
+BOOT PELVIS OK
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "BOOT PELVIS OK"
+SAMPLE_TO_BRAKE=1381
+CLIFF BRAKE
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "CLIFF BRAKE"
+ us=2063
+PICKUP BRAKE
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "PICKUP BRAKE"
+HUNGRY LIFT=0
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "HUNGRY LIFT=0"
+PARK DEPLOY
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "PARK DEPLOY"
+ALLOCATIONS=0
+TICKS=1828 ELAPSED_US=3656059 MAX_US=2079 MISSED=0
+PELVIS PASS
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "PELVIS PASS"
+[ALICE pelvis safety and reflex fixtures] delay 50ms
+[ALICE pelvis safety and reflex fixtures] Scenario completed successfully
+VCD file written to: D:\MODELS STORAGE\ALICE\.cache\woktest\pelvis.vcd

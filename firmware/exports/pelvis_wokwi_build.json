@@ -1,0 +1,11 @@
+{
+  "exit": 0,
+  "warnings": 0,
+  "errors": 0,
+  "platformio_core": "D:\\.platformio",
+  "sha256": {
+    "firmware.bin": "b94d1217c85e532bb4bbc9c65c7490d7f47e2073cb5c2e632df4f26e97ac503a",
+    "firmware.elf": "d5e1fce8162f2452ed11f19afb3cc2d82bada88dcf48c7a85712f6da212c7d8e"
+  },
+  "pass": true
+}

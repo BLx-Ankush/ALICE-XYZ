@@ -1,0 +1,12 @@
+version: 1
+name: ALICE torso safety and reflex fixtures
+author: ALICE
+steps:
+  - wait-serial: 'BOOT TORSO OK'
+  - wait-serial: 'LOAD SOFT STOP'
+  - wait-serial: 'PET HAPPY'
+  - wait-serial: 'MIC TURN'
+  - wait-serial: 'HUNGRY AMBER'
+  - wait-serial: 'FOLD TARGET'
+  - wait-serial: 'TORSO PASS'
+  - delay: 50ms

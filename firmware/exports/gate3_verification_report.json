@@ -1,0 +1,653 @@
+{
+  "scope": "Virtual only. Bare-board outputs inhibited. No physical measurements.",
+  "integrity": {
+    "gate1": {
+      "verified": 361,
+      "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+    },
+    "gate2": {
+      "verified": 257,
+      "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+    }
+  },
+  "pinout_check": {
+    "pelvis": {
+      "CAN_TX": 4,
+      "CAN_RX": 5,
+      "WHEEL_L_PWM": 6,
+      "WHEEL_L_DIR": 7,
+      "WHEEL_L_BRAKE": 15,
+      "STS_TXEN": 16,
+      "STS_TX": 17,
+      "STS_RX": 18,
+      "SDA": 8,
+      "USB_DM_SOC": 19,
+      "USB_DP_SOC": 20,
+      "VBAT_ADC": 3,
+      "IBAT_ALERT_N": 46,
+      "SCL": 9,
+      "CS": 10,
+      "MOSI": 11,
+      "SCK": 12,
+      "MISO": 13,
+      "INT1": 14,
+      "XSHUT_FL": 21,
+      "XSHUT_FR": 47,
+      "XSHUT_RL": 48,
+      "XSHUT_RR": 45,
+      "BOOT0": 0,
+      "USB_PRESENT": 35,
+      "WHEEL_L_ENC_A": 38,
+      "WHEEL_L_ENC_B": 39,
+      "WHEEL_R_PWM": 40,
+      "WHEEL_R_DIR": 41,
+      "WHEEL_R_BRAKE": 42,
+      "U0RXD": 44,
+      "U0TXD": 43,
+      "WHEEL_R_ENC_B": 2,
+      "WHEEL_R_ENC_A": 1
+    },
+    "torso": {
+      "CAN_TX": 4,
+      "CAN_RX": 5,
+      "LIDAR_PWM": 7,
+      "LIDAR_RX": 15,
+      "STS_TXEN": 16,
+      "STS_TX": 17,
+      "STS_RX": 18,
+      "SDA": 8,
+      "USB_DM_SOC": 19,
+      "USB_DP_SOC": 20,
+      "IBAT_ALERT_N": 46,
+      "SCL": 9,
+      "MIC_WS": 11,
+      "MIC_SCK": 12,
+      "MIC_SD_FR": 13,
+      "MIC_SD_LR": 14,
+      "BOOT0": 0,
+      "SPI_MOSI": 35,
+      "SPI_SCK": 36,
+      "SPK_BCLK": 40,
+      "SPK_LRCK": 41,
+      "SPK_DIN": 42,
+      "U0RXD": 44,
+      "U0TXD": 43,
+      "SPK_SD_EN": 2,
+      "LED_IN": 1
+    },
+    "neck": [
+      "+6V0_ANT",
+      "GND",
+      "SPI_SCK",
+      "SPI_MOSI",
+      "+3V3_HEAD",
+      "SDA",
+      "SCL",
+      "STS_DATA"
+    ],
+    "crown": [
+      "+3V3_HEAD",
+      "GND",
+      "SDA",
+      "SCL",
+      "TOUCH_N"
+    ],
+    "passed": true,
+    "scope": "BOM nets, WROOM pad map and source constants. Peripheral functionality requires separate tests."
+  },
+  "spec_tests_passed": 18,
+  "source_sha256": {
+    "firmware/shared_protocol/allocation_audit.h": "e5e9716604cd5342dc3f7123813496a29ac24df3134914605aa49f935c5bfd78",
+    "firmware/shared_protocol/io.h": "44fc53ef011bbbacab122562b89f4e0622d9a43afca15fadf4c7865aa5dd3654",
+    "firmware/shared_protocol/locomotion_policy_runner.h": "2ddc34065e0e13b68f137a2f2fb7f2cf0f00b00cab1189ef23f2c8bf43c40a1a",
+    "firmware/shared_protocol/policy_weights_loco.h": "fe209f800f730f53913a7493523669e74a6e8dc262f96aaaf025d390ebe28d46",
+    "firmware/shared_protocol/protocol.h": "9cffe19271a466e10b97216629a2ff849f179f5a0222e74d678d8464ed045057",
+    "firmware/shared_protocol/reflex.h": "655c2e98ab336d40a17ceb415e88b30ea05b5498e3b65508c1da7f6fa25fb483",
+    "firmware/shared_protocol/stewart_ik.h": "d69583e876b2dd9b68cf9351631d4a0a0f19015e88e0a0d7e03fd9caa6faeb6e",
+    "firmware/shared_protocol/upper_policy_runner.h": "3ac772aa9ce89bdbe6e65e757303a912c36d2b87862f78cb9110838a2d89da6b",
+    "firmware/pelvis_spine_fw/platformio.ini": "1076df6f61b8d712f169fa07ebcbb3c8915467b3f9a378cb42fe7a7abdb5de2d",
+    "firmware/pelvis_spine_fw/src/main.cpp": "d31c591b1c08bd53f0bd25e842e53308d9de453af3109130cdbc3841f53c213d",
+    "firmware/torso_spine_fw/platformio.ini": "f88b52960d72ef569d99e09f29ef4f8a50a72b6fd50ee3858af9ec678e18d606",
+    "firmware/torso_spine_fw/src/main.cpp": "7a2e45e51a7fbb83b59ae7f59a41b79ccdd1fbec05d0d5ea2b8ac8c09a9674f7",
+    "firmware/torso_spine_fw/src/media.h": "613d19b2f1fd1dce340cd28bdfc0e9ac1ac8bbe1d654ea1fae95a0abe7b6cd12",
+    "firmware/tests/native.cpp": "e80b20e041420da8a58d664c88340f0664b521ea9f6f8eadb1ddc1bf3dfd3a7b",
+    "firmware/tests/paired.cpp": "bd8ef780b47ee04fc08f7655e97ccc295b70e369be7be7b2960f6141975e88f3",
+    "firmware/tests/pin_contract.py": "a80734ba3e09155cb6ffe1434d2fff774dcdaf9c28a679b64befb431433d9549",
+    "firmware/tests/verify_native.py": "61bfcc22ad6dbe905438ef76088cb5b6e1560d9d1c6ed94502f6b4be4af1d689",
+    "firmware/build.py": "2a2b3b720d7d701bf86a1ac7f8fdbb8077dd09f001420ef5691cc34330602396",
+    "firmware/verify_gate3.py": "64d5bd887f239b3367b1433ec113dd5afd72eefacba180c751e16d0a5b8c43eb",
+    "firmware/wokwi/verify.py": "04a346885aae97df1b0847b5606260d34ba61998c18f9ace32b3d9758007038d",
+    "firmware/wokwi/trace.py": "c513b7546f9fd908257b62bff907322f05d8e86f5b145de8c37887830a1bbc3e"
+  },
+  "builds": {
+    "pelvis": {
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "platformio_core": "D:\\.platformio",
+      "sha256": {
+        "firmware.bin": "551650ca28eafe51b530875c9bad411d0d95caf5ad3f620def61fb885428f059",
+        "firmware.elf": "b8beb9697402e612d8bac7248b2b6c62ada360b2cfbde676d744e48eac2be149"
+      },
+      "pass": true
+    },
+    "torso": {
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "platformio_core": "D:\\.platformio",
+      "sha256": {
+        "firmware.bin": "28713ede093001a6322306c9b713de6fbadfef6dbe913127d275dea1a41db53f",
+        "firmware.elf": "803cfc3f7e8197abe7c5fcb2b64dad641790b7aada6b669e87010e4b8a417dd8"
+      },
+      "pass": true
+    },
+    "pelvis_wokwi": {
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "platformio_core": "D:\\.platformio",
+      "sha256": {
+        "firmware.bin": "b94d1217c85e532bb4bbc9c65c7490d7f47e2073cb5c2e632df4f26e97ac503a",
+        "firmware.elf": "d5e1fce8162f2452ed11f19afb3cc2d82bada88dcf48c7a85712f6da212c7d8e"
+      },
+      "pass": true
+    },
+    "torso_wokwi": {
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "platformio_core": "D:\\.platformio",
+      "sha256": {
+        "firmware.bin": "30c76619b839161e976a38aa6ba446e1e3e91e47fb827e1efc8786a12060e9af",
+        "firmware.elf": "0732a2d694fb5bdd1fa02316a6a6538b56e1e17d9c9314a9cc267eb9aab1189f"
+      },
+      "pass": true
+    }
+  },
+  "native": {
+    "compiler": "zig.exe",
+    "flags": "-O2 -Wall -Wextra -Werror, assertions enabled",
+    "seed": 63023,
+    "ik_cases": 514,
+    "max_error_rad": 8.971678351177292e-06,
+    "reference": "cad/stewart_ik.py alphas_deg rounded to 0.001 degrees",
+    "checks": [
+      "front and rear veto at >35 mm",
+      "absent range",
+      "airborne and roll",
+      "link loss",
+      "follow with known owner, unknown or stale owner hold, corridor veto, folded command, hungry and park priority",
+      "clock rollover",
+      "signed battery integration",
+      "parking priority over fold and hungry",
+      "rest and loaded boundaries",
+      "nonfinite IMU",
+      "CAN CRC, sequence wrap and stale replay",
+      "unreachable IK",
+      "10000 bounded policy evaluations",
+      "stereo cross-correlation",
+      "pet, voice, hungry, sleep, overload",
+      "LD19 CRC and ground rejection"
+    ],
+    "passed": true,
+    "can_replay": {
+      "scope": "Host paired 4 s protocol replay, identified owner-track input fixture, no physical TWAI",
+      "ticks": 2000,
+      "upper_ticks": 400,
+      "stats": {
+        "status_ok": 360,
+        "crc_rejected": 20,
+        "stale": 28
+      },
+      "trace_sha256": "a45d214b66492a355d04a29173e58a2b9718f53e92ca07f0e747416130d4c7a3"
+    }
+  },
+  "wokwi": {
+    "pelvis": {
+      "cli_exit": 0,
+      "serial_markers": [
+        "BOOT PELVIS OK",
+        "CLIFF BRAKE",
+        "PICKUP BRAKE",
+        "HUNGRY LIFT=0",
+        "PARK DEPLOY",
+        "PELVIS PASS"
+      ],
+      "latency_us": [
+        2063
+      ],
+      "virtual_pass": true,
+      "vcd_saved": true,
+      "logic_analyzer": {
+        "decoded_valid_commands": 1862,
+        "ping_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "cliff_to_brakes_us": [
+          2037.367,
+          2058.092
+        ],
+        "pickup_to_brakes_us": [
+          125.387,
+          131.733
+        ],
+        "kickstand_requested": true,
+        "torque_disabled": true,
+        "sha256": "519ea62aec07f23849297cf1552cdcfab5e291bb93e820ff23dcd7e485283ff8"
+      },
+      "sha256": {
+        ".cache/platformio/build/pelvis_wokwi/firmware.bin": "b94d1217c85e532bb4bbc9c65c7490d7f47e2073cb5c2e632df4f26e97ac503a",
+        ".cache/platformio/build/pelvis_wokwi/firmware.elf": "d5e1fce8162f2452ed11f19afb3cc2d82bada88dcf48c7a85712f6da212c7d8e",
+        "firmware/wokwi/pelvis/diagram.json": "86a4f218816ad051cb6a6faf9104605793061b257aa84b1271bc76e551fb71d7",
+        "firmware/wokwi/pelvis/wokwi.toml": "d443bd2bc56e2883d5270e2e2bdf05203eaee6670376519bfe36ec25326bd2db",
+        "firmware/wokwi/pelvis/scenario.yaml": "e5845057d97796402c0fd1bbc353e9ce662f1a9d3d5972c97de8c3109df78ac9",
+        "firmware/wokwi/chips/ina226.chip.c": "e5e6e53329442f56a989ebd8d3b7bb0e85c50b2bccefbe7181c67ebd062392d1",
+        "firmware/wokwi/chips/ina226.chip.json": "e63d19eaec0b8533e8b7953a0ec30064f9cd92d8ed140101dc83f6ac317f1f44",
+        "firmware/wokwi/chips/ina226.chip.wasm": "4fc8075f64f912ac9a1dbc0609aa0484d093200f51575a67c80126e1ebbcbbdd",
+        "firmware/wokwi/chips/sts_servo_bus.chip.c": "04c7b16528f78111324e67893b316fbf1e45591b02c3ed28e38b1d987dc7a9bd",
+        "firmware/wokwi/chips/sts_servo_bus.chip.json": "879cab269fe75e195e5c8a896c995701474e7aaff7c349e8b61d32cd4d17a0c3",
+        "firmware/wokwi/chips/sts_servo_bus.chip.wasm": "4711653ae1c1f7d19023eef246525d5b6e9ee767b15051c114a2d5167fa212fd",
+        "firmware/wokwi/chips/tof_cliff.chip.c": "4c801abc14919926d7dfe29d9a79a22b741ae6b41d8f417d50217a86a88649e2",
+        "firmware/wokwi/chips/tof_cliff.chip.json": "ba87120f5d255f44398f88e8a2bef72c9afe7f265230032e6b2d63d7ee13c1ac",
+        "firmware/wokwi/chips/tof_cliff.chip.wasm": "6df4f858db9c906cb3f15abbe9c0d73c9a6e5900db404fc1789ee33b093532e7",
+        "firmware/wokwi/chips/icm42688.chip.c": "6827f2ebbc263ea7ea08a47052870f66695ae959a9ae7bc6c8986da8321713d0",
+        "firmware/wokwi/chips/icm42688.chip.json": "47307380c01769a41b5d66bf6f6a9f143bd63f8cca76c5f48c9f80a555bafd99",
+        "firmware/wokwi/chips/icm42688.chip.wasm": "7d9ca4e0836ceb59d2f5b54ccc2ce49b93ce1c980d04e7e613b48cd0f51466aa"
+      },
+      "serial_sha256": "dda8842fef554e9f3369df02dc5d5b88e45e338425666874117ed6760f0adddc",
+      "ticks": 1828,
+      "elapsed_us": 3656059,
+      "max_interval_us": 2079,
+      "frequency_hz": 499.9919,
+      "missed": 0,
+      "probe": true,
+      "tick_allocations": 0,
+      "average_rate_within_1pct": true,
+      "nominal_period_us": 2000,
+      "within_two_periods": true,
+      "accepted": true
+    },
+    "torso": {
+      "cli_exit": 0,
+      "serial_markers": [
+        "BOOT TORSO OK",
+        "LOAD SOFT STOP",
+        "PET HAPPY",
+        "MIC TURN",
+        "HUNGRY AMBER",
+        "FOLD TARGET",
+        "TORSO PASS"
+      ],
+      "latency_us": [
+        6642
+      ],
+      "virtual_pass": true,
+      "vcd_saved": true,
+      "logic_analyzer": {
+        "decoded_valid_commands": 1004,
+        "ping_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "fold_packets": 6,
+        "pet_antenna_wiggle": true,
+        "mic_to_positive_yaw_and_perk_packet_us": 6076.462,
+        "hungry_droop": true,
+        "hungry_amber": true,
+        "speaker_enabled_on_pet": true,
+        "dual_oled_transitions_us": [
+          2064478.45,
+          4026663.492,
+          5033244.742
+        ],
+        "dual_oled_happy": true,
+        "dual_oled_hungry": true,
+        "sha256": "e815c8702b90e52001418b4b46e9706d5eb4c5bf196164b654e5aec13b95e49e"
+      },
+      "sha256": {
+        ".cache/platformio/build/torso_wokwi/firmware.bin": "30c76619b839161e976a38aa6ba446e1e3e91e47fb827e1efc8786a12060e9af",
+        ".cache/platformio/build/torso_wokwi/firmware.elf": "0732a2d694fb5bdd1fa02316a6a6538b56e1e17d9c9314a9cc267eb9aab1189f",
+        "firmware/wokwi/torso/diagram.json": "6889112f9b5b4f0de0f491a944fe9818b9c82d582145701ffce6acc0d1eba0d6",
+        "firmware/wokwi/torso/wokwi.toml": "eb07f3b22ae427d61a73eac5d750858164b3f4bbcf2b57f6e9876f0a85463a72",
+        "firmware/wokwi/torso/scenario.yaml": "e0107e9aae5529b37b936dff5ca977820b4d00c30a83c1458cd92bb5f089fc8c",
+        "firmware/wokwi/chips/ina226.chip.c": "e5e6e53329442f56a989ebd8d3b7bb0e85c50b2bccefbe7181c67ebd062392d1",
+        "firmware/wokwi/chips/ina226.chip.json": "e63d19eaec0b8533e8b7953a0ec30064f9cd92d8ed140101dc83f6ac317f1f44",
+        "firmware/wokwi/chips/ina226.chip.wasm": "4fc8075f64f912ac9a1dbc0609aa0484d093200f51575a67c80126e1ebbcbbdd",
+        "firmware/wokwi/chips/sts_servo_bus.chip.c": "04c7b16528f78111324e67893b316fbf1e45591b02c3ed28e38b1d987dc7a9bd",
+        "firmware/wokwi/chips/sts_servo_bus.chip.json": "879cab269fe75e195e5c8a896c995701474e7aaff7c349e8b61d32cd4d17a0c3",
+        "firmware/wokwi/chips/sts_servo_bus.chip.wasm": "4711653ae1c1f7d19023eef246525d5b6e9ee767b15051c114a2d5167fa212fd",
+        "firmware/wokwi/chips/crown_touch.chip.c": "f424af9f43146925c75a57139e0188ca19d043347d1a17bc68c7c2bc8c23e005",
+        "firmware/wokwi/chips/crown_touch.chip.json": "cdbb72c35fc0422b817647af98b5e709ba41da499cd4ebc34105baeb4b8612ca",
+        "firmware/wokwi/chips/crown_touch.chip.wasm": "a8f1c65cf280fa25e34ed058d9d6184f0554c3be9c463c1528da8dff824dded1",
+        "firmware/wokwi/chips/can_loopback_bridge.chip.c": "f002eee23829682a979aa6967fbce8a6344f27174da2acf2db0ac3e0cb92f4f5",
+        "firmware/wokwi/chips/can_loopback_bridge.chip.json": "5773606b93f6ae28ea28e7b514b15e014c6c56fa444ce3f347d0f4f517c32d80",
+        "firmware/wokwi/chips/can_loopback_bridge.chip.wasm": "d82fd58da85728c991f0958e675c67362c4111f1d8010d7e2b1af8592f61fbc6"
+      },
+      "serial_sha256": "ecd084fb9d23c84f2204b78a87ba8803634529bb11da2d323a45f105b95efac6",
+      "ticks": 488,
+      "elapsed_us": 4879996,
+      "max_interval_us": 10013,
+      "frequency_hz": 100.0001,
+      "missed": null,
+      "probe": true,
+      "tick_allocations": 0,
+      "average_rate_within_1pct": true,
+      "nominal_period_us": 10000,
+      "load_stop": true,
+      "accepted": true
+    }
+  },
+  "fold": {
+    "knees": {
+      "L": {
+        "needed_rad": -1.369710090637624,
+        "lower_limit_rad": -1.32,
+        "limited_rad": -1.32,
+        "hip_height_difference_mm": 5.715982711180402,
+        "reachable": false
+      },
+      "R": {
+        "needed_rad": -1.369710090637624,
+        "lower_limit_rad": -1.32,
+        "limited_rad": -1.32,
+        "hip_height_difference_mm": 5.715982711180402,
+        "reachable": false
+      }
+    },
+    "gate1_CAD_mm": 338.8276467299939,
+    "estimated_mm_at_limited_travel": 344.5436294411743,
+    "method": "FK at CAD fold hip angle with wheel tangent to a flat floor, unchanged upper pose. Estimate only. Lock, support and pack draw have no physical feedback in this verification."
+  },
+  "sim": {
+    "python": "3.12.16",
+    "mujoco": "4.2.0",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "model_sha256": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6",
+    "physics_hz": 500,
+    "limitations": [
+      "Simulated virtual plant. Sensor acquisition latency, electrical transients and physical motor constants require measurement.",
+      "The pit timing assumes ideal 500 Hz ranges. The jaw pads and two-handle load are contact proxies.",
+      "No trained policy or hardware qualification. The neutral Stewart pose is sensitive to load."
+    ],
+    "integrity_start": {
+      "gate1": {
+        "verified": 361,
+        "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+      },
+      "gate2": {
+        "verified": 257,
+        "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+      }
+    },
+    "sb3": {
+      "AliceLocomotionBalanceEnv": {
+        "check_env": true,
+        "random_actions": 100,
+        "resets": 1,
+        "actuators": 23,
+        "robot_mass_kg": 4.451819871506744,
+        "policy_Hz": 200,
+        "tick_pattern": [
+          2,
+          3
+        ],
+        "observation": 12,
+        "actions": 6,
+        "nonfinite": 0
+      },
+      "AliceWholeBodyArmGraspEnv": {
+        "check_env": true,
+        "random_actions": 100,
+        "resets": 0,
+        "actuators": 23,
+        "robot_mass_kg": 4.451819871506744,
+        "policy_Hz": 50,
+        "tick_pattern": [
+          10
+        ],
+        "observation": 12,
+        "actions": 8,
+        "nonfinite": 0
+      },
+      "AliceStewartGazeStabilizerEnv": {
+        "check_env": true,
+        "random_actions": 100,
+        "resets": 0,
+        "actuators": 23,
+        "robot_mass_kg": 4.451819871506744,
+        "policy_Hz": 50,
+        "tick_pattern": [
+          10
+        ],
+        "observation": 12,
+        "actions": 6,
+        "nonfinite": 0
+      }
+    },
+    "actuation": {
+      "wheel_fifo_ms": 5,
+      "servo_fifo_ms": 20,
+      "rail_limits_A": [
+        14.0,
+        16.4,
+        3.0
+      ],
+      "hip_stall_Nm": 2.5742456249999996,
+      "sample_regen_W": 21.375,
+      "battery_full_regen_W": 0.0,
+      "jaw_cap_N": 10.0
+    },
+    "pit": {
+      "front": {
+        "drop_mm": 179.96227445048024,
+        "time_to_first_ray_upper_bound_ms": 2,
+        "time_to_braking_torque_upper_bound_ms": 4,
+        "wheel_torque_Nm": [
+          -0.95,
+          -0.95
+        ],
+        "axle_margin_mm": 96.71863237745572
+      },
+      "rear": {
+        "drop_mm": 179.95976717123597,
+        "time_to_first_ray_upper_bound_ms": 2,
+        "time_to_braking_torque_upper_bound_ms": 4,
+        "wheel_torque_Nm": [
+          0.95,
+          0.95
+        ],
+        "axle_margin_mm": 105.72631771583174
+      }
+    },
+    "payload": {
+      "payload_lift_m": 0.03404412177235894,
+      "pad_contacts": 4,
+      "com_error_m": -0.0016157119239425533,
+      "counterlean_rad": -0.2159871666241738,
+      "mass_kg": 0.25
+    },
+    "stewart": {
+      "neutral_diagnostic": {
+        "peak_constraint_residual_mm": 0.07852451977606457,
+        "final_pitch_rad": 0.4301997423171997,
+        "mean_tracking_error_rad": 0.43701627254486086,
+        "pelvis_pitch_swing_rad": 0.026000455720350146,
+        "active_loops": 6
+      },
+      "level": {
+        "peak_constraint_residual_mm": 0.04819692659702637,
+        "final_pitch_rad": 0.013356744311749935,
+        "mean_tracking_error_rad": 0.02888026284053922,
+        "pelvis_pitch_swing_rad": 0.02374280313961208,
+        "active_loops": 6
+      }
+    },
+    "balance": {
+      "flat": {
+        "distance_m": 1.017825542318901,
+        "peak_axle_z_m": 0.05493196460690905,
+        "simulated_s": 3.999999999999781,
+        "elapsed_s": 0.564914900023723,
+        "final_speed_m_s": 0.3587424480995818,
+        "target_m_s": 0.34,
+        "final_mean_abs_roll_rad": 2.7542963357518603e-06
+      },
+      "slope": {
+        "distance_m": 1.029965859036156,
+        "peak_axle_z_m": 0.06304235738649175,
+        "simulated_s": 3.999999999999781,
+        "elapsed_s": 0.5481373000075109,
+        "final_speed_m_s": 0.3732878855895661,
+        "target_m_s": 0.34,
+        "final_mean_abs_roll_rad": 0.02778563778847456
+      },
+      "curb": {
+        "distance_m": 0.9093254356187817,
+        "peak_axle_z_m": 0.07358491216636852,
+        "simulated_s": 3.999999999999781,
+        "elapsed_s": 0.5960491999867372,
+        "final_speed_m_s": 0.3635040650867538,
+        "target_m_s": 0.34,
+        "final_mean_abs_roll_rad": 0.034551448859274386
+      },
+      "stair": {
+        "distance_m": 0.8598898458829813,
+        "peak_axle_z_m": 0.08494541808906748,
+        "simulated_s": 3.999999999999781,
+        "elapsed_s": 0.8978388000105042,
+        "final_speed_m_s": 0.3596411001012944,
+        "target_m_s": 0.34,
+        "final_mean_abs_roll_rad": 0.0003597762771096313
+      }
+    },
+    "integrity_end": {
+      "gate1": {
+        "verified": 361,
+        "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+      },
+      "gate2": {
+        "verified": 257,
+        "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
+      }
+    },
+    "source_hashes": {
+      "__init__.py": "ad3eae31849210244ddd24b64338a182b494bf878b636c45cd5b800c6e03d339",
+      "baselines.py": "158d29bd4805b884cd66a0386cce5ded3b8be9ff2dcb54c1e497c75fce5d4126",
+      "core.py": "d5f893e203cb7ad598426fca52c5197c4f8d39c3424212da700a8a138543136f",
+      "plant.py": "eef73225c5ba83cf3ac457acf838c5d06d081d4f370a7d07951493f73c5b27f7",
+      "policy_test.py": "9e7c195cbece4f980513dea76f6a4be7d23fe66db8894bdfd4463913b092ba05",
+      "tasks.py": "6104541db050dc244359c8f95ba01f135a8de38a6ce36556b796909eb6efa2a5",
+      "verify.py": "c3369d9762bb5084de93face363ba0c014f6f1857ce1f0410b98c352d653eaed"
+    },
+    "tests": 6,
+    "passed": true,
+    "failures": []
+  },
+  "host_policies": {
+    "passed": true,
+    "input_sha256": {
+      "firmware/shared_protocol/locomotion_policy_runner.h": "2ddc34065e0e13b68f137a2f2fb7f2cf0f00b00cab1189ef23f2c8bf43c40a1a",
+      "firmware/shared_protocol/policy_weights_loco.h": "fe209f800f730f53913a7493523669e74a6e8dc262f96aaaf025d390ebe28d46",
+      "firmware/shared_protocol/protocol.h": "9cffe19271a466e10b97216629a2ff849f179f5a0222e74d678d8464ed045057",
+      "firmware/shared_protocol/upper_policy_runner.h": "3ac772aa9ce89bdbe6e65e757303a912c36d2b87862f78cb9110838a2d89da6b",
+      "firmware/shared_protocol/stewart_ik.h": "d69583e876b2dd9b68cf9351631d4a0a0f19015e88e0a0d7e03fd9caa6faeb6e",
+      "rl_training/envs/policy_bridge.cpp": "d1f2f1ce5a1d5e519a0c10b4ed4fe8f593a07413cdce5ffd825b0a6878070733",
+      "rl_training/envs/policy_test.py": "9e7c195cbece4f980513dea76f6a4be7d23fe66db8894bdfd4463913b092ba05",
+      "rl_training/alice_23dof.xml": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6"
+    },
+    "cases": {
+      "ik": {
+        "ok": true,
+        "max_abs_rad": 4.6099589638692873e-07,
+        "poses": 256
+      },
+      "gaze": {
+        "ok": true,
+        "elapsed_s": 1.0,
+        "final_pitch_rad": 0.003949184436351061,
+        "mean_error_final_400ms_rad": 0.033738211495801806,
+        "peak_error_rad": 0.08472788333892822,
+        "heave_prior_mm": -4.0
+      },
+      "arms": {
+        "ok": true,
+        "elapsed_s": 1.0,
+        "max_abs_action": 0.9047238230705261,
+        "scope": "Bounded 8-channel output and finite rollout only",
+        "payload_contact_count_final": 0
+      },
+      "flat": {
+        "ok": true,
+        "distance_m": 1.1030768665176887,
+        "peak_axle_z_m": 0.05493196460690905,
+        "elapsed_s": 4.0,
+        "pitch_rad": 0.02343333140015602,
+        "roll_rad": -3.3682833873172058e-06,
+        "velocity_m_s": 0.3998892903327942,
+        "command_m_s": 0.3400000035762787,
+        "brake": false
+      },
+      "slope": {
+        "ok": true,
+        "distance_m": 1.151391221472533,
+        "peak_axle_z_m": 0.06297599877706607,
+        "elapsed_s": 4.0,
+        "pitch_rad": 0.020117079839110374,
+        "roll_rad": 0.029843870550394058,
+        "velocity_m_s": 0.43266695737838745,
+        "command_m_s": 0.3400000035762787,
+        "brake": false
+      },
+      "curb": {
+        "ok": true,
+        "distance_m": 1.0425519679532387,
+        "peak_axle_z_m": 0.07351260612845335,
+        "elapsed_s": 4.0,
+        "pitch_rad": 0.01942863129079342,
+        "roll_rad": -0.00023623810557182878,
+        "velocity_m_s": 0.4428183436393738,
+        "command_m_s": 0.3400000035762787,
+        "brake": false
+      },
+      "stair": {
+        "ok": true,
+        "distance_m": 0.9700940571204167,
+        "peak_axle_z_m": 0.09089704507715482,
+        "elapsed_s": 4.0,
+        "pitch_rad": 0.06916794925928116,
+        "roll_rad": -0.0004628562892321497,
+        "velocity_m_s": 0.23412179946899414,
+        "command_m_s": 0.3400000035762787,
+        "brake": false
+      }
+    },
+    "scope": "Host-compiled C++ policies and CAD IK. Virtual nominal 12.8 V plant. No hardware."
+  },
+  "holds": [
+    "The frozen CAD fold knee delta lies outside both frozen MJCF limits. Carry lock and standby below 2 W remain unproved.",
+    "The VL53L1X build uses 20 ms ranging. Injected ranges test reaction only. Real acquisition cannot satisfy the 10 ms end-to-end target in this configuration.",
+    "Hardware actuation stays inhibited. Stand support is emulated. No zero-watt holding or power, SoC, motor and sensor calibration measurements.",
+    "The virtual CAN and mic stimuli exercise firmware decoding and synthesized channel timing. TWAI wire arbitration, four real microphones, speaker output and owner identification remain unverified.",
+    "Gate 2 physical holds remain active. No physical flashing or load tests."
+  ]
+}

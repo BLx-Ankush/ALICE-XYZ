@@ -1,0 +1,11 @@
+{
+  "name": "ALICE icm42688",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "SCK",
+    "MISO",
+    "MOSI",
+    "CS",
+    "FALL"
+  ]
+}

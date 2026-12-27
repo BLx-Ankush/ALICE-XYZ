@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "author": "ALICE Gate 3",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "left": 0,
+      "top": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "trace",
+      "left": 360,
+      "top": 360,
+      "attrs": {}
+    },
+    {
+      "type": "chip-ina226",
+      "id": "ina226",
+      "left": -340,
+      "top": 0,
+      "attrs": {
+        "upper": "0"
+      }
+    },
+    {
+      "type": "chip-sts_servo_bus",
+      "id": "sts_servo_bus",
+      "left": -340,
+      "top": 180,
+      "attrs": {
+        "upper": "0"
+      }
+    },
+    {
+      "type": "chip-tof_cliff",
+      "id": "tof_cliff",
+      "left": 350,
+      "top": 0,
+      "attrs": {
+        "upper": "0"
+      }
+    },
+    {
+      "type": "chip-icm42688",
+      "id": "icm42688",
+      "left": 350,
+      "top": 180,
+      "attrs": {
+        "upper": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "ina226:SCL",
+      "esp:9",
+      "green",
+      []
+    ],
+    [
+      "ina226:SDA",
+      "esp:8",
+      "green",
+      []
+    ],
+    [
+      "ina226:ALERT",
+      "esp:46",
+      "green",
+      []
+    ],
+    [
+      "sts_servo_bus:RX",
+      "esp:17",
+      "blue",
+      []
+    ],
+    [
+      "sts_servo_bus:TX",
+      "esp:18",
+      "blue",
+      []
+    ],
+    [
+      "sts_servo_bus:TXEN",
+      "esp:16",
+      "blue",
+      []
+    ],
+    [
+      "tof_cliff:SCL",
+      "esp:9",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:SDA",
+      "esp:8",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:FL",
+      "esp:21",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:FR",
+      "esp:47",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:RL",
+      "esp:48",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:RR",
+      "esp:45",
+      "purple",
+      []
+    ],
+    [
+      "tof_cliff:DROP",
+      "esp:35",
+      "purple",
+      []
+    ],
+    [
+      "icm42688:SCK",
+      "esp:12",
+      "orange",
+      []
+    ],
+    [
+      "icm42688:MISO",
+      "esp:13",
+      "orange",
+      []
+    ],
+    [
+      "icm42688:MOSI",
+      "esp:11",
+      "orange",
+      []
+    ],
+    [
+      "icm42688:CS",
+      "esp:10",
+      "orange",
+      []
+    ],
+    [
+      "esp:35",
+      "trace:D0",
+      "gray",
+      []
+    ],
+    [
+      "esp:15",
+      "trace:D1",
+      "gray",
+      []
+    ],
+    [
+      "esp:42",
+      "trace:D2",
+      "gray",
+      []
+    ],
+    [
+      "icm42688:FALL",
+      "trace:D3",
+      "gray",
+      []
+    ],
+    [
+      "esp:16",
+      "trace:D4",
+      "gray",
+      []
+    ],
+    [
+      "esp:17",
+      "trace:D5",
+      "gray",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

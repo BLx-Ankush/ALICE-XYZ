@@ -1,0 +1,11 @@
+{
+  "name": "ALICE can_loopback_bridge",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "TX",
+    "MIC",
+    "HUNGRY",
+    "FOLD",
+    "RX"
+  ]
+}

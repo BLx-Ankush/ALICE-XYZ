@@ -1,0 +1,13 @@
+{
+  "name": "ALICE tof_cliff",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "SCL",
+    "SDA",
+    "FL",
+    "FR",
+    "RL",
+    "RR",
+    "DROP"
+  ]
+}

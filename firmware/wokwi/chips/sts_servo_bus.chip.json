@@ -1,0 +1,9 @@
+{
+  "name": "ALICE sts_servo_bus",
+  "author": "ALICE Gate 3",
+  "pins": [
+    "RX",
+    "TX",
+    "TXEN"
+  ]
+}
