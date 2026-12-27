@@ -1,0 +1,81 @@
+stdout Note: No compatibility mode selected!
+stdout Circuit: alice board 02 brake_block / averaged closed-loop network
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout bat                                       14.6
+stdout um                                         0.1
+stdout lift                                         0
+stdout en                                           0
+stdout src                                       14.6
+stdout x                                      14.5994
+stdout j                                      14.5994
+stdout jc                                     14.5994
+stdout a                                            0
+stdout ds                                           0
+stdout b                                            1
+stdout ins                                    14.5994
+stdout ts                                           0
+stdout cmds                                         0
+stdout os                                           0
+stdout pwms                                         0
+stdout pwms_vmeas_0                                 0
+stdout ys                                           0
+stdout sw2                                          0
+stdout cs                                           0
+stdout ina                                    14.5994
+stdout da                                           0
+stdout cmda                                         0
+stdout oa                                           0
+stdout pwma                                         0
+stdout pwma_vmeas_6                                 0
+stdout ya                                           0
+stdout ca                                           0
+stdout inf                                    14.1994
+stdout df                                           0
+stdout cmdf                                         0
+stdout of                                           0
+stdout pwmf                                         0
+stdout pwmf_vmeas_9                                 0
+stdout yf                                           0
+stdout cf                                           0
+stdout servo                                        0
+stdout micro                                        0
+stdout logic                                        0
+stdout mcu                                          0
+stdout module                                       0
+stdout bmodule#branch                               0
+stdout blogic#branch                                0
+stdout bmicro#branch                                0
+stdout bservo#branch                                0
+stdout v_lf#branch                                  0
+stdout bswf#branch                                  0
+stdout bcmdf#branch                                 0
+stdout bvinf#branch                                 0
+stdout v_la#branch                                  0
+stdout bswa#branch                                  0
+stdout bcmda#branch                                 0
+stdout bvina#branch                                 0
+stdout v_ls#branch                                  0
+stdout bsw2#branch                                  0
+stdout bsw1#branch                                  0
+stdout bcmds#branch                                 0
+stdout btarget#branch                               0
+stdout bvins#branch                                 0
+stdout bb#branch                                    0
+stdout ba#branch                                    0
+stdout bsource#branch                          -0.055
+stdout lf#branch                                    0
+stdout la#branch                                    0
+stdout ls#branch                                    0
+stdout lt#branch                                0.055
+stdout venable#branch                               0
+stdout vlift#branch                                 0
+stdout vmicroload#branch                            0
+stdout vbat#branch                                  0
+ Reference value :  0.00000e+00
+ Reference value :  2.90368e-02
+stdout No. of Data Rows : 13467

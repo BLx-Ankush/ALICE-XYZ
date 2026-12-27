@@ -1,0 +1,72 @@
+import pcbnew as p, os,sys,math,json
+from pathlib import Path
+D=Path(__file__).resolve().parent
+T=D.parent/'.cache/board1'
+B=D/'pelvis_power_board'
+name='alice_pelvis_power'
+L=Path(os.environ['KICAD10_FOOTPRINT_DIR'])
+def fpread(lid):
+    k,v=lid.split(':')
+    f=p.FootprintLoad(str(L/(k+'.pretty')),v)
+    assert f,lid
+    f.SetFPID(p.LIB_ID(k,v))
+    return f
+mm=p.ToMM
+def measure(f):
+    f.Reference().SetVisible(False)
+    f.Value().SetVisible(False)
+    b=f.GetBoundingBox(False,False)
+    print(f.GetFPID().GetLibItemName(),*[round(mm(v),2) for v in (b.GetLeft(),b.GetTop(),b.GetRight(),b.GetBottom())],[(k.GetNumber(),round(mm(k.GetX()),3),round(mm(k.GetY()),3)) for k in list(f.Pads())[:4]])
+if __name__=='__main__' and len(sys.argv)>1:
+    for lid in sys.argv[1:]:measure(fpread(lid))
+    quit()
+def xy(x,y):return p.VECTOR2I(p.FromMM(100+x),p.FromMM(75+y))
+def loc(v):return [round(mm(v.x)-100,5),round(mm(v.y)-75,5)]
+def make():
+    data=json.loads((T/'design.json').read_text())
+    p.KIID.SeedGenerator(123456)
+    b=p.BOARD()
+    nets={}
+    def net(s):
+        if s not in nets:
+            n=p.NETINFO_ITEM(b,s)
+            b.Add(n);nets[s]=n
+        return nets[s]
+    pads=[]
+    for r,d in data.items():
+        if not d['fp']:continue
+        f=fpread(d['fp'])
+        f.SetReference(r)
+        f.GetField(p.FIELD_T_DATASHEET).SetText(d["ds"])
+        f.SetAttributes(f.GetAttributes() & ~p.FP_EXCLUDE_FROM_BOM)
+        f.Reference().SetVisible(False)
+        f.SetValue(d['value'])
+        f.Value().SetVisible(False)
+        x,y,a=d['at']
+        f.SetPosition(xy(x,y));f.SetOrientationDegrees(a)
+        path=p.KIID_PATH()
+        for i in d['path'].split('/')[1:]:path.append(p.KIID(i))
+        f.SetPath(path)
+        b.Add(f)
+        for k in f.Pads():
+            i=k.GetNumber()
+            n=''
+            if i:
+                fn,ty=d['pininfo'][i]
+                k.SetPinFunction(fn);k.SetPinType(ty)
+                n='/'+d['nets'][i] if d['nets'][i] else f'unconnected-({r}-{fn}-Pad{i})'
+                k.SetNet(net(n))
+            if not i and not k.GetDrillSize().x:continue
+            w,h=mm(k.GetSize().x),mm(k.GetSize().y)
+            if round(k.GetOrientationDegrees()/90)%2:w,h=h,w
+            pads.append(dict(r=r,pin=i,n=n.lstrip('/'),x=loc(k.GetPosition())[0],y=loc(k.GetPosition())[1],w=w,h=h,hole=mm(k.GetDrillSize().x),round=k.GetShape()==p.PAD_SHAPE_CIRCLE))
+    (T/'pads.json').write_text(json.dumps(pads))
+    for x,y,s,t in [(0,0,1,1),(85,0,-1,1),(85,60,-1,-1),(0,60,1,-1)]:
+        c=p.PCB_SHAPE(b,p.SHAPE_T_ARC)
+        c.SetArcGeometry(xy(x+s*3.2,y),xy(x-s*3.2/math.sqrt(2),y-t*3.2/math.sqrt(2)),xy(x,y+t*3.2))
+        c.SetLayer(p.Edge_Cuts);c.SetWidth(p.FromMM(.05));b.Add(c)
+    for a,z in [((3.2,0),(81.8,0)),((85,3.2),(85,56.8)),((81.8,60),(3.2,60)),((0,56.8),(0,3.2))]:
+        c=p.PCB_SHAPE(b,p.SHAPE_T_SEGMENT);c.SetStart(xy(*a));c.SetEnd(xy(*z));c.SetLayer(p.Edge_Cuts);c.SetWidth(p.FromMM(.05));b.Add(c)
+    p.SaveBoard(str(T/'placed.kicad_pcb'),b)
+    p.SaveBoard(str(B/(name+'.kicad_pcb')),b)
+if __name__=='__main__':make()

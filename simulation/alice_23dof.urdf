@@ -1,0 +1,3094 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="ALICE_23DOF">
+  <!--SI units, neutral relative. The 6 head coordinates are dependent platform outputs. The 6 crank branches terminate at free rod ends. Three passive revolutes represent each ball. Closed loops in SDF and MJCF.-->
+  <link name="pelvis">
+    <inertial>
+      <origin xyz="-0.0048965612013293 0.00010456511067596 -0.0038494653587419" />
+      <mass value="1.2213435933875" />
+      <inertia ixx="0.0017731643256782" iyy="0.0036940128607846" izz="0.0045657491864208" ixy="1.2099096750827e-05" ixz="-4.8480247241519e-07" iyz="-2.4128876592247e-06" />
+    </inertial>
+    <visual name="pelvis">
+      <origin xyz="-0.001324573422 0 -4.3073720000009e-05" />
+      <geometry>
+        <mesh filename="alice_meshes/pelvis.stl" />
+      </geometry>
+      <material name="mat_pelvis">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="pelvis_charge_port">
+      <origin xyz="-0.10141112700895 0.017999330771075 0.016" />
+      <geometry>
+        <mesh filename="alice_meshes/pelvis_charge_port.stl" />
+      </geometry>
+      <material name="mat_pelvis_charge_port">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="pelvis_pcb1_standoffs">
+      <origin xyz="-0.024 0 0.01305" />
+      <geometry>
+        <mesh filename="alice_meshes/pelvis_pcb1_standoffs.stl" />
+      </geometry>
+      <material name="mat_pelvis_pcb1_standoffs">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="pelvis_battery_door">
+      <origin xyz="-0.014 0 -0.03425" />
+      <geometry>
+        <mesh filename="alice_meshes/pelvis_battery_door.stl" />
+      </geometry>
+      <material name="mat_pelvis_battery_door">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="battery_4s1p_lifepo4">
+      <origin xyz="-0.014 0 -0.0125" />
+      <geometry>
+        <mesh filename="alice_meshes/battery_4s1p_lifepo4.stl" />
+      </geometry>
+      <material name="mat_battery_4s1p_lifepo4">
+        <color rgba="0.16 0.34 0.56 1" />
+      </material>
+    </visual>
+    <visual name="pelvis_pcb_board1">
+      <origin xyz="-0.02399978128799 0 0.0181" />
+      <geometry>
+        <mesh filename="alice_meshes/pelvis_pcb_board1.stl" />
+      </geometry>
+      <material name="mat_pelvis_pcb_board1">
+        <color rgba="0.11 0.26 0.2 1" />
+      </material>
+    </visual>
+    <visual name="cliff_tof_FL">
+      <origin xyz="0.09755781006651 0.04149354271795 -0.0132512875127" />
+      <geometry>
+        <mesh filename="alice_meshes/cliff_tof_FL.stl" />
+      </geometry>
+      <material name="mat_cliff_tof_FL">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" />
+      </material>
+    </visual>
+    <visual name="cliff_tof_FR">
+      <origin xyz="0.09755781006651 -0.04149354271795 -0.0132512875127" />
+      <geometry>
+        <mesh filename="alice_meshes/cliff_tof_FR.stl" />
+      </geometry>
+      <material name="mat_cliff_tof_FR">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" />
+      </material>
+    </visual>
+    <visual name="cliff_tof_RL">
+      <origin xyz="-0.1067266203016 0.02529621853923 -0.0162512875127" />
+      <geometry>
+        <mesh filename="alice_meshes/cliff_tof_RL.stl" />
+      </geometry>
+      <material name="mat_cliff_tof_RL">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" />
+      </material>
+    </visual>
+    <visual name="cliff_tof_RR">
+      <origin xyz="-0.1067266203016 -0.02529621853923 -0.0162512875127" />
+      <geometry>
+        <mesh filename="alice_meshes/cliff_tof_RR.stl" />
+      </geometry>
+      <material name="mat_cliff_tof_RR">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_kickstand_pitch">
+      <origin xyz="0.08175 0 -0.02" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_kickstand_pitch.stl" />
+      </geometry>
+      <material name="mat_drive_kickstand_pitch">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_hip_pitch_L">
+      <origin xyz="0 0.0725 0.01125" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_hip_pitch_L.stl" />
+      </geometry>
+      <material name="mat_drive_hip_pitch_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_hip_pitch_R">
+      <origin xyz="0 -0.0725 0.01125" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_hip_pitch_R.stl" />
+      </geometry>
+      <material name="mat_drive_hip_pitch_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="loom_hip_L">
+      <origin xyz="0.002657537699555 0.052175 -0.02045338466575" />
+      <geometry>
+        <mesh filename="alice_meshes/loom_hip_L.stl" />
+      </geometry>
+      <material name="mat_loom_hip_L">
+        <color rgba="1 0.70196078431373 0.27843137254902 0.94" />
+      </material>
+    </visual>
+    <visual name="loom_hip_R">
+      <origin xyz="0.002657537699555 -0.052175 -0.02045338466575" />
+      <geometry>
+        <mesh filename="alice_meshes/loom_hip_R.stl" />
+      </geometry>
+      <material name="mat_loom_hip_R">
+        <color rgba="1 0.70196078431373 0.27843137254902 0.94" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.176 0.084 0.068" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="torso">
+    <inertial>
+      <origin xyz="0.0022680535178109 -2.1926222880294e-08 0.066445155320634" />
+      <mass value="0.87389630182641" />
+      <inertia ixx="0.0050971894233068" iyy="0.002527015351942" izz="0.0053399107340833" ixy="-1.0139741117768e-07" ixz="4.5248421930536e-06" iyz="2.6136894006305e-07" />
+    </inertial>
+    <visual name="torso_waist_aero_ribs">
+      <origin xyz="-0.08 0 0.01895" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_waist_aero_ribs.stl" />
+      </geometry>
+      <material name="mat_torso_waist_aero_ribs">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="torso_optical_band">
+      <origin xyz="0 0 0.029" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_optical_band.stl" />
+      </geometry>
+      <material name="mat_torso_optical_band">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 0.72" />
+      </material>
+    </visual>
+    <visual name="waist_lidar_ld19">
+      <origin xyz="0 0 0.018925" />
+      <geometry>
+        <mesh filename="alice_meshes/waist_lidar_ld19.stl" />
+      </geometry>
+      <material name="mat_waist_lidar_ld19">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" />
+      </material>
+    </visual>
+    <visual name="torso_collar_dish">
+      <origin xyz="0 0 0.11355" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_collar_dish.stl" />
+      </geometry>
+      <material name="mat_torso_collar_dish">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="torso_tummy_led">
+      <origin xyz="0.09155529723752 0 0.065" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_tummy_led.stl" />
+      </geometry>
+      <material name="mat_torso_tummy_led">
+        <color rgba="1 0.70196078431373 0.27843137254902 0.94" />
+      </material>
+    </visual>
+    <visual name="torso_speaker">
+      <origin xyz="0.06605 0 0.0965" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_speaker.stl" />
+      </geometry>
+      <material name="mat_torso_speaker">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="mic_inmp441_F">
+      <origin xyz="0.05955 0 0.1102" />
+      <geometry>
+        <mesh filename="alice_meshes/mic_inmp441_F.stl" />
+      </geometry>
+      <material name="mat_mic_inmp441_F">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="mic_inmp441_L">
+      <origin xyz="0 0.06095 0.1102" />
+      <geometry>
+        <mesh filename="alice_meshes/mic_inmp441_L.stl" />
+      </geometry>
+      <material name="mat_mic_inmp441_L">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="mic_inmp441_R">
+      <origin xyz="0 -0.06095 0.1102" />
+      <geometry>
+        <mesh filename="alice_meshes/mic_inmp441_R.stl" />
+      </geometry>
+      <material name="mat_mic_inmp441_R">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="mic_inmp441_B">
+      <origin xyz="-0.05955 0 0.1102" />
+      <geometry>
+        <mesh filename="alice_meshes/mic_inmp441_B.stl" />
+      </geometry>
+      <material name="mat_mic_inmp441_B">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="torso_pcb2_standoffs">
+      <origin xyz="0.023 0 0.04155" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_pcb2_standoffs.stl" />
+      </geometry>
+      <material name="mat_torso_pcb2_standoffs">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="torso_pcb_board2">
+      <origin xyz="0.02299978128799 0 0.0466" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_pcb_board2.stl" />
+      </geometry>
+      <material name="mat_torso_pcb_board2">
+        <color rgba="0.11 0.26 0.2 1" />
+      </material>
+    </visual>
+    <visual name="torso_waist_skirt">
+      <origin xyz="0 0 0.011" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_waist_skirt.stl" />
+      </geometry>
+      <material name="mat_torso_waist_skirt">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="torso">
+      <origin xyz="0.03619275313583 0 0.078" />
+      <geometry>
+        <mesh filename="alice_meshes/torso.stl" />
+      </geometry>
+      <material name="mat_torso">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="torso_rear_service_shell">
+      <origin xyz="-0.057716665473745 5.0022208597511e-15 0.078075" />
+      <geometry>
+        <mesh filename="alice_meshes/torso_rear_service_shell.stl" />
+      </geometry>
+      <material name="mat_torso_rear_service_shell">
+        <color rgba="0.92549019607843 0.93725490196078 0.95686274509804 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_1">
+      <origin xyz="0.020510797183175 0.018468004735503 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_1.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_1">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_2">
+      <origin xyz="0.0057383626665705 0.027087012183655 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_2.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_2">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_3">
+      <origin xyz="-0.02627001194443 0.0085288690447465 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_3.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_3">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_4">
+      <origin xyz="-0.02627001194443 -0.0085288690447465 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_4.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_4">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_5">
+      <origin xyz="0.0057383626665705 -0.027087012183655 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_5.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_5">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_stewart_6">
+      <origin xyz="0.020510797183175 -0.018468004735503 0.1145" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_stewart_6.stl" />
+      </geometry>
+      <material name="mat_drive_stewart_6">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="stewart_grommet">
+      <origin xyz="6.2069220299987e-07 0 0.109" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_grommet.stl" />
+      </geometry>
+      <material name="mat_stewart_grommet">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="stewart_umbilical">
+      <origin xyz="2.5533419999668e-08 3.7156240000336e-08 0.13565" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_umbilical.stl" />
+      </geometry>
+      <material name="mat_stewart_umbilical">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="carry_arch">
+      <origin xyz="-0.0305 0 0.08" />
+      <geometry>
+        <mesh filename="alice_meshes/carry_arch.stl" />
+      </geometry>
+      <material name="mat_carry_arch">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="drive_shoulder_pitch_L">
+      <origin xyz="0.004 0.129 0.07675" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_shoulder_pitch_L.stl" />
+      </geometry>
+      <material name="mat_drive_shoulder_pitch_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_L_cowl">
+      <origin xyz="0.004 0.129 0.076825" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_L_cowl.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_L_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_mount_L">
+      <origin xyz="0.004 0.10235 0.0745" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_mount_L.stl" />
+      </geometry>
+      <material name="mat_shoulder_mount_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="drive_shoulder_pitch_R">
+      <origin xyz="0.004 -0.129 0.07675" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_shoulder_pitch_R.stl" />
+      </geometry>
+      <material name="mat_drive_shoulder_pitch_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_R_cowl">
+      <origin xyz="0.004 -0.129 0.076825" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_R_cowl.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_R_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_mount_R">
+      <origin xyz="0.004 -0.10235 0.0745" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_mount_R.stl" />
+      </geometry>
+      <material name="mat_shoulder_mount_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.065" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.066" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="thigh_L">
+    <inertial>
+      <origin xyz="-0.064372837109119 0.011363533680959 -0.048280654102131" />
+      <mass value="0.13888507767615" />
+      <inertia ixx="0.0001245999860883" iyy="0.00024546148955818" izz="0.0001713882815006" ixy="-1.340976419873e-05" ixz="-9.9108384394407e-05" iyz="-1.3920818059367e-05" />
+    </inertial>
+    <visual name="hip_pitch_L_output_horn">
+      <origin xyz="0 0.0197 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_L_output_horn.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_L_output_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="hip_pitch_L_linkage_pin">
+      <origin xyz="0 0.022625 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_L_linkage_pin">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="hip_pitch_L_inner_pivot_pin">
+      <origin xyz="0 -0.02045 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_L_inner_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_L_inner_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="thigh_L">
+      <origin xyz="-0.0236654120159 0.0046 -0.0191843412232" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_L.stl" />
+      </geometry>
+      <material name="mat_thigh_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_L_servo_cowl">
+      <origin xyz="-0.07749948277013 0.0095 -0.05852229451895" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_servo_cowl.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_servo_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="drive_knee_pitch_L">
+      <origin xyz="-0.08231564511109 0.0095 -0.06315217391305" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_knee_pitch_L.stl" />
+      </geometry>
+      <material name="mat_drive_knee_pitch_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_L_idler_bearing">
+      <origin xyz="-0.09124143795447 -0.01025 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_idler_bearing.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_idler_bearing">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="thigh_L_collector">
+      <origin xyz="-0.02558508005864 0.02785 0.0245610705241" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_L_collector.stl" />
+      </geometry>
+      <material name="mat_thigh_L_collector">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="thigh_L_wire">
+      <origin xyz="-0.08938254944823 0.02785 -0.02072780744645" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_L_wire.stl" />
+      </geometry>
+      <material name="mat_thigh_L_wire">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="thigh_L_clip">
+      <origin xyz="-0.019107600815425 0.0238 0.0211432159096" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_L_clip.stl" />
+      </geometry>
+      <material name="mat_thigh_L_clip">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="shank_L">
+    <inertial>
+      <origin xyz="0.062080009654018 0.04720870746275 -0.047774987281271" />
+      <mass value="0.36341696511268" />
+      <inertia ixx="0.00052960379086762" iyy="0.0010235129697077" izz="0.00076586694955285" ixy="-6.4988185642687e-05" ixz="0.00041337035257128" iyz="3.7250007025682e-05" />
+    </inertial>
+    <visual name="knee_pitch_L_shield">
+      <origin xyz="-2.171873791923e-14 0.082 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_shield.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_shield">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_L_output_horn">
+      <origin xyz="2.3286927941513e-14 0.0211 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_output_horn.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_output_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_L_linkage_pin">
+      <origin xyz="-1.7069679003612e-15 0.022425 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_L_inner_pivot_pin">
+      <origin xyz="-1.7069679003612e-15 -0.02355 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_L_inner_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_L_inner_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_L">
+      <origin xyz="0.043218569658363 0.0266 -0.03269020475922" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L.stl" />
+      </geometry>
+      <material name="mat_shank_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="wheel_L_fender">
+      <origin xyz="0.064700103671573 0.050175 -0.03125639619805" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_L_fender.stl" />
+      </geometry>
+      <material name="mat_wheel_L_fender">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="drive_wheel_L">
+      <origin xyz="0.091241437954473 0.045025 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_wheel_L.stl" />
+      </geometry>
+      <material name="mat_drive_wheel_L">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_bearing">
+      <origin xyz="0.091241437954473 0.0735 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_bearing.stl" />
+      </geometry>
+      <material name="mat_shank_L_bearing">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_retainer">
+      <origin xyz="0.091241437954473 0.08 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_retainer.stl" />
+      </geometry>
+      <material name="mat_shank_L_retainer">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_fasteners">
+      <origin xyz="0.045699991083633 0.05325 -0.03507918155594" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_fasteners.stl" />
+      </geometry>
+      <material name="mat_shank_L_fasteners">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_collector">
+      <origin xyz="0.065656357895833 0.01835 -0.09456107052411" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_collector.stl" />
+      </geometry>
+      <material name="mat_shank_L_collector">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_wire">
+      <origin xyz="0.0018588885062433 0.01835 -0.049272192553545" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_wire.stl" />
+      </geometry>
+      <material name="mat_shank_L_wire">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_clip">
+      <origin xyz="0.073524195555264 0.024 -0.08980733335505" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_clip.stl" />
+      </geometry>
+      <material name="mat_shank_L_clip">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shank_L_stator_adapter">
+      <origin xyz="0.091241437954473 0.03145 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_L_stator_adapter.stl" />
+      </geometry>
+      <material name="mat_shank_L_stator_adapter">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.06942283322623 0.026125 -0.053260869565217" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.044 0.00845 0.095" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06942283322623 0.0755 -0.053260869565217" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.044 0.011 0.095" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.006743932370548 0.05145 -0.0051739130434783" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.048 0.0591 0.063" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.030280680800872 0.050175 -0.052950774584761" rpy="0 -1.2980886311708 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.032919659793845 0.050175 -0.045393899289353" rpy="0 -1.1715522604012 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.036491209889144 0.050175 -0.038230478020681" rpy="0 -1.0450158896316 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.040938221641301 0.050175 -0.031575054605761" rpy="0 -0.91847951886202 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.046189586884851 0.050175 -0.025534049934803" rpy="0 -0.79194314809243 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.052161335761048 0.050175 -0.020204060280467" rpy="0 -0.66540677732284 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.058757979404361 0.050175 -0.015670312713737" rpy="0 -0.53887040655325 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.065874036819044 0.050175 -0.012005302314485" rpy="0 -0.41233403578366 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.073395721530873 0.050175 -0.0092676329678445" rpy="0 -0.28579766501407 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.081202761044318 0.050175 -0.0075010802821879" rpy="0 -0.15926129424448 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.089170320011855 0.050175 -0.0067338916127461" rpy="0 -0.032724923474894 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.097170996363732 0.050175 -0.0069783343835536" rpy="0 0.093811447294695 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="wheel_L_body">
+    <inertial>
+      <origin xyz="6.3622757089367e-16 0.0029131246855951 6.3143934525556e-16" />
+      <mass value="0.22152432587279" />
+      <inertia ixx="0.00018418930338702" iyy="0.00032290279721205" izz="0.00018418930338702" ixy="3.3246593732362e-19" ixz="-1.3945347041288e-18" iyz="-2.4503056661829e-18" />
+    </inertial>
+    <visual name="wheel_L_hub">
+      <origin xyz="0 0 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_L_hub.stl" />
+      </geometry>
+      <material name="mat_wheel_L_hub">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="wheel_L_wheel">
+      <origin xyz="0 0 -1.6507628597395e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_L_wheel.stl" />
+      </geometry>
+      <material name="mat_wheel_L_wheel">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="wheel_L_body">
+      <origin xyz="0 0.01585 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_L_body.stl" />
+      </geometry>
+      <material name="mat_wheel_L_body">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="wheel_L_axle">
+      <origin xyz="0 0.02325 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_L_axle.stl" />
+      </geometry>
+      <material name="mat_wheel_L_axle">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="-1.5707963267949 0 0" />
+      <geometry>
+        <cylinder radius="0.055" length="0.032" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="thigh_R">
+    <inertial>
+      <origin xyz="-0.064376960694622 -0.011362875840943 -0.048284189734904" />
+      <mass value="0.13892898080516" />
+      <inertia ixx="0.00012462608924797" iyy="0.00024550261346249" izz="0.00017142017770406" ixy="1.341129129469e-05" ixz="-9.9121018140481e-05" iyz="1.3922074253688e-05" />
+    </inertial>
+    <visual name="hip_pitch_R_output_horn">
+      <origin xyz="0 -0.0197 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_R_output_horn.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_R_output_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="hip_pitch_R_linkage_pin">
+      <origin xyz="0 -0.022625 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_R_linkage_pin">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="hip_pitch_R_inner_pivot_pin">
+      <origin xyz="0 0.02045 0" />
+      <geometry>
+        <mesh filename="alice_meshes/hip_pitch_R_inner_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_hip_pitch_R_inner_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="thigh_R">
+      <origin xyz="-0.0236654120159 -0.0046 -0.0191843412232" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_R.stl" />
+      </geometry>
+      <material name="mat_thigh_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_R_servo_cowl">
+      <origin xyz="-0.07749948277013 -0.0095 -0.05852229451895" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_servo_cowl.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_servo_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="drive_knee_pitch_R">
+      <origin xyz="-0.08231564511109 -0.0095 -0.06315217391305" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_knee_pitch_R.stl" />
+      </geometry>
+      <material name="mat_drive_knee_pitch_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_R_idler_bearing">
+      <origin xyz="-0.09124143795447 0.01025 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_idler_bearing.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_idler_bearing">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="thigh_R_collector">
+      <origin xyz="-0.02558508005864 -0.02785 0.0245610705241" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_R_collector.stl" />
+      </geometry>
+      <material name="mat_thigh_R_collector">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="thigh_R_wire">
+      <origin xyz="-0.08938254944823 -0.02785 -0.02072780744645" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_R_wire.stl" />
+      </geometry>
+      <material name="mat_thigh_R_wire">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="thigh_R_clip">
+      <origin xyz="-0.019107470961515 -0.0238 0.0211436921701" />
+      <geometry>
+        <mesh filename="alice_meshes/thigh_R_clip.stl" />
+      </geometry>
+      <material name="mat_thigh_R_clip">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="shank_R">
+    <inertial>
+      <origin xyz="0.062082068207637 -0.04720850812433 -0.047776705189546" />
+      <mass value="0.36339990492939" />
+      <inertia ixx="0.00052956846623698" iyy="0.0010234371150059" izz="0.00076580762944988" ixy="6.4987579756677e-05" ixz="0.00041333664832381" iyz="-3.7248980527487e-05" />
+    </inertial>
+    <visual name="knee_pitch_R_shield">
+      <origin xyz="-2.171873791923e-14 -0.082 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_shield.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_shield">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_R_output_horn">
+      <origin xyz="2.3286927941513e-14 -0.0211 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_output_horn.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_output_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_R_linkage_pin">
+      <origin xyz="-1.7069679003612e-15 -0.022425 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="knee_pitch_R_inner_pivot_pin">
+      <origin xyz="-1.7069679003612e-15 0.02355 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/knee_pitch_R_inner_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_knee_pitch_R_inner_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_R">
+      <origin xyz="0.043218569658363 -0.0266 -0.03269020475922" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R.stl" />
+      </geometry>
+      <material name="mat_shank_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="wheel_R_fender">
+      <origin xyz="0.064700103671573 -0.050175 -0.03125639619805" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_R_fender.stl" />
+      </geometry>
+      <material name="mat_wheel_R_fender">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="drive_wheel_R">
+      <origin xyz="0.091241437954473 -0.045025 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_wheel_R.stl" />
+      </geometry>
+      <material name="mat_drive_wheel_R">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_bearing">
+      <origin xyz="0.091241437954473 -0.0735 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_bearing.stl" />
+      </geometry>
+      <material name="mat_shank_R_bearing">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_retainer">
+      <origin xyz="0.091241437954473 -0.08 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_retainer.stl" />
+      </geometry>
+      <material name="mat_shank_R_retainer">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_fasteners">
+      <origin xyz="0.045699991083633 -0.05325 -0.03507918155594" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_fasteners.stl" />
+      </geometry>
+      <material name="mat_shank_R_fasteners">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_collector">
+      <origin xyz="0.065656357895833 -0.01835 -0.09456107052411" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_collector.stl" />
+      </geometry>
+      <material name="mat_shank_R_collector">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_wire">
+      <origin xyz="0.0018588885062433 -0.01835 -0.049272192553545" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_wire.stl" />
+      </geometry>
+      <material name="mat_shank_R_wire">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_clip">
+      <origin xyz="0.073524325409174 -0.024 -0.08980828587614" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_clip.stl" />
+      </geometry>
+      <material name="mat_shank_R_clip">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shank_R_stator_adapter">
+      <origin xyz="0.091241437954473 -0.03145 -0.07" />
+      <geometry>
+        <mesh filename="alice_meshes/shank_R_stator_adapter.stl" />
+      </geometry>
+      <material name="mat_shank_R_stator_adapter">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.06942283322623 -0.026125 -0.053260869565217" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.044 0.00845 0.095" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06942283322623 -0.0755 -0.053260869565217" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.044 0.011 0.095" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.006743932370548 -0.05145 -0.0051739130434783" rpy="0 -0.91638076454572 0" />
+      <geometry>
+        <box size="0.048 0.0591 0.063" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.030280680800872 -0.050175 -0.052950774584761" rpy="0 -1.2980886311708 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.032919659793845 -0.050175 -0.045393899289353" rpy="0 -1.1715522604012 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.036491209889144 -0.050175 -0.038230478020681" rpy="0 -1.0450158896316 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.040938221641301 -0.050175 -0.031575054605761" rpy="0 -0.91847951886202 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.046189586884851 -0.050175 -0.025534049934803" rpy="0 -0.79194314809243 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.052161335761048 -0.050175 -0.020204060280467" rpy="0 -0.66540677732284 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.058757979404361 -0.050175 -0.015670312713737" rpy="0 -0.53887040655325 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.065874036819044 -0.050175 -0.012005302314485" rpy="0 -0.41233403578366 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.073395721530873 -0.050175 -0.0092676329678445" rpy="0 -0.28579766501407 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.081202761044318 -0.050175 -0.0075010802821879" rpy="0 -0.15926129424448 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.089170320011855 -0.050175 -0.0067338916127461" rpy="0 -0.032724923474894 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.097170996363732 -0.050175 -0.0069783343835536" rpy="0 0.093811447294695 0" />
+      <geometry>
+        <box size="0.0081851738445584 0.03965 0.0026" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="wheel_R_body">
+    <inertial>
+      <origin xyz="6.3601539458776e-16 -0.0029131246855951 6.3143934525556e-16" />
+      <mass value="0.22152432587279" />
+      <inertia ixx="0.00018418930338702" iyy="0.00032290279721205" izz="0.00018418930338702" ixy="-2.2649962697027e-19" ixz="-1.3417902292331e-18" iyz="2.2172428864821e-18" />
+    </inertial>
+    <visual name="wheel_R_hub">
+      <origin xyz="0 0 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_R_hub.stl" />
+      </geometry>
+      <material name="mat_wheel_R_hub">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="wheel_R_wheel">
+      <origin xyz="0 0 -1.6507628597395e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_R_wheel.stl" />
+      </geometry>
+      <material name="mat_wheel_R_wheel">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="wheel_R_body">
+      <origin xyz="0 -0.01585 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_R_body.stl" />
+      </geometry>
+      <material name="mat_wheel_R_body">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="wheel_R_axle">
+      <origin xyz="0 -0.02325 -2.7755575615629e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/wheel_R_axle.stl" />
+      </geometry>
+      <material name="mat_wheel_R_axle">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="-1.5707963267949 0 0" />
+      <geometry>
+        <cylinder radius="0.055" length="0.032" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="parking_stand">
+    <inertial>
+      <origin xyz="-0.057687580041472 0.0021939495223286 -0.013971288024177" />
+      <mass value="0.019334148151339" />
+      <inertia ixx="1.1964319054871e-05" iyy="6.1838923222388e-05" izz="6.979455088271e-05" ixy="-2.4470001407397e-06" ixz="-8.0044278866669e-06" iyz="-5.9263612266102e-07" />
+    </inertial>
+    <visual name="kickstand_pitch_horn">
+      <origin xyz="0 0.0197 0" />
+      <geometry>
+        <mesh filename="alice_meshes/kickstand_pitch_horn.stl" />
+      </geometry>
+      <material name="mat_kickstand_pitch_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="kickstand_pitch_linkage_pin">
+      <origin xyz="0 0.022625 0" />
+      <geometry>
+        <mesh filename="alice_meshes/kickstand_pitch_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_kickstand_pitch_linkage_pin">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="kickstand_inner_pivot_pin">
+      <origin xyz="0 -0.02255 0" />
+      <geometry>
+        <mesh filename="alice_meshes/kickstand_inner_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_kickstand_inner_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="kickstand_pitch_kickstand">
+      <origin xyz="-0.061614470978085 0 -0.0085007876515" />
+      <geometry>
+        <mesh filename="alice_meshes/kickstand_pitch_kickstand.stl" />
+      </geometry>
+      <material name="mat_kickstand_pitch_kickstand">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="parking_stand">
+      <origin xyz="-0.13250394195617 0 -0.022" />
+      <geometry>
+        <mesh filename="alice_meshes/parking_stand.stl" />
+      </geometry>
+      <material name="mat_parking_stand">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1302678696812 -0.028 -0.02155669240384" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1302678696812 0.028 -0.02155669240384" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.004" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="shoulder_L">
+    <inertial>
+      <origin xyz="-0.039623580921989 0.001275061820329 0.025491603828901" />
+      <mass value="0.09198690902141" />
+      <inertia ixx="3.6640456865713e-05" iyy="6.1948392672872e-05" izz="5.2168013422454e-05" ixy="-4.0908646121763e-06" ixz="1.3708674919562e-05" iyz="2.5098272027117e-06" />
+    </inertial>
+    <visual name="shoulder_pitch_L_horn">
+      <origin xyz="1.4996684449819e-15 0.0195 -5.5511151231258e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_L_horn.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_L_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_L_linkage_pin">
+      <origin xyz="1.9949319973733e-16 0.02325 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_L_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_L_pivot_pin">
+      <origin xyz="-2.0036056147532e-16 -0.0214 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_L_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_L_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_L_cap">
+      <origin xyz="-1.0009354456386e-15 0.02985 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_L_cap.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_L_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_shoulder_roll_L">
+      <origin xyz="-0.049536615087305 0 0.0321976127328" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_shoulder_roll_L.stl" />
+      </geometry>
+      <material name="mat_drive_shoulder_roll_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_L_cowl">
+      <origin xyz="-0.049484816811435 0 0.03225162788355" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_L_cowl.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_L_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_L">
+      <origin xyz="-0.01911442441049 0.002 0.0085968772861" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_L.stl" />
+      </geometry>
+      <material name="mat_shoulder_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="upper_arm_L">
+    <inertial>
+      <origin xyz="-0.033393138634419 0.0049931221949428 0.032007393145499" />
+      <mass value="0.11057859420973" />
+      <inertia ixx="0.00014720494344834" iyy="0.00023300219048974" izz="0.00017044648111872" ixy="-3.5230288869219e-06" ixz="0.00010627439521767" iyz="5.7084466300607e-06" />
+    </inertial>
+    <visual name="shoulder_roll_L_horn">
+      <origin xyz="-0.014530663966838 0 0.014032099083278" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_L_horn.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_L_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_L_linkage_pin">
+      <origin xyz="-0.017592973320948 0 0.017049981863628" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_L_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_L_pivot_pin">
+      <origin xyz="0.016227461771802 0 -0.015728896888222" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_L_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_L_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_L_cap">
+      <origin xyz="-0.020340771645763 6.0461709999737e-07 0.019623389410878" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_L_cap.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_L_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_elbow_pitch_L">
+      <origin xyz="-0.052331970474618 0 0.050536396450878" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_elbow_pitch_L.stl" />
+      </geometry>
+      <material name="mat_drive_elbow_pitch_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_L_cowl">
+      <origin xyz="-0.052385920959653 0 0.050588495828678" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_L_cowl.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_L_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="upper_arm_L">
+      <origin xyz="-0.0083776079273082 0.00599128859405 0.0080738656764781" />
+      <geometry>
+        <mesh filename="alice_meshes/upper_arm_L.stl" />
+      </geometry>
+      <material name="mat_upper_arm_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="loom_arm_L">
+      <origin xyz="-0.0071149570557082 -0.02486523748995 -0.013392480989672" />
+      <geometry>
+        <mesh filename="alice_meshes/loom_arm_L.stl" />
+      </geometry>
+      <material name="mat_loom_arm_L">
+        <color rgba="1 0.70196078431373 0.27843137254902 0.94" />
+      </material>
+    </visual>
+  </link>
+  <link name="forearm_L">
+    <inertial>
+      <origin xyz="-0.038910200659933 0.0011992482732824 -0.047141245975284" />
+      <mass value="0.098464383788352" />
+      <inertia ixx="0.000103152231019" iyy="0.00011230895090905" izz="7.5302484641004e-05" ixy="-4.2440951623315e-06" ixz="-4.3913263993759e-05" iyz="-5.1336998053837e-06" />
+    </inertial>
+    <visual name="elbow_pitch_L_horn">
+      <origin xyz="-2.152444888992e-14 0.0195 2.2370993946197e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_L_horn.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_L_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_L_linkage_pin">
+      <origin xyz="-1.5265566588596e-15 0.02325 2.2370993946197e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_L_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_L_pivot_pin">
+      <origin xyz="-1.1532441668294e-14 -0.0214 -2.7644553313166e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_L_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_L_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_L_cap">
+      <origin xyz="-2.152444888992e-14 0.02985 -2.7644553313166e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_L_cap.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_L_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="forearm_L">
+      <origin xyz="-0.029685368713292 0.002 -0.030970022612128" />
+      <geometry>
+        <mesh filename="alice_meshes/forearm_L.stl" />
+      </geometry>
+      <material name="mat_forearm_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_gripper_L">
+      <origin xyz="-0.052398303648612 0 -0.052788898214978" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_gripper_L.stl" />
+      </geometry>
+      <material name="mat_drive_gripper_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="gripper_L_horn">
+      <origin xyz="-0.045162403396512 0 -0.063795452968478" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_L_horn.stl" />
+      </geometry>
+      <material name="mat_gripper_L_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="gripper_L_linkage_pin">
+      <origin xyz="-0.041931544940062 0 -0.066612399827728" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_gripper_L_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="gripper_L_coupler">
+      <origin xyz="-0.041315530887312 0 -0.066910588904128" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_L_coupler.stl" />
+      </geometry>
+      <material name="mat_gripper_L_coupler">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="grasp_L">
+      <origin xyz="-0.048270148053712 0 -0.072148378115428" />
+      <geometry>
+        <mesh filename="alice_meshes/grasp_L.stl" />
+      </geometry>
+      <material name="mat_grasp_L">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="gripper_L_pivot_pin">
+      <origin xyz="-0.064047050259962 0 -0.048502967465928" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_L_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_gripper_L_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="knuckle_L">
+      <origin xyz="-0.064832639031912 0 -0.042719771958178" />
+      <geometry>
+        <mesh filename="alice_meshes/knuckle_L.stl" />
+      </geometry>
+      <material name="mat_knuckle_L">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_1_pin">
+      <origin xyz="-0.052681316035612 0.0245 -0.087302227581828" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_1_pin.stl" />
+      </geometry>
+      <material name="mat_finger_L_1_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_2_pin">
+      <origin xyz="-0.052681316035612 -0.0245 -0.087302227581828" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_2_pin.stl" />
+      </geometry>
+      <material name="mat_finger_L_2_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="jaw_L_1">
+    <inertial>
+      <origin xyz="-0.0055658845816226 0.0091689754893899 -0.0085959107490128" />
+      <mass value="0.0057071681680382" />
+      <inertia ixx="1.6444093634524e-06" iyy="1.4023446110179e-06" izz="1.1753627894487e-06" ixy="2.2262536414386e-07" ixz="-5.5136236899755e-07" iyz="4.6781683090881e-07" />
+    </inertial>
+    <visual name="finger_L_1_rack">
+      <origin xyz="0.0047417633457744 -0.01025 0.010287472210974" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_1_rack.stl" />
+      </geometry>
+      <material name="mat_finger_L_1_rack">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_1">
+      <origin xyz="-0.0059953550244755 0.0135 -0.011785931625976" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_1.stl" />
+      </geometry>
+      <material name="mat_finger_L_1">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_1_pad">
+      <origin xyz="-0.012290756680176 0.0085 -0.018355851934176" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_1_pad.stl" />
+      </geometry>
+      <material name="mat_finger_L_1_pad">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="jaw_L_2">
+    <inertial>
+      <origin xyz="-0.00038604821374136 -0.0096413873142942 -0.0028500294918196" />
+      <mass value="0.0066542469443661" />
+      <inertia ixx="3.1441407672878e-06" iyy="3.7745515293733e-06" izz="2.077888506762e-06" ixy="-4.8696726856564e-07" ixz="-1.6871699260319e-06" iyz="-8.0523178387164e-07" />
+    </inertial>
+    <visual name="finger_L_2_rack">
+      <origin xyz="0.020002782828724 0.01025 0.029133261776324" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_2_rack.stl" />
+      </geometry>
+      <material name="mat_finger_L_2_rack">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_2">
+      <origin xyz="0.0018711498636745 -0.0135 -0.0020716071077758" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_2.stl" />
+      </geometry>
+      <material name="mat_finger_L_2">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="finger_L_2_pad">
+      <origin xyz="-0.012290756680176 -0.0085 -0.018355851934176" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_L_2_pad.stl" />
+      </geometry>
+      <material name="mat_finger_L_2_pad">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="shoulder_R">
+    <inertial>
+      <origin xyz="-0.039624871514859 -0.0012744676022561 0.025492472135863" />
+      <mass value="0.091990398604355" />
+      <inertia ixx="3.6639920383867e-05" iyy="6.1947185310693e-05" izz="5.2166077745771e-05" ixy="4.0889444023978e-06" ixz="1.3706682152045e-05" iyz="-2.5085953982959e-06" />
+    </inertial>
+    <visual name="shoulder_pitch_R_horn">
+      <origin xyz="1.4996684449819e-15 -0.0195 -5.5511151231258e-17" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_R_horn.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_R_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_R_linkage_pin">
+      <origin xyz="1.9949319973733e-16 -0.02325 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_R_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_R_pivot_pin">
+      <origin xyz="-2.0036056147532e-16 0.0214 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_R_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_R_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_pitch_R_cap">
+      <origin xyz="-1.0009354456386e-15 -0.02985 0" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_pitch_R_cap.stl" />
+      </geometry>
+      <material name="mat_shoulder_pitch_R_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_shoulder_roll_R">
+      <origin xyz="-0.049536615087305 0 0.0321976127328" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_shoulder_roll_R.stl" />
+      </geometry>
+      <material name="mat_drive_shoulder_roll_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_R_cowl">
+      <origin xyz="-0.049484816811435 0 0.03225162788355" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_R_cowl.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_R_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_R">
+      <origin xyz="-0.01911442441049 -0.002 0.0085968772861" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_R.stl" />
+      </geometry>
+      <material name="mat_shoulder_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="upper_arm_R">
+    <inertial>
+      <origin xyz="-0.033393140140175 -0.0049930207565561 0.032007367992667" />
+      <mass value="0.11057286771464" />
+      <inertia ixx="0.00014719930095766" iyy="0.00023299279314374" izz="0.00017044061720025" ixy="3.5218341912439e-06" ixz="0.00010627035954614" iyz="-5.7072877900185e-06" />
+    </inertial>
+    <visual name="shoulder_roll_R_horn">
+      <origin xyz="-0.014530663966838 0 0.014032099083278" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_R_horn.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_R_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_R_linkage_pin">
+      <origin xyz="-0.017592973320948 0 0.017049981863628" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_R_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_R_pivot_pin">
+      <origin xyz="0.016227461771802 0 -0.015728896888222" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_R_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_R_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="shoulder_roll_R_cap">
+      <origin xyz="-0.020340771645763 -6.0461709999737e-07 0.019623389410878" />
+      <geometry>
+        <mesh filename="alice_meshes/shoulder_roll_R_cap.stl" />
+      </geometry>
+      <material name="mat_shoulder_roll_R_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_elbow_pitch_R">
+      <origin xyz="-0.052331970474618 0 0.050536396450878" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_elbow_pitch_R.stl" />
+      </geometry>
+      <material name="mat_drive_elbow_pitch_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_R_cowl">
+      <origin xyz="-0.052385920959653 0 0.050588495828678" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_R_cowl.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_R_cowl">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="upper_arm_R">
+      <origin xyz="-0.0083776079273082 -0.00599128859405 0.0080738656764781" />
+      <geometry>
+        <mesh filename="alice_meshes/upper_arm_R.stl" />
+      </geometry>
+      <material name="mat_upper_arm_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="loom_arm_R">
+      <origin xyz="-0.0071149570557082 0.02486523748995 -0.013392480989672" />
+      <geometry>
+        <mesh filename="alice_meshes/loom_arm_R.stl" />
+      </geometry>
+      <material name="mat_loom_arm_R">
+        <color rgba="1 0.70196078431373 0.27843137254902 0.94" />
+      </material>
+    </visual>
+  </link>
+  <link name="forearm_R">
+    <inertial>
+      <origin xyz="-0.038910119301567 -0.0011991312071467 -0.047141245239609" />
+      <mass value="0.098464562741323" />
+      <inertia ixx="0.0001031517901175" iyy="0.00011230839320218" izz="7.5301974301458e-05" ixy="4.243635623567e-06" ixz="-4.3913114542533e-05" iyz="5.133154380227e-06" />
+    </inertial>
+    <visual name="elbow_pitch_R_horn">
+      <origin xyz="-2.152444888992e-14 -0.0195 2.2370993946197e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_R_horn.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_R_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_R_linkage_pin">
+      <origin xyz="-1.5265566588596e-15 -0.02325 2.2370993946197e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_R_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_R_pivot_pin">
+      <origin xyz="-1.1532441668294e-14 0.0214 -2.7644553313166e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_R_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_R_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="elbow_pitch_R_cap">
+      <origin xyz="-2.152444888992e-14 -0.02985 -2.7644553313166e-14" />
+      <geometry>
+        <mesh filename="alice_meshes/elbow_pitch_R_cap.stl" />
+      </geometry>
+      <material name="mat_elbow_pitch_R_cap">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="forearm_R">
+      <origin xyz="-0.029685368713292 -0.002 -0.030970022612128" />
+      <geometry>
+        <mesh filename="alice_meshes/forearm_R.stl" />
+      </geometry>
+      <material name="mat_forearm_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="drive_gripper_R">
+      <origin xyz="-0.052398303648612 0 -0.052788898214978" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_gripper_R.stl" />
+      </geometry>
+      <material name="mat_drive_gripper_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="gripper_R_horn">
+      <origin xyz="-0.045162403396512 0 -0.063795452968478" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_R_horn.stl" />
+      </geometry>
+      <material name="mat_gripper_R_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="gripper_R_linkage_pin">
+      <origin xyz="-0.041931544940062 0 -0.066612399827728" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_gripper_R_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="gripper_R_coupler">
+      <origin xyz="-0.041315530887312 0 -0.066910588904128" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_R_coupler.stl" />
+      </geometry>
+      <material name="mat_gripper_R_coupler">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="grasp_R">
+      <origin xyz="-0.048270148053712 0 -0.072148378115428" />
+      <geometry>
+        <mesh filename="alice_meshes/grasp_R.stl" />
+      </geometry>
+      <material name="mat_grasp_R">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="gripper_R_pivot_pin">
+      <origin xyz="-0.064047050259962 0 -0.048502967465928" />
+      <geometry>
+        <mesh filename="alice_meshes/gripper_R_pivot_pin.stl" />
+      </geometry>
+      <material name="mat_gripper_R_pivot_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="knuckle_R">
+      <origin xyz="-0.064832639031912 0 -0.042719771958178" />
+      <geometry>
+        <mesh filename="alice_meshes/knuckle_R.stl" />
+      </geometry>
+      <material name="mat_knuckle_R">
+        <color rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_1_pin">
+      <origin xyz="-0.052681316035612 -0.0245 -0.087302227581828" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_1_pin.stl" />
+      </geometry>
+      <material name="mat_finger_R_1_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_2_pin">
+      <origin xyz="-0.052681316035612 0.0245 -0.087302227581828" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_2_pin.stl" />
+      </geometry>
+      <material name="mat_finger_R_2_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="jaw_R_1">
+    <inertial>
+      <origin xyz="-0.0055645367481565 -0.0091673238298324 -0.0085934375269622" />
+      <mass value="0.0057062435776853" />
+      <inertia ixx="1.6445403745202e-06" iyy="1.4022547138931e-06" izz="1.1754526135833e-06" ixy="-2.2267581170072e-07" ixz="-5.5132401914856e-07" iyz="-4.6792223898351e-07" />
+    </inertial>
+    <visual name="finger_R_1_rack">
+      <origin xyz="0.0047417633457744 0.01025 0.010287472210974" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_1_rack.stl" />
+      </geometry>
+      <material name="mat_finger_R_1_rack">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_1">
+      <origin xyz="-0.0059953550244755 -0.0135 -0.011785931625976" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_1.stl" />
+      </geometry>
+      <material name="mat_finger_R_1">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_1_pad">
+      <origin xyz="-0.012290756680176 -0.0085 -0.018355851934176" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_1_pad.stl" />
+      </geometry>
+      <material name="mat_finger_R_1_pad">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="jaw_R_2">
+    <inertial>
+      <origin xyz="-0.0003917898971785 0.0096447522588642 -0.0028588249893462" />
+      <mass value="0.0066467010940665" />
+      <inertia ixx="3.1389152923866e-06" iyy="3.7690331923476e-06" izz="2.0745737926664e-06" ixy="4.8595353022276e-07" ixz="-1.6847220845112e-06" iyz="8.0354466392754e-07" />
+    </inertial>
+    <visual name="finger_R_2_rack">
+      <origin xyz="0.020002782828724 -0.01025 0.029133261776324" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_2_rack.stl" />
+      </geometry>
+      <material name="mat_finger_R_2_rack">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_2">
+      <origin xyz="0.0018711498636745 0.0135 -0.0020716071077758" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_2.stl" />
+      </geometry>
+      <material name="mat_finger_R_2">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="finger_R_2_pad">
+      <origin xyz="-0.012290756680176 0.0085 -0.018355851934176" />
+      <geometry>
+        <mesh filename="alice_meshes/finger_R_2_pad.stl" />
+      </geometry>
+      <material name="mat_finger_R_2_pad">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_1_crank">
+    <inertial>
+      <origin xyz="0.011576195614691 -0.0069295643526557 -0.00098092076784023" />
+      <mass value="0.0026634551279864" />
+      <inertia ixx="8.6428239810737e-08" iyy="2.1892255829136e-07" izz="2.8496386821497e-07" ixy="1.0030767367329e-07" ixz="1.0639230266164e-08" iyz="-1.227233037311e-08" />
+    </inertial>
+    <visual name="stewart_1_horn">
+      <origin xyz="0.0071074468260974 -0.0061278629313437 -0.0015366349129" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_1_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_1_linkage_pin">
+      <origin xyz="0.020295752322777 -0.011117557365807 -0.0017105077395" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_1_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_1_ball_base">
+      <origin xyz="0.020704394302142 -0.010889402453219 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_1_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_1_nut_base">
+      <origin xyz="0.024335912858682 -0.0086979512284442 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_1_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_1_socket_yaw" />
+  <link name="stewart_1_socket_pitch" />
+  <link name="stewart_1_rod">
+    <inertial>
+      <origin xyz="-0.0055161750302216 -0.0022038728319138 0.021517321192794" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="6.9647572284812e-07" iyy="7.3265255874546e-07" izz="6.218821429841e-08" ixy="-1.6425077539407e-08" ixz="1.742040953809e-07" iyz="6.9766367237311e-08" />
+    </inertial>
+    <visual name="stewart_1_tie_rod">
+      <origin xyz="-0.0057269606091519 -0.0021502048751485 0.021513076872571" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_1_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_2_crank">
+    <inertial>
+      <origin xyz="-0.011789276578333 0.0065604973050886 -0.0009809207692642" />
+      <mass value="0.0026634551294249" />
+      <inertia ixx="9.8929985090056e-08" iyy="2.0642081313789e-07" izz="2.8496386831272e-07" ixy="1.0752555966513e-07" ixz="-1.5947765032413e-08" iyz="3.0776785007933e-09" />
+    </inertial>
+    <visual name="stewart_2_horn">
+      <origin xyz="-0.009254224975935 0.0026689611309677 -0.00153661133165" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_2_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_linkage_pin">
+      <origin xyz="-0.01972700118079 0.012017865083643 -0.00171030026245" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_2_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_ball_base">
+      <origin xyz="-0.019782742715853 0.012485907242778 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_2_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_nut_base">
+      <origin xyz="-0.019846428111706 0.016432359309053 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_2_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_2_socket_yaw" />
+  <link name="stewart_2_socket_pitch" />
+  <link name="stewart_2_rod">
+    <inertial>
+      <origin xyz="0.00084947765625008 -0.005879084123861 0.02151732119278" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="7.3783288426575e-07" iyy="6.9129539743669e-07" izz="6.2188214189558e-08" ixy="7.4524903882098e-09" ixz="-2.6682600241986e-08" iyz="1.8574835563543e-07" />
+    </inertial>
+    <visual name="stewart_2_tie_rod">
+      <origin xyz="0.00078782800613193 -0.0058324992534088 0.021521565549771" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_2_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_3_crank">
+    <inertial>
+      <origin xyz="0.00021308095921355 0.013490061657828 -0.00098092076784023" />
+      <mass value="0.0026634551279864" />
+      <inertia ixx="2.7266797226678e-07" iyy="3.2682825835317e-08" izz="2.8496386821496e-07" ixy="7.2178859940137e-09" ixz="5.3085347336619e-09" iyz="1.535000887376e-08" />
+    </inertial>
+    <visual name="stewart_3_horn">
+      <origin xyz="0.0012179525337026 0.0098456001174289 -0.0015366349129" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_3_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_linkage_pin">
+      <origin xyz="-0.00051978064375238 0.023135679237607 -0.0017105077395" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_3_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_ball_base">
+      <origin xyz="-0.00092180857578738 0.023375313043707 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_3_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_nut_base">
+      <origin xyz="-0.0045093704363874 0.025677070609797 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_3_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_3_socket_yaw" />
+  <link name="stewart_3_socket_pitch" />
+  <link name="stewart_3_rod">
+    <inertial>
+      <origin xyz="0.0046666973742585 -0.0036752112919364 0.021517321192794" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="7.0938381536287e-07" iyy="7.1974446623071e-07" izz="6.2188214298409e-08" ixy="2.3877568227522e-08" ixz="-1.4752149404772e-07" iyz="1.1598198842449e-07" />
+    </inertial>
+    <visual name="stewart_3_tie_rod">
+      <origin xyz="0.004420965313022 -0.0036813449576008 0.021513076872571" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_3_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_4_crank">
+    <inertial>
+      <origin xyz="0.00021308096103519 -0.013490061660853 -0.00098092076914796" />
+      <mass value="0.002663455128996" />
+      <inertia ixx="2.7266797233608e-07" iyy="3.2682825870271e-08" izz="2.8496386829302e-07" ixy="-7.2178859595088e-09" ixz="5.3085347483285e-09" iyz="-1.5350008899655e-08" />
+    </inertial>
+    <visual name="stewart_4_horn">
+      <origin xyz="0.0012181797330426 -0.0098456001174289 -0.0015364721896501" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_4_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_linkage_pin">
+      <origin xyz="-0.00051966852450237 -0.023135414023537 -0.00171030026245" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_4_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_ball_base">
+      <origin xyz="-0.00092168022985237 -0.023375313043712 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_4_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_nut_base">
+      <origin xyz="-0.0045093076496074 -0.025677070609797 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_4_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_4_socket_yaw" />
+  <link name="stewart_4_socket_pitch" />
+  <link name="stewart_4_rod">
+    <inertial>
+      <origin xyz="0.0046666973753788 0.0036752112899812 0.021517321192885" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="7.0919484173896e-07" iyy="7.1992864776541e-07" izz="6.2193006387615e-08" ixy="-2.3765433581091e-08" ixz="-1.4749966272358e-07" iyz="-1.1603776593257e-07" />
+    </inertial>
+    <visual name="stewart_4_tie_rod">
+      <origin xyz="0.004892485834212 0.0036359739844358 0.021520322576021" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_4_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_5_crank">
+    <inertial>
+      <origin xyz="-0.011789276577894 -0.0065604973050101 -0.00098092076906636" />
+      <mass value="0.0026634551288711" />
+      <inertia ixx="9.892998508888e-08" iyy="2.0642081312726e-07" izz="2.8496386830377e-07" ixy="-1.075255596648e-07" ixz="-1.5947765030129e-08" iyz="-3.0776785001785e-09" />
+    </inertial>
+    <visual name="stewart_5_horn">
+      <origin xyz="-0.00925424499039 -0.0026689611309677 -0.00153679568505" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_5_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_linkage_pin">
+      <origin xyz="-0.01972703480818 -0.012017870932578 -0.0017105077395" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_5_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_ball_base">
+      <origin xyz="-0.019782742715855 -0.012485913938208 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_5_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_nut_base">
+      <origin xyz="-0.019846428111706 -0.016432367614538 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_5_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_5_socket_yaw" />
+  <link name="stewart_5_socket_pitch" />
+  <link name="stewart_5_rod">
+    <inertial>
+      <origin xyz="0.00084947765571544 0.0058790841238427 0.021517321192806" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="7.3783086451214e-07" iyy="6.9129685448395e-07" izz="6.2188776895897e-08" ixy="-7.4313082400483e-09" ixz="-2.6688309187654e-08" iyz="-1.8574959002396e-07" />
+    </inertial>
+    <visual name="stewart_5_tie_rod">
+      <origin xyz="0.00090246180503743 0.0059175132333838 0.021513154672121" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_5_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_6_crank">
+    <inertial>
+      <origin xyz="0.0115761956164 0.0069295643557459 -0.00098092076914802" />
+      <mass value="0.002663455128996" />
+      <inertia ixx="8.6428239884185e-08" iyy="2.1892255832218e-07" izz="2.8496386829302e-07" ixy="-1.003076737054e-07" ixz="1.0639230281251e-08" iyz="1.2272330398759e-08" />
+    </inertial>
+    <visual name="stewart_6_horn">
+      <origin xyz="0.0071074468260974 0.0061280180962537 -0.0015364721896501" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_horn.stl" />
+      </geometry>
+      <material name="mat_stewart_6_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_linkage_pin">
+      <origin xyz="0.020295914486377 0.011117799879117 -0.00171030026245" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_stewart_6_linkage_pin">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_ball_base">
+      <origin xyz="0.020704579935202 0.010889402453219 -0.0015346424224" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_ball_base.stl" />
+      </geometry>
+      <material name="mat_stewart_6_ball_base">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_nut_base">
+      <origin xyz="0.024336003670302 0.0086979512284442 0.00015266873214992" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_nut_base.stl" />
+      </geometry>
+      <material name="mat_stewart_6_nut_base">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="stewart_6_socket_yaw" />
+  <link name="stewart_6_socket_pitch" />
+  <link name="stewart_6_rod">
+    <inertial>
+      <origin xyz="-0.0055161750286482 0.0022038728346999 0.021517321192912" />
+      <mass value="0.003619265623611" />
+      <inertia ixx="6.9672990195173e-07" iyy="7.3239236491908e-07" izz="6.219422902118e-08" ixy="1.6576661883575e-08" ixz="1.742537303406e-07" iyz="-6.9700858252943e-08" />
+    </inertial>
+    <visual name="stewart_6_tie_rod">
+      <origin xyz="-0.0052817950470119 0.002210677382269 0.021519451466421" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_tie_rod.stl" />
+      </geometry>
+      <material name="mat_stewart_6_tie_rod">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="platform_surge" />
+  <link name="platform_sway" />
+  <link name="platform_heave" />
+  <link name="platform_yaw" />
+  <link name="platform_pitch" />
+  <link name="head_plate">
+    <inertial>
+      <origin xyz="0.0048847731144743 0.00014452243283572 0.047291559774881" />
+      <mass value="0.21748881756073" />
+      <inertia ixx="0.00055459137113365" iyy="0.00048148350445479" izz="0.00052668560565418" ixy="1.4263263517559e-07" ixz="-8.0487491818083e-06" iyz="1.3160256120578e-06" />
+    </inertial>
+    <visual name="stewart_1_upper_stud">
+      <origin xyz="0.03647100343333 0.0088991375063665 -0.0083152668499" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_1_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_1_ball_head">
+      <origin xyz="0.03687117126303 0.0091930320327855 -0.008" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_1_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_1_nut_head">
+      <origin xyz="0.04044723818569 0.012013941738007 -0.0074309011624" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_1_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_1_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_upper_stud">
+      <origin xyz="-0.01079879245218 0.036034475802 -0.0083152668499" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_2_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_ball_head">
+      <origin xyz="-0.010474205025307 0.036527963340815 -0.008" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_2_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_2_nut_head">
+      <origin xyz="-0.0099520858934955 0.040610204643795 -0.0074309011624" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_2_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_2_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_upper_stud">
+      <origin xyz="-0.025942501947185 0.0271353671486 -0.0083152668499" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_3_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_ball_head">
+      <origin xyz="-0.026397074175625 0.02733491241287 -0.008" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_3_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_3_nut_head">
+      <origin xyz="-0.03025796962632 0.02925146014683 -0.0074309011624" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_3_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_3_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_upper_stud">
+      <origin xyz="-0.025992320924215 -0.027086759865485 -0.0081569505689" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_4_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_ball_head">
+      <origin xyz="-0.02639712492375 -0.02733491241287 -0.008" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_4_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_4_nut_head">
+      <origin xyz="-0.029917892517195 -0.029715851324165 -0.0064932745386" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_4_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_4_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_upper_stud">
+      <origin xyz="-0.010803497557992 -0.03605716844546 -0.0081602348135" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_5_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_ball_head">
+      <origin xyz="-0.010474219521048 -0.036527947568045 -0.0080000000000001" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_5_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_5_nut_head">
+      <origin xyz="-0.0099761104999805 -0.04049110578193 -0.0064617457906" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_5_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_5_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_upper_stud">
+      <origin xyz="0.03644142631603 -0.0089899604122525 -0.00815482721495" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_upper_stud.stl" />
+      </geometry>
+      <material name="mat_stewart_6_upper_stud">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_ball_head">
+      <origin xyz="0.036871248022455 -0.009193032032789 -0.008" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_ball_head.stl" />
+      </geometry>
+      <material name="mat_stewart_6_ball_head">
+        <color rgba="0.86 0.89 0.93 1" />
+      </material>
+    </visual>
+    <visual name="stewart_6_nut_head">
+      <origin xyz="0.0405658602994 -0.011143580224725 -0.0065136587365" />
+      <geometry>
+        <mesh filename="alice_meshes/stewart_6_nut_head.stl" />
+      </geometry>
+      <material name="mat_stewart_6_nut_head">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="head_visor">
+      <origin xyz="0.046471882235415 0 0.049" />
+      <geometry>
+        <mesh filename="alice_meshes/head_visor.stl" />
+      </geometry>
+      <material name="mat_head_visor">
+        <color rgba="0.058823529411765 0.074509803921569 0.098039215686275 0.38" />
+      </material>
+    </visual>
+    <visual name="head_eye_L">
+      <origin xyz="0.050500846571025 0.0265 0.04800004446675" />
+      <geometry>
+        <mesh filename="alice_meshes/head_eye_L.stl" />
+      </geometry>
+      <material name="mat_head_eye_L">
+        <color rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" />
+      </material>
+    </visual>
+    <visual name="head_eye_R">
+      <origin xyz="0.050504730854375 -0.0265 0.0480000388422" />
+      <geometry>
+        <mesh filename="alice_meshes/head_eye_R.stl" />
+      </geometry>
+      <material name="mat_head_eye_R">
+        <color rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" />
+      </material>
+    </visual>
+    <visual name="brow_rgb_L">
+      <origin xyz="0.04235 0.03 0.0685" />
+      <geometry>
+        <mesh filename="alice_meshes/brow_rgb_L.stl" />
+      </geometry>
+      <material name="mat_brow_rgb_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="brow_rgb_R">
+      <origin xyz="0.04235 -0.03 0.0685" />
+      <geometry>
+        <mesh filename="alice_meshes/brow_rgb_R.stl" />
+      </geometry>
+      <material name="mat_brow_rgb_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="head_touch_crown">
+      <origin xyz="0 0 0.09825" />
+      <geometry>
+        <mesh filename="alice_meshes/head_touch_crown.stl" />
+      </geometry>
+      <material name="mat_head_touch_crown">
+        <color rgba="0.74 0.43 0.19 1" />
+      </material>
+    </visual>
+    <visual name="head_imu">
+      <origin xyz="0 0.016 0.00465" />
+      <geometry>
+        <mesh filename="alice_meshes/head_imu.stl" />
+      </geometry>
+      <material name="mat_head_imu">
+        <color rgba="0.11 0.26 0.2 1" />
+      </material>
+    </visual>
+    <visual name="head_plate">
+      <origin xyz="0 0 -0.00666296220875" />
+      <geometry>
+        <mesh filename="alice_meshes/head_plate.stl" />
+      </geometry>
+      <material name="mat_head_plate">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="head">
+      <origin xyz="0.01932590981959 0 0.05" />
+      <geometry>
+        <mesh filename="alice_meshes/head.stl" />
+      </geometry>
+      <material name="mat_head">
+        <color rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" />
+      </material>
+    </visual>
+    <visual name="head_rear_cap">
+      <origin xyz="-0.03711000203259 7.1283460500382e-07 0.05" />
+      <geometry>
+        <mesh filename="alice_meshes/head_rear_cap.stl" />
+      </geometry>
+      <material name="mat_head_rear_cap">
+        <color rgba="0.92549019607843 0.93725490196078 0.95686274509804 1" />
+      </material>
+    </visual>
+    <visual name="drive_antenna_L">
+      <origin xyz="-0.004 0.032 0.08825" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_antenna_L.stl" />
+      </geometry>
+      <material name="mat_drive_antenna_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="antenna_L_horn">
+      <origin xyz="-0.004 0.032 0.10310505991765" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_L_horn.stl" />
+      </geometry>
+      <material name="mat_antenna_L_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="antenna_L_linkage_pin">
+      <origin xyz="-0.004 0.03226089004586 0.1033668601183" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_L_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_antenna_L_linkage_pin">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="drive_antenna_R">
+      <origin xyz="-0.004 -0.032 0.08825" />
+      <geometry>
+        <mesh filename="alice_meshes/drive_antenna_R.stl" />
+      </geometry>
+      <material name="mat_drive_antenna_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="antenna_R_horn">
+      <origin xyz="-0.004 -0.032 0.10310505991765" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_R_horn.stl" />
+      </geometry>
+      <material name="mat_antenna_R_horn">
+        <color rgba="0.79 0.82 0.86 1" />
+      </material>
+    </visual>
+    <visual name="antenna_R_linkage_pin">
+      <origin xyz="-0.004 -0.03173910995414 0.1039331398817" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_R_linkage_pin.stl" />
+      </geometry>
+      <material name="mat_antenna_R_linkage_pin">
+        <color rgba="0.84 0.67 0.25 1" />
+      </material>
+    </visual>
+    <visual name="head_camera_seat_L">
+      <origin xyz="0.02525 0.0295 0.0375" />
+      <geometry>
+        <mesh filename="alice_meshes/head_camera_seat_L.stl" />
+      </geometry>
+      <material name="mat_head_camera_seat_L">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <visual name="head_camera_seat_R">
+      <origin xyz="0.02525 -0.0295 0.0375" />
+      <geometry>
+        <mesh filename="alice_meshes/head_camera_seat_R.stl" />
+      </geometry>
+      <material name="mat_head_camera_seat_R">
+        <color rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.05" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="spring_L">
+    <inertial>
+      <origin xyz="-0.006457472736244 0.0018545186390521 0.017644568894757" />
+      <mass value="0.0038045149669559" />
+      <inertia ixx="3.742192660078e-07" iyy="4.1761798918208e-07" izz="6.9204174240981e-08" ixy="1.3547089708964e-08" ixz="1.2889188162822e-07" iyz="-3.7028842015509e-08" />
+    </inertial>
+    <visual name="antenna_L_spring">
+      <origin xyz="-0.003920620167259 0.00135058860193 0.0099006782284999" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_L_spring.stl" />
+      </geometry>
+      <material name="mat_antenna_L_spring">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+    <visual name="spring_L">
+      <origin xyz="-0.010396322521323 0.002985531519395 0.027223484013" />
+      <geometry>
+        <mesh filename="alice_meshes/spring_L.stl" />
+      </geometry>
+      <material name="mat_spring_L">
+        <color rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" />
+      </material>
+    </visual>
+  </link>
+  <link name="spring_R">
+    <inertial>
+      <origin xyz="-0.006457472736244 -0.0018545191953544 0.017644568836287" />
+      <mass value="0.0038045149669559" />
+      <inertia ixx="3.742192660078e-07" iyy="4.1761799761959e-07" izz="6.9204165803473e-08" ixy="-1.3547075746256e-08" ixz="1.2889188309575e-07" iyz="3.7028802320155e-08" />
+    </inertial>
+    <visual name="antenna_R_spring">
+      <origin xyz="-0.003920620167259 -0.00135058860193 0.0099006782284999" />
+      <geometry>
+        <mesh filename="alice_meshes/antenna_R_spring.stl" />
+      </geometry>
+      <material name="mat_antenna_R_spring">
+        <color rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" />
+      </material>
+    </visual>
+    <visual name="spring_R">
+      <origin xyz="-0.010396322521323 -0.002985531519395 0.027223484013" />
+      <geometry>
+        <mesh filename="alice_meshes/spring_R.stl" />
+      </geometry>
+      <material name="mat_spring_R">
+        <color rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" />
+      </material>
+    </visual>
+  </link>
+  <joint name="torso_mount" type="fixed">
+    <parent link="pelvis" />
+    <child link="torso" />
+    <origin xyz="0 0 0.03605" />
+  </joint>
+  <joint name="hip_pitch_L" type="revolute">
+    <parent link="pelvis" />
+    <child link="thigh_L" />
+    <origin xyz="0 0.0725 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-2.8" upper="1.95" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="knee_pitch_L" type="revolute">
+    <parent link="thigh_L" />
+    <child link="shank_L" />
+    <origin xyz="-0.091241437954473 0.0095 -0.07" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-1.32" upper="1.86" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="wheel_L" type="continuous">
+    <parent link="shank_L" />
+    <child link="wheel_L_body" />
+    <origin xyz="0.091241437954473 0.0495 -0.07" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.5" velocity="6" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="hip_pitch_R" type="revolute">
+    <parent link="pelvis" />
+    <child link="thigh_R" />
+    <origin xyz="0 -0.0725 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-2.8" upper="1.95" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="knee_pitch_R" type="revolute">
+    <parent link="thigh_R" />
+    <child link="shank_R" />
+    <origin xyz="-0.091241437954473 -0.0095 -0.07" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-1.32" upper="1.86" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="wheel_R" type="continuous">
+    <parent link="shank_R" />
+    <child link="wheel_R_body" />
+    <origin xyz="0.091241437954473 -0.0495 -0.07" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.5" velocity="6" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="kickstand_pitch" type="revolute">
+    <parent link="pelvis" />
+    <child link="parking_stand" />
+    <origin xyz="0.093 0 -0.02" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-1.7204226669544" upper="0.01" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="shoulder_pitch_L" type="revolute">
+    <parent link="torso" />
+    <child link="shoulder_L" />
+    <origin xyz="0.004 0.129 0.088" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-0.5" upper="3.8" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="shoulder_roll_L" type="revolute">
+    <parent link="shoulder_L" />
+    <child link="upper_arm_L" />
+    <origin xyz="-0.041721708419642 0 0.040290185486622" />
+    <axis xyz="-0.71933980033865 0 0.694658370459" />
+    <limit effort="2.941995" velocity="6" lower="-0.7" upper="0.7" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="elbow_pitch_L" type="revolute">
+    <parent link="upper_arm_L" />
+    <child link="forearm_L" />
+    <origin xyz="-0.060424543228447 0 0.058351303118556" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-0.28" upper="2.5" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="gripper_L" type="prismatic">
+    <parent link="forearm_L" />
+    <child link="jaw_L_1" />
+    <origin xyz="-0.052681316035636 0 -0.087302227581852" />
+    <axis xyz="0 1 0" />
+    <limit effort="20" velocity="0.1" lower="0" upper="0.025" />
+    <dynamics damping="0.5" />
+  </joint>
+  <joint name="gripper_L__opposed" type="prismatic">
+    <parent link="forearm_L" />
+    <child link="jaw_L_2" />
+    <origin xyz="-0.052681316035636 0 -0.087302227581852" />
+    <axis xyz="-0 -1 -0" />
+    <limit effort="20" velocity="0.1" lower="0" upper="0.025" />
+    <dynamics damping="0.5" />
+    <mimic joint="gripper_L" multiplier="1" offset="0" />
+  </joint>
+  <joint name="shoulder_pitch_R" type="revolute">
+    <parent link="torso" />
+    <child link="shoulder_R" />
+    <origin xyz="0.004 -0.129 0.088" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-0.5" upper="3.8" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="shoulder_roll_R" type="revolute">
+    <parent link="shoulder_R" />
+    <child link="upper_arm_R" />
+    <origin xyz="-0.041721708419642 0 0.040290185486622" />
+    <axis xyz="0.71933980033865 -0 -0.694658370459" />
+    <limit effort="2.941995" velocity="6" lower="-0.7" upper="0.7" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="elbow_pitch_R" type="revolute">
+    <parent link="upper_arm_R" />
+    <child link="forearm_R" />
+    <origin xyz="-0.060424543228447 0 0.058351303118556" />
+    <axis xyz="0 1 0" />
+    <limit effort="2.941995" velocity="6" lower="-0.28" upper="2.5" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="gripper_R" type="prismatic">
+    <parent link="forearm_R" />
+    <child link="jaw_R_1" />
+    <origin xyz="-0.052681316035636 0 -0.087302227581852" />
+    <axis xyz="-0 -1 -0" />
+    <limit effort="20" velocity="0.1" lower="0" upper="0.025" />
+    <dynamics damping="0.5" />
+  </joint>
+  <joint name="gripper_R__opposed" type="prismatic">
+    <parent link="forearm_R" />
+    <child link="jaw_R_2" />
+    <origin xyz="-0.052681316035636 0 -0.087302227581852" />
+    <axis xyz="0 1 0" />
+    <limit effort="20" velocity="0.1" lower="0" upper="0.025" />
+    <dynamics damping="0.5" />
+    <mimic joint="gripper_R" multiplier="1" offset="0" />
+  </joint>
+  <joint name="stewart_1" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_1_crank" />
+    <origin xyz="0.027199100612473 0.024490180192734 0.1145" />
+    <axis xyz="-0.74314482547739 -0.66913060635886 -0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_1_ball_yaw" type="continuous">
+    <parent link="stewart_1_crank" />
+    <child link="stewart_1_socket_yaw" />
+    <origin xyz="0.020704487118674 -0.010889402453216 -0.0015346424223707" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_1_ball_pitch" type="continuous">
+    <parent link="stewart_1_socket_yaw" />
+    <child link="stewart_1_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_1_ball_roll" type="continuous">
+    <parent link="stewart_1_socket_pitch" />
+    <child link="stewart_1_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_2" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_2_crank" />
+    <origin xyz="0.00760956788393 0.035800202186857 0.1145" />
+    <axis xyz="0.20791169081776 0.97814760073381 0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_2_ball_yaw" type="continuous">
+    <parent link="stewart_2_crank" />
+    <child link="stewart_2_socket_yaw" />
+    <origin xyz="-0.019782742715855 0.012485910590492 -0.0015346424223707" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_2_ball_pitch" type="continuous">
+    <parent link="stewart_2_socket_yaw" />
+    <child link="stewart_2_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_2_ball_roll" type="continuous">
+    <parent link="stewart_2_socket_pitch" />
+    <child link="stewart_2_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_3" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_3_crank" />
+    <origin xyz="-0.034808668496403 0.011310021994123 0.1145" />
+    <axis xyz="0.95105651629515 -0.30901699437495 -0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_3_ball_yaw" type="continuous">
+    <parent link="stewart_3_crank" />
+    <child link="stewart_3_socket_yaw" />
+    <origin xyz="-0.00092174440281937 0.023375313043708 -0.0015346424223708" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_3_ball_pitch" type="continuous">
+    <parent link="stewart_3_socket_yaw" />
+    <child link="stewart_3_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_3_ball_roll" type="continuous">
+    <parent link="stewart_3_socket_pitch" />
+    <child link="stewart_3_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_4" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_4_crank" />
+    <origin xyz="-0.034808668496403 -0.011310021994123 0.1145" />
+    <axis xyz="-0.95105651629515 -0.30901699437495 0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_4_ball_yaw" type="continuous">
+    <parent link="stewart_4_crank" />
+    <child link="stewart_4_socket_yaw" />
+    <origin xyz="-0.00092174440281937 -0.023375313043708 -0.0015346424223707" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_4_ball_pitch" type="continuous">
+    <parent link="stewart_4_socket_yaw" />
+    <child link="stewart_4_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_4_ball_roll" type="continuous">
+    <parent link="stewart_4_socket_pitch" />
+    <child link="stewart_4_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_5" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_5_crank" />
+    <origin xyz="0.00760956788393 -0.035800202186857 0.1145" />
+    <axis xyz="-0.20791169081776 0.97814760073381 -0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_5_ball_yaw" type="continuous">
+    <parent link="stewart_5_crank" />
+    <child link="stewart_5_socket_yaw" />
+    <origin xyz="-0.019782742715855 -0.012485910590492 -0.0015346424223708" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_5_ball_pitch" type="continuous">
+    <parent link="stewart_5_socket_yaw" />
+    <child link="stewart_5_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_5_ball_roll" type="continuous">
+    <parent link="stewart_5_socket_pitch" />
+    <child link="stewart_5_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_6" type="revolute">
+    <parent link="torso" />
+    <child link="stewart_6_crank" />
+    <origin xyz="0.027199100612473 -0.024490180192734 0.1145" />
+    <axis xyz="0.74314482547739 -0.66913060635886 0" />
+    <limit effort="0.4" velocity="6" lower="-1.239183768916" upper="1.3788101090755" />
+    <dynamics damping="0.01" />
+  </joint>
+  <joint name="stewart_6_ball_yaw" type="continuous">
+    <parent link="stewart_6_crank" />
+    <child link="stewart_6_socket_yaw" />
+    <origin xyz="0.020704487118674 0.010889402453216 -0.0015346424223708" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_6_ball_pitch" type="continuous">
+    <parent link="stewart_6_socket_yaw" />
+    <child link="stewart_6_socket_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="stewart_6_ball_roll" type="continuous">
+    <parent link="stewart_6_socket_pitch" />
+    <child link="stewart_6_rod" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="6" />
+    <dynamics damping="0" />
+  </joint>
+  <joint name="head_surge" type="prismatic">
+    <parent link="torso" />
+    <child link="platform_surge" />
+    <origin xyz="0 0 0.164" />
+    <axis xyz="1 0 0" />
+    <limit effort="16" velocity="0.1" lower="-0.012" upper="0.012" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="head_sway" type="prismatic">
+    <parent link="platform_surge" />
+    <child link="platform_sway" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="16" velocity="0.1" lower="-0.012" upper="0.012" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="head_heave" type="prismatic">
+    <parent link="platform_sway" />
+    <child link="platform_heave" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="16" velocity="0.1" lower="-0.018" upper="0.018" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="head_yaw" type="revolute">
+    <parent link="platform_heave" />
+    <child link="platform_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="0.4" velocity="6" lower="-0.4" upper="0.4" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="head_pitch" type="revolute">
+    <parent link="platform_yaw" />
+    <child link="platform_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.4" velocity="6" lower="-0.22" upper="0.22" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="head_roll" type="revolute">
+    <parent link="platform_pitch" />
+    <child link="head_plate" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.4" velocity="6" lower="-0.33" upper="0.33" />
+    <dynamics damping="0.035" />
+  </joint>
+  <joint name="antenna_L" type="revolute">
+    <parent link="head_plate" />
+    <child link="spring_L" />
+    <origin xyz="-0.004 0.032 0.10365" />
+    <axis xyz="0 -0.99452189536827 0.10452846326765" />
+    <limit effort="0.18" velocity="6" lower="-0.4" upper="1.3" />
+    <dynamics damping="0.001" />
+  </joint>
+  <joint name="antenna_R" type="revolute">
+    <parent link="head_plate" />
+    <child link="spring_R" />
+    <origin xyz="-0.004 -0.032 0.10365" />
+    <axis xyz="0 -0.99452189536827 -0.10452846326765" />
+    <limit effort="0.18" velocity="6" lower="-0.4" upper="1.3" />
+    <dynamics damping="0.001" />
+  </joint>
+</robot>

@@ -1,0 +1,6 @@
+﻿Reference,Value,Side,Assembly,Footprint,X mm,Y mm,Angle,Nets in pin order
+J1,J_TOUCH_CROWN,F,Review,Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical,5.25,3.1,0,+3V3_HEAD | GND | SDA | SCL | TOUCH_N
+U1,AT42QT1070-M,F,Review,Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm,7.2,8.6,0,NC | NC | NC | NC | KEY0 | NC | NC | GND | +3V3_HEAD | NC | GND | SDA | +3V3_HEAD | TOUCH_N | SCL | NC | NC | NC | NC | NC | GND
+C1,100n,F,Review,Capacitor_SMD:C_0603_1608Metric,10.9,9,90,+3V3_HEAD | GND
+R1,4k7,F,Review,Resistor_SMD:R_0603_1608Metric,3,8.9,90,KEY0 | ELECTRODE
+TP1,15mm spring,F,Review,TestPoint:TestPoint_Pad_D2.0mm,12.6,3,0,ELECTRODE

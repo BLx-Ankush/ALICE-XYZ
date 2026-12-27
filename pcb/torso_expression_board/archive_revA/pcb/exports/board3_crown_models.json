@@ -1,0 +1,302 @@
+{
+  "models": {
+    "C_0603_1608Metric": "stock",
+    "JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical": "stock",
+    "VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm": "envelope",
+    "R_0603_1608Metric": "stock"
+  },
+  "pcb_sha256": "412d4dbce6056691b8cfbacbbc01106032c972f9f90af2db29965feff0a54ef5",
+  "placement": {
+    "J1": {
+      "value": "J_TOUCH_CROWN",
+      "lid": "Connector_Generic:Conn_01x05",
+      "fp": "Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+      "at": [
+        5.25,
+        3.1,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_HEAD",
+        "2": "GND",
+        "3": "SDA",
+        "4": "SCL",
+        "5": "TOUCH_N"
+      },
+      "group": "TOUCH",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/1df98e30-84d5-51d2-9f87-02cd32dae560",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ]
+      }
+    },
+    "U1": {
+      "value": "AT42QT1070-M",
+      "lid": "Sensor_Touch:AT42QT1070-M",
+      "fp": "Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm",
+      "at": [
+        7.2,
+        8.6,
+        0
+      ],
+      "nets": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": "KEY0",
+        "6": null,
+        "7": null,
+        "8": "GND",
+        "9": "+3V3_HEAD",
+        "10": null,
+        "11": "GND",
+        "12": "SDA",
+        "13": "+3V3_HEAD",
+        "14": "TOUCH_N",
+        "15": "SCL",
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null,
+        "21": "GND"
+      },
+      "group": "TOUCH",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/b286ca3f-c46c-5c3d-bec6-2d248685d120",
+      "ds": "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-9596-AT42-QTouch-BSW-AT42QT1070_Datasheet.pdf",
+      "pininfo": {
+        "1": [
+          "KEY4",
+          "passive"
+        ],
+        "2": [
+          "KEY3",
+          "passive"
+        ],
+        "3": [
+          "KEY2",
+          "passive"
+        ],
+        "4": [
+          "KEY1",
+          "passive"
+        ],
+        "5": [
+          "KEY0",
+          "passive"
+        ],
+        "6": [
+          "NC",
+          "no_connect"
+        ],
+        "7": [
+          "NC",
+          "no_connect"
+        ],
+        "8": [
+          "VSS",
+          "power_in"
+        ],
+        "9": [
+          "VDD",
+          "power_in"
+        ],
+        "10": [
+          "NC",
+          "no_connect"
+        ],
+        "11": [
+          "MODE",
+          "input"
+        ],
+        "12": [
+          "SDA/OUT0",
+          "bidirectional"
+        ],
+        "13": [
+          "~{RESET}",
+          "input"
+        ],
+        "14": [
+          "~{CHANGE}/OUT4",
+          "open_collector"
+        ],
+        "15": [
+          "SCL/OUT3",
+          "bidirectional"
+        ],
+        "16": [
+          "OUT2/KEY6",
+          "output"
+        ],
+        "17": [
+          "OUT1/KEY5",
+          "output"
+        ],
+        "18": [
+          "NC",
+          "no_connect"
+        ],
+        "19": [
+          "NC",
+          "no_connect"
+        ],
+        "20": [
+          "NC",
+          "no_connect"
+        ],
+        "21": [
+          "VSS",
+          "passive"
+        ]
+      }
+    },
+    "C1": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        10.9,
+        9,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_HEAD",
+        "2": "GND"
+      },
+      "group": "TOUCH",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/afcb3e8c-2b7e-541a-ad10-24ba59f24760",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R1": {
+      "value": "4k7",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        3,
+        8.9,
+        90
+      ],
+      "nets": {
+        "1": "KEY0",
+        "2": "ELECTRODE"
+      },
+      "group": "TOUCH",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/d043e971-4e94-59d0-9cac-a2f4348c7007",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "TP1": {
+      "value": "15mm spring",
+      "lid": "Connector:TestPoint",
+      "fp": "TestPoint:TestPoint_Pad_D2.0mm",
+      "at": [
+        12.6,
+        3,
+        0
+      ],
+      "nets": {
+        "1": "ELECTRODE"
+      },
+      "group": "TOUCH",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/07c96f79-f396-582c-bf8b-e9828388d160",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ]
+      }
+    },
+    "#FLG000": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_HEAD"
+      },
+      "group": "FLAGS",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/69b36c84-fc6c-5c10-b127-5178a05cfced",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG001": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "GND"
+      },
+      "group": "FLAGS",
+      "back": false,
+      "path": "/4aa03dbc-fa8b-5a4d-921c-a3c5802624f7/f8207dd7-2f66-51a2-b24d-35eb669e0e3a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    }
+  }
+}

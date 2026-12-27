@@ -1,0 +1,31 @@
+from place import *
+b=p.LoadBoard(str(T/'placed.kicad_pcb'))
+tr,vs=json.loads((T/'routes.json').read_text())
+for n,w,z,x,y,X,Y in tr:
+    t=p.PCB_TRACK(b);t.SetNet(b.FindNet('/'+n));t.SetLayer(p.B_Cu if z else p.F_Cu)
+    t.SetWidth(p.FromMM(w));t.SetStart(xy(x,y));t.SetEnd(xy(X,Y));b.Add(t)
+for n,x,y in vs:
+    t=p.PCB_VIA(b);t.SetNet(b.FindNet('/'+n));t.SetPosition(xy(x,y));t.SetWidth(p.FromMM(.55));t.SetDrill(p.FromMM(.25));t.SetLayerPair(p.F_Cu,p.B_Cu);b.Add(t)
+for layer in [p.B_Cu,p.F_Cu]:
+    z=p.ZONE(b);z.SetLayer(layer);z.SetNet(b.FindNet('/GND'));z.SetLocalClearance(p.FromMM(.2));z.SetMinThickness(p.FromMM(.18));z.SetPadConnection(p.ZONE_CONNECTION_FULL)
+    for x,y in [(-4,-4),(89,-4),(89,64),(-4,64)]:z.AppendCorner(xy(x,y),-1)
+    b.Add(z)
+def legend(x,y,label,size=.8,back=False,rot=0):
+    m=p.PCB_TEXT(b);m.SetLayer(p.B_SilkS if back else p.F_SilkS);m.SetMirrored(back);m.SetText(label)
+    m.SetPosition(xy(x,y));m.SetTextSize(p.VECTOR2I(p.FromMM(size),p.FromMM(size)))
+    m.SetTextThickness(p.FromMM(size*.16));m.SetTextAngle(p.EDA_ANGLE(rot,p.DEGREES_T));b.Add(m)
+legend(48.9,23.9,'ALICE / 01',.85)
+legend(46,25.8,'PELVIS   REV A',.8)
+legend(24,29,'ALICE   /   POWER  +  LOCOMOTION',1,True)
+legend(24,32,'4S LiFePO4   /   ENGINEERING SAMPLE',.85,True)
+for i,x in enumerate([18,31.1,44.2,57.3]):legend(x,58.6,'ToF  '+['FL','FR','RL','RR'][i])
+for y,s in [(19,'LEG L'),(30,'KICK'),(41,'LEG R')]:legend(77,y,s,.8,True,90)
+for y,s in [(16.6,'HUB L'),(43.4,'HUB R')]:legend(83.65,y,s,.8,True,90)
+legend(7.8,30,'TRUNK',.8,True,90)
+legend(6,15.6,'CHG',.8,True)
+legend(15.5,15.6,'DUMP',.8,True)
+legend(12.5,8.95,'-    BAT    +',.8,True)
+b.BuildListOfNets()
+b.BuildConnectivity()
+p.ZONE_FILLER(b).Fill(b.Zones())
+p.SaveBoard(str(B/(name+'.kicad_pcb')),b)

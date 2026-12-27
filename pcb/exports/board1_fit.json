@@ -1,0 +1,1288 @@
+{
+  "source_sha256": "7d4ef058b6dc65aea2f3957259eb582e7bdec8323df519898a22a4b8519c80e1",
+  "cad_sha256": "b9b50bacbcdb0f3242ecd4c06f79a1c0892d72b164799962938f36a2e39c2fa5",
+  "mounting_errors_mm": [
+    0.0,
+    0.0,
+    0.0,
+    7.105427357601002e-15
+  ],
+  "origin_mm": [
+    -66.5,
+    30.0,
+    210.6
+  ],
+  "tail_min_mm": 1.960000000000008,
+  "lowest_z_mm": 207.46,
+  "poses": {
+    "standing_neutral": {
+      "shift_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physical": {
+        "pelvis": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "USB_access": {
+        "pelvis": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "looms": {
+        "loom_hip_L": [
+          -35.686152,
+          8.0,
+          134.694163,
+          41.0,
+          96.35,
+          214.4
+        ],
+        "loom_hip_R": [
+          -35.686152,
+          -96.35,
+          134.694163,
+          41.0,
+          -8.0,
+          214.4
+        ]
+      }
+    },
+    "fold_to_carry_pod": {
+      "shift_mm": [
+        0.0,
+        0.0,
+        -147.0
+      ],
+      "physical": {
+        "pelvis": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "USB_access": {
+        "pelvis": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "looms": {
+        "loom_hip_L": [
+          -43.93147,
+          8.0,
+          4.599431,
+          41.0,
+          96.35,
+          67.4
+        ],
+        "loom_hip_R": [
+          -43.93147,
+          -96.35,
+          4.599431,
+          41.0,
+          -8.0,
+          67.4
+        ]
+      }
+    }
+  },
+  "internal_module": {
+    "mate_leg_hub_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_leg_hub_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TRUNK_POS": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TRUNK_RTN": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_CAN": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_KICK": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_2": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_3": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_IO_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_IO_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_CHG": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_base": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_LTO150": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_clip": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_terminal_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_terminal_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_2": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_3": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "IMU_SPI_module": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "IMU_package": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    }
+  },
+  "USB_internal": {
+    "FR4": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_000": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_001": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_002": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_003": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_004": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_005": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_006": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_007": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_008": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_009": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_010": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_011": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_012": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_013": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_014": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_015": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_016": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_017": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_018": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_019": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_020": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_021": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_022": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_023": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_024": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_025": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_026": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_027": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_028": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_029": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_030": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_031": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_032": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_033": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_034": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_035": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_036": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_037": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_038": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_039": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_040": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_041": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_042": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_043": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_044": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_045": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_046": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_047": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_048": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_049": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_050": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_051": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_052": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_053": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_054": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_055": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_056": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_057": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_058": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_059": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_060": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_061": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_062": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_063": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_064": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_065": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_066": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_067": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_068": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_069": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_070": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_071": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_072": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_073": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_074": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_075": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_076": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_077": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_078": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_079": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_080": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_081": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_082": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_083": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_084": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_085": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_086": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_087": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_088": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_089": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_090": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_091": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_092": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_093": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_094": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_095": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_096": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_097": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_098": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_099": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_100": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_101": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_102": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_103": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_104": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_105": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_106": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_107": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_108": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_109": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_110": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_111": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_112": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_113": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_114": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_115": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_116": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_117": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_118": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_119": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_120": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_121": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_122": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_123": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_124": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_125": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_126": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_127": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_128": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_129": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_130": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_131": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_132": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_133": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_134": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_135": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_136": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_137": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_138": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_139": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_140": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_141": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_142": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_143": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_144": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_145": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_146": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_147": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_148": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_149": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_150": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_151": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_152": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_153": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_154": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_155": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_156": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_157": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_158": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_159": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_160": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_161": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_162": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_163": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_164": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_165": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_166": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_167": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_168": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_169": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_170": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_171": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_172": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_173": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_174": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_175": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_176": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_177": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_178": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_179": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_180": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_181": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_182": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_183": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_184": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_185": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_186": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_187": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_188": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_189": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_190": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_191": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_192": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_193": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_194": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_195": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "STEP_196": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_leg_hub_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_leg_hub_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TRUNK_POS": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TRUNK_RTN": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_CAN": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_KICK": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_2": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_TOF_3": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_IO_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_IO_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_CHG": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_base": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_LTO150": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_clip": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_terminal_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "chassis_terminal_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_2": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "lead_3": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "IMU_SPI_module": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "IMU_package": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    }
+  },
+  "module": "ESP32-S3-WROOM-1-N8",
+  "max_above_top_mm": 7.92,
+  "lid_margin_mm": 3.880000000000001,
+  "assembly_only_USB": true,
+  "service_sweep_length_mm": 30.0,
+  "integrity": {
+    "verified": 361,
+    "sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+  },
+  "fit_pass": true,
+  "notes": [
+    "Stock KiCad STEP components with proxy envelopes listed in board1_step_models.json.",
+    "Mated plugs and direct leads use interface envelopes. Service is horizontal during bench assembly only. Closed shell has a continuous 3 mm partition. The 2 ohm chassis stack is a space allocation. Thermal design, retention and cable runs beyond the handoffs remain unqualified.",
+    "The frozen hip model includes 6 mm protective sleeves on the 5.5 mm harness. No new pass-throughs cut."
+  ],
+  "connector_height_mm": 7.920000000000011,
+  "chassis_dump": {
+    "stack_height_mm": 6.4,
+    "floor_clearance_mm": 0.09999999999999432,
+    "service_gap_mm": 0.4500000000000002,
+    "thermal_qualified": false
+  },
+  "board_outline_mm": [
+    91.40000070341988,
+    66.40000070341488
+  ],
+  "step_solid_count": 198,
+  "service_note": "Open-lid assembly only. OTA or CAN updates after assembly require firmware support.",
+  "zero_overlap": true,
+  "physical_interference_free": true,
+  "USB_path_clear": true
+}

@@ -1,0 +1,397 @@
+{
+  "engine": "KiCad 10 ngspice.dll + independent Python backward Euler",
+  "common_ohms": {
+    "battery": 0.035,
+    "harness_16AWG_0p4m_loop": 0.005268,
+    "soldered_termination": 0.0005,
+    "via_arrays": 0.00065,
+    "fuse": 0.002,
+    "pmos": 0.0041,
+    "shunt": 0.002,
+    "copper": 0.0025426047079198507
+  },
+  "servo_path_ohms": 0.006938918567741366,
+  "converter_ohms": 0.007481906678947053,
+  "wheel_path_ohms": 0.01394062969823472,
+  "dump_path_ohms": 2.023735102794494,
+  "copper_source": "9072f0d951a0f31a0515cf6ad96a403740d2840842ae11397cde3ab4a7232e45",
+  "cases": {
+    "stand_split": {
+      "max_duty": 0.99,
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 7.0,
+        "wheel_A": 7.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.29099999901265,
+        "regulator_peak_V": 10.085313765617304,
+        "duty_max": 0.9900000000000149,
+        "bus_peak_V": 10.18718539584305,
+        "wheel_peak_V": 10.18718539584305,
+        "servo_min_V": 9.26548149916978,
+        "servo_peak_V": 10.085313765617304,
+        "logic_min_V": 4.9799999958644685,
+        "dump_J": 7.907507380757747e-13,
+        "dump_peak_W": 8.859930533514353e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 10.085313632816234,
+        "duty_max": 0.99,
+        "bus_peak_V": 10.187185476571576,
+        "wheel_peak_V": 10.187185476571576,
+        "servo_min_V": 9.265481502135302,
+        "servo_peak_V": 10.085313632816234,
+        "logic_min_V": 4.98,
+        "dump_J": 7.907502436730528e-13,
+        "dump_peak_W": 8.859930673935701e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873497575085821e-10,
+        "regulator_peak_V": 1.3280106969659755e-07,
+        "duty_max": 1.4876988529977098e-14,
+        "bus_peak_V": 8.072852608620451e-08,
+        "wheel_peak_V": 8.072852608620451e-08,
+        "servo_min_V": 2.965521161968354e-09,
+        "servo_peak_V": 1.3280106969659755e-07,
+        "logic_min_V": 4.135531916915625e-09,
+        "dump_J": 4.944027219228727e-19,
+        "dump_peak_W": 1.4042134875962802e-19,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "stand_all_servo": {
+      "max_duty": 0.99,
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 14.0,
+        "wheel_A": 0.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.290999999012675,
+        "regulator_peak_V": 10.086121055075703,
+        "duty_max": 0.9900000000000148,
+        "bus_peak_V": 10.18723566006386,
+        "wheel_peak_V": 10.18723566006386,
+        "servo_min_V": 9.168124553095375,
+        "servo_peak_V": 10.086121055075703,
+        "logic_min_V": 4.9799999958644605,
+        "dump_J": 7.913410874655943e-13,
+        "dump_peak_W": 8.86001796465182e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 10.085315766056965,
+        "duty_max": 0.99,
+        "bus_peak_V": 10.187185476571576,
+        "wheel_peak_V": 10.187185476571576,
+        "servo_min_V": 9.168146397951782,
+        "servo_peak_V": 10.085315766056965,
+        "logic_min_V": 4.98,
+        "dump_J": 7.913405271411754e-13,
+        "dump_peak_W": 8.859930673935701e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873248885128305e-10,
+        "regulator_peak_V": 0.0008052890187375539,
+        "duty_max": 1.4765966227514582e-14,
+        "bus_peak_V": 5.0183492284361364e-05,
+        "wheel_peak_V": 5.0183492284361364e-05,
+        "servo_min_V": 2.184485640732703e-05,
+        "servo_peak_V": 0.0008052890187375539,
+        "logic_min_V": 4.135539910521402e-09,
+        "dump_J": 5.603244188833402e-19,
+        "dump_peak_W": 8.729071611932002e-17,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "brake_accept": {
+      "max_duty": 0.99,
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": false,
+        "duration_s": 0.04,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.290999999012636,
+        "regulator_peak_V": 11.61700366523357,
+        "duty_max": 0.7950194695609347,
+        "bus_peak_V": 14.929421926130793,
+        "wheel_peak_V": 15.020036019169318,
+        "servo_min_V": 11.58320765350503,
+        "servo_peak_V": 11.61700366523357,
+        "logic_min_V": 4.979999995864486,
+        "dump_J": 8.156798080646621e-13,
+        "dump_peak_W": 1.9028645742583818e-11,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 11.615996087812821,
+        "duty_max": 0.7950194072585752,
+        "bus_peak_V": 14.929421927263185,
+        "wheel_peak_V": 15.02003602030171,
+        "servo_min_V": 11.584199804880814,
+        "servo_peak_V": 11.615996087812821,
+        "logic_min_V": 4.98,
+        "dump_J": 8.15679799863273e-13,
+        "dump_peak_W": 1.9028645745470446e-11,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873639683632973e-10,
+        "regulator_peak_V": 0.001007577420748973,
+        "duty_max": 6.230235949367113e-08,
+        "bus_peak_V": 1.1323919579808717e-09,
+        "wheel_peak_V": 1.1323919579808717e-09,
+        "servo_min_V": 0.0009921513757848999,
+        "servo_peak_V": 0.001007577420748973,
+        "logic_min_V": 4.135514153347231e-09,
+        "dump_J": 8.201389144712432e-21,
+        "dump_peak_W": 2.886627693262786e-21,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "brake_block": {
+      "max_duty": 0.99,
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": true,
+        "duration_s": 0.04,
+        "step_s": 5e-07,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.290999999012645,
+        "regulator_peak_V": 11.62794531908682,
+        "duty_max": 0.7950194704944549,
+        "bus_peak_V": 15.402535402928136,
+        "wheel_peak_V": 15.49314949596666,
+        "servo_min_V": 11.581950306888547,
+        "servo_peak_V": 11.62794531908682,
+        "logic_min_V": 4.979999995864491,
+        "dump_J": 3.7939319813778747,
+        "dump_peak_W": 115.40058336231012,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 11.627800976244698,
+        "duty_max": 0.7950194072556359,
+        "bus_peak_V": 15.403556346467678,
+        "wheel_peak_V": 15.494170439506203,
+        "servo_min_V": 11.588173198429566,
+        "servo_peak_V": 11.627800976244698,
+        "logic_min_V": 4.98,
+        "dump_J": 3.794171370402177,
+        "dump_peak_W": 115.39556170357349,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873550865791003e-10,
+        "regulator_peak_V": 0.00014434284212150317,
+        "duty_max": 6.323881895919925e-08,
+        "bus_peak_V": 0.001020943539542074,
+        "wheel_peak_V": 0.001020943539542074,
+        "servo_min_V": 0.006222891541018072,
+        "servo_peak_V": 0.00014434284212150317,
+        "logic_min_V": 4.135509712455132e-09,
+        "dump_J": 0.00023938902430220566,
+        "dump_peak_W": 0.005021658736623635,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "passive_only_diagnostic": {
+      "max_duty": 0.99,
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": true,
+        "duration_s": 0.04,
+        "step_s": 2e-06,
+        "active": false
+      },
+      "ngspice": {
+        "mcu_min_V": 3.2909999990126444,
+        "regulator_peak_V": 11.627948620323703,
+        "duty_max": 0.7950194610024057,
+        "bus_peak_V": 17.49381480513259,
+        "wheel_peak_V": 17.584428898171115,
+        "servo_min_V": 11.58093845011967,
+        "servo_peak_V": 11.627948620323703,
+        "logic_min_V": 4.9799999958644765,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 4.405948650294574
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 11.62698855856373,
+        "duty_max": 0.7950193987271605,
+        "bus_peak_V": 17.493814807263924,
+        "wheel_peak_V": 17.58442890030245,
+        "servo_min_V": 11.581884418041414,
+        "servo_peak_V": 11.62698855856373,
+        "logic_min_V": 4.98,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 4.405960576584057
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873555306683102e-10,
+        "regulator_peak_V": 0.0009600617599740957,
+        "duty_max": 6.227524518287453e-08,
+        "bus_peak_V": 2.13133333204496e-09,
+        "wheel_peak_V": 2.13133333204496e-09,
+        "servo_min_V": 0.000945967921744284,
+        "servo_peak_V": 0.0009600617599740957,
+        "logic_min_V": 4.135523923309847e-09,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 1.1926289483099595e-05
+      },
+      "meets_limits": false,
+      "cross_check": true
+    },
+    "stand_split_98pct": {
+      "max_duty": 0.98,
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 7.0,
+        "wheel_A": 7.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.2909999990126533,
+        "regulator_peak_V": 9.983442585915327,
+        "duty_max": 0.9800000000000172,
+        "bus_peak_V": 10.187185416145333,
+        "wheel_peak_V": 10.187185416145333,
+        "servo_min_V": 9.174447497361328,
+        "servo_peak_V": 9.983442585915327,
+        "logic_min_V": 4.979999995864471,
+        "dump_J": 7.913405181934789e-13,
+        "dump_peak_W": 8.859930568828685e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 9.983441777939285,
+        "duty_max": 0.9799999999999999,
+        "bus_peak_V": 10.187185476570031,
+        "wheel_peak_V": 10.187185476570031,
+        "servo_min_V": 9.17444749996978,
+        "servo_peak_V": 9.983441777939285,
+        "logic_min_V": 4.98,
+        "dump_J": 7.91340023272986e-13,
+        "dump_peak_W": 8.859930673933013e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.873466488841132e-10,
+        "regulator_peak_V": 8.079760416279669e-07,
+        "duty_max": 1.7319479184152442e-14,
+        "bus_peak_V": 6.042469813394291e-08,
+        "wheel_peak_V": 6.042469813394291e-08,
+        "servo_min_V": 2.608452120966831e-09,
+        "servo_peak_V": 8.079760416279669e-07,
+        "logic_min_V": 4.1355292523803655e-09,
+        "dump_J": 4.949204929615815e-19,
+        "dump_peak_W": 1.0510432805381238e-19,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "stand_all_servo_98pct": {
+      "max_duty": 0.98,
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 14.0,
+        "wheel_A": 0.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "mcu_min_V": 3.2909999990126675,
+        "regulator_peak_V": 9.985144676512586,
+        "duty_max": 0.9800000000000093,
+        "bus_peak_V": 10.187297336946752,
+        "wheel_peak_V": 10.187297336946752,
+        "servo_min_V": 9.08052504884619,
+        "servo_peak_V": 9.985144676512586,
+        "logic_min_V": 4.9799999958644445,
+        "dump_J": 7.925212777218157e-13,
+        "dump_peak_W": 8.860125247915481e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "mcu_min_V": 3.291,
+        "regulator_peak_V": 9.98345840919137,
+        "duty_max": 0.9799999999999999,
+        "bus_peak_V": 10.187185476570031,
+        "wheel_peak_V": 10.187185476570031,
+        "servo_min_V": 9.080637934794657,
+        "servo_peak_V": 9.98345840919137,
+        "logic_min_V": 4.98,
+        "dump_J": 7.92520727839523e-13,
+        "dump_peak_W": 8.859930673933013e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "mcu_min_V": 9.87332438029398e-10,
+        "regulator_peak_V": 0.0016862673212170165,
+        "duty_max": 9.43689570931383e-15,
+        "bus_peak_V": 0.00011186037672139548,
+        "wheel_peak_V": 0.00011186037672139548,
+        "servo_min_V": 0.00011288594846625699,
+        "servo_peak_V": 0.0016862673212170165,
+        "logic_min_V": 4.1355558977329565e-09,
+        "dump_J": 5.498822926778883e-19,
+        "dump_peak_W": 1.9457398246771823e-16,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    }
+  },
+  "modeled_pass": true,
+  "limitations": [
+    "Geometry-derived copper, no bench measurements. Assumed 0.4 m round-trip AWG16, 20 C, 10 us current edges and 400 mA logic including 300 mA on 3V3. Servo load shared 40/40/20 by the five actuators. Max return resistance used for all current.",
+    "Averaged 99% typical and 98% sensitivity duty ceilings, 12 us control pole, 1.5 uH servo stage with 20 mA fixed bias, no device-level controller compensation model. Averaged 90% efficient 2 A limited regulator, 0.4 V isolation drop, effective 10 nF dump gate, 2 ohm external load, piecewise TVS. Steady powered operation, no startup or failed 5 V bias.",
+    "Extrema and pulse energy compared independently. Switching phase is solver dependent. No proof of braking latency, component SOA, BMS behavior, harness inductance, thermal margin or servo voltage rating."
+  ]
+}

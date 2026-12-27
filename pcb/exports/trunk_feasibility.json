@@ -1,0 +1,114 @@
+{
+  "archived_source_ohms": 0.06673878472360371,
+  "conditions": "10.2 V OCV, 10.74 A servo, 3 A micro, 1.25 A logic, 0.25 A pelvis, 280 mm per lead, 4 interfaces. Optimistic ideal auxiliary stages. No BMS trip assumed.",
+  "bounds": [
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 0.5,
+      "ideal_lossless": true,
+      "trunk_A": 13.166477807437726,
+      "trunk_V": 9.181162213120116,
+      "servo_V": 8.997538968857713,
+      "battery_terminal_V": 9.730423276739678
+    },
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 0.5,
+      "ideal_lossless": false,
+      "trunk_A": 13.166477807437726,
+      "trunk_V": 9.181162213120116,
+      "servo_V": 8.863690903973012,
+      "battery_terminal_V": 9.730423276739678
+    },
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 3.0,
+      "ideal_lossless": true,
+      "trunk_A": 13.205912781459018,
+      "trunk_V": 9.046101532295294,
+      "servo_V": 8.865179501649388,
+      "battery_terminal_V": 9.729043052648933
+    },
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 3.0,
+      "ideal_lossless": false,
+      "trunk_A": 13.205912781459018,
+      "trunk_V": 9.046101532295294,
+      "servo_V": 8.731331436764687,
+      "battery_terminal_V": 9.729043052648933
+    },
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 5.0,
+      "ideal_lossless": true,
+      "trunk_A": 13.238521537903345,
+      "trunk_V": 8.937385290037763,
+      "servo_V": 8.758637584237007,
+      "battery_terminal_V": 9.727901746173382
+    },
+    {
+      "duty": 0.98,
+      "mated_contact_mOhm": 5.0,
+      "ideal_lossless": false,
+      "trunk_A": 13.238521537903345,
+      "trunk_V": 8.937385290037763,
+      "servo_V": 8.624789519352307,
+      "battery_terminal_V": 9.727901746173382
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 0.5,
+      "ideal_lossless": true,
+      "trunk_A": 13.386095506298556,
+      "trunk_V": 9.16444623494399,
+      "servo_V": 9.16444623494399,
+      "battery_terminal_V": 9.72273665727955
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 0.5,
+      "ideal_lossless": false,
+      "trunk_A": 13.386095506298556,
+      "trunk_V": 9.16444623494399,
+      "servo_V": 9.030598170059289,
+      "battery_terminal_V": 9.72273665727955
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 3.0,
+      "ideal_lossless": true,
+      "trunk_A": 13.426349931571803,
+      "trunk_V": 9.027118810917965,
+      "servo_V": 9.027118810917965,
+      "battery_terminal_V": 9.721327752394986
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 3.0,
+      "ideal_lossless": false,
+      "trunk_A": 13.426349931571803,
+      "trunk_V": 9.027118810917965,
+      "servo_V": 8.893270746033265,
+      "battery_terminal_V": 9.721327752394986
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 5.0,
+      "ideal_lossless": true,
+      "trunk_A": 13.459654560358349,
+      "trunk_V": 8.916573580140549,
+      "servo_V": 8.916573580140549,
+      "battery_terminal_V": 9.720162090387458
+    },
+    {
+      "duty": 1.0,
+      "mated_contact_mOhm": 5.0,
+      "ideal_lossless": false,
+      "trunk_A": 13.459654560358349,
+      "trunk_V": 8.916573580140549,
+      "servo_V": 8.782725515255848,
+      "battery_terminal_V": 9.720162090387458
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "engine": "KiCad 10 ngspice.dll + independent Python backward Euler",
+  "common_ohms": {
+    "battery": 0.035,
+    "harness_16AWG_0p4m_loop": 0.005268,
+    "pair_contacts": 0.002,
+    "fuse": 0.002,
+    "pmos": 0.0041,
+    "shunt": 0.002,
+    "copper": 0.005345360237689752
+  },
+  "servo_path_ohms": 0.015992656837162576,
+  "wheel_path_ohms": 0.019297310878119794,
+  "dump_path_ohms": 2.028770758124991,
+  "copper_source": "d7d15d264c55ad272624105cd03dc5dd289743e25837d07bba13db175f7561f1",
+  "cases": {
+    "stand_split": {
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 7.0,
+        "wheel_A": 7.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 5e-06,
+        "active": true
+      },
+      "ngspice": {
+        "bus_peak_V": 10.187400823172448,
+        "wheel_peak_V": 10.187400823172448,
+        "servo_min_V": 9.294372505727008,
+        "servo_peak_V": 10.187400823172446,
+        "logic_min_V": 4.979999997509994,
+        "dump_J": 7.780576330673809e-13,
+        "dump_peak_W": 8.816375138470005e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "bus_peak_V": 10.187400887089069,
+        "wheel_peak_V": 10.187400887089069,
+        "servo_min_V": 9.294372506265448,
+        "servo_peak_V": 10.187400895652575,
+        "logic_min_V": 4.979999997510002,
+        "dump_J": 7.780576485445685e-13,
+        "dump_peak_W": 8.816375249099384e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "bus_peak_V": 6.391662132898546e-08,
+        "wheel_peak_V": 6.391662132898546e-08,
+        "servo_min_V": 5.384404033748069e-10,
+        "servo_peak_V": 7.248012856564401e-08,
+        "logic_min_V": 7.993605777301127e-15,
+        "dump_J": 1.5477187619733427e-20,
+        "dump_peak_W": 1.106293791733709e-19,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "stand_all_servo": {
+      "input": {
+        "V_oc": 10.2,
+        "leg_A": 14.0,
+        "wheel_A": 0.0,
+        "reverse_blocked": false,
+        "duration_s": 0.1,
+        "step_s": 5e-06,
+        "active": true
+      },
+      "ngspice": {
+        "bus_peak_V": 10.187400823172448,
+        "wheel_peak_V": 10.187400823172448,
+        "servo_min_V": 9.182423907866871,
+        "servo_peak_V": 10.187400823172446,
+        "logic_min_V": 4.979999997509995,
+        "dump_J": 7.780574429390237e-13,
+        "dump_peak_W": 8.816375138470005e-12,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "bus_peak_V": 10.187400887089069,
+        "wheel_peak_V": 10.187400887089069,
+        "servo_min_V": 9.182423908389381,
+        "servo_peak_V": 10.187400895652575,
+        "logic_min_V": 4.979999997510002,
+        "dump_J": 7.780575174329948e-13,
+        "dump_peak_W": 8.816375249099384e-12,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "bus_peak_V": 6.391662132898546e-08,
+        "wheel_peak_V": 6.391662132898546e-08,
+        "servo_min_V": 5.225100352390655e-10,
+        "servo_peak_V": 7.248012856564401e-08,
+        "logic_min_V": 7.105427357601002e-15,
+        "dump_J": 7.449397109187523e-20,
+        "dump_peak_W": 1.106293791733709e-19,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "brake_accept": {
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": false,
+        "duration_s": 0.04,
+        "step_s": 2e-06,
+        "active": true
+      },
+      "ngspice": {
+        "bus_peak_V": 14.9536637344482,
+        "wheel_peak_V": 15.07909625515598,
+        "servo_min_V": 14.59131055375354,
+        "servo_peak_V": 14.953663734448195,
+        "logic_min_V": 4.979999997509996,
+        "dump_J": 8.14100521300956e-13,
+        "dump_peak_W": 1.8995839625154053e-11,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "bus_peak_V": 14.953663733927423,
+        "wheel_peak_V": 15.079096254635202,
+        "servo_min_V": 14.591310554256383,
+        "servo_peak_V": 14.953663733927417,
+        "logic_min_V": 4.9799999975100055,
+        "dump_J": 8.141005220757687e-13,
+        "dump_peak_W": 1.899583962383095e-11,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "bus_peak_V": 5.207780873206502e-10,
+        "wheel_peak_V": 5.207780873206502e-10,
+        "servo_min_V": 5.028422123132259e-10,
+        "servo_peak_V": 5.207780873206502e-10,
+        "logic_min_V": 9.769962616701378e-15,
+        "dump_J": 7.748127692466402e-22,
+        "dump_peak_W": 1.3231044703469778e-21,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "brake_block": {
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": true,
+        "duration_s": 0.04,
+        "step_s": 5e-07,
+        "active": true
+      },
+      "ngspice": {
+        "bus_peak_V": 15.377118453043954,
+        "wheel_peak_V": 15.502550973751733,
+        "servo_min_V": 14.591310553752432,
+        "servo_peak_V": 15.336972841910999,
+        "logic_min_V": 4.97999999750992,
+        "dump_J": 3.214913902957048,
+        "dump_peak_W": 112.78039434874474,
+        "tvs_J": 0.0
+      },
+      "python_implicit": {
+        "bus_peak_V": 15.378274885121536,
+        "wheel_peak_V": 15.503707405829315,
+        "servo_min_V": 14.591310554177193,
+        "servo_peak_V": 15.338099312505902,
+        "logic_min_V": 4.979999997510023,
+        "dump_J": 3.2149531222673033,
+        "dump_peak_W": 112.78633257594569,
+        "tvs_J": 0.0
+      },
+      "absolute_deltas": {
+        "bus_peak_V": 0.0011564320775825365,
+        "wheel_peak_V": 0.0011564320775825365,
+        "servo_min_V": 4.247606710805485e-10,
+        "servo_peak_V": 0.0011264705949027842,
+        "logic_min_V": 1.0302869668521453e-13,
+        "dump_J": 3.92193102554117e-05,
+        "dump_peak_W": 0.005938227200957158,
+        "tvs_J": 0.0
+      },
+      "meets_limits": true,
+      "cross_check": true
+    },
+    "passive_only_diagnostic": {
+      "input": {
+        "V_oc": 14.6,
+        "leg_A": 0.0,
+        "wheel_A": -6.5,
+        "reverse_blocked": true,
+        "duration_s": 0.04,
+        "step_s": 2e-06,
+        "active": false
+      },
+      "ngspice": {
+        "bus_peak_V": 17.496317175468736,
+        "wheel_peak_V": 17.621749696176515,
+        "servo_min_V": 14.59131072139574,
+        "servo_peak_V": 17.496317175468715,
+        "logic_min_V": 4.979999997509973,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 4.394019007581141
+      },
+      "python_implicit": {
+        "bus_peak_V": 17.496317174360975,
+        "wheel_peak_V": 17.621749695068754,
+        "servo_min_V": 14.591310721855542,
+        "servo_peak_V": 17.496317174360964,
+        "logic_min_V": 4.9799999975100055,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 4.39402290940131
+      },
+      "absolute_deltas": {
+        "bus_peak_V": 1.1077609940457478e-09,
+        "wheel_peak_V": 1.1077609940457478e-09,
+        "servo_min_V": 4.5980286245139723e-10,
+        "servo_peak_V": 1.1077503359047114e-09,
+        "logic_min_V": 3.2862601528904634e-14,
+        "dump_J": 0.0,
+        "dump_peak_W": 0.0,
+        "tvs_J": 3.901820169183168e-06
+      },
+      "meets_limits": false,
+      "cross_check": true
+    }
+  },
+  "modeled_pass": true,
+  "limitations": [
+    "Geometry-derived copper, no bench measurements. Assumed 0.4 m round-trip AWG16, 20 C, 10 us current edges and 400 mA logic.",
+    "Averaged 90% efficient 2 A limited regulator, 0.4 V isolation drop, effective 10 nF dump gate, 2 ohm external load, piecewise TVS. Steady powered operation, no startup or failed 5 V bias.",
+    "Extrema and pulse energy compared independently. Switching phase is solver dependent. No proof of braking latency, component SOA, BMS behavior, harness inductance, thermal margin or servo voltage rating."
+  ]
+}

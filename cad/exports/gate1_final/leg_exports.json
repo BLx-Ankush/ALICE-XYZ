@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "links": {
+    "thigh_L": {
+      "parts": 10,
+      "mass_kg": 0.13888507767614516,
+      "max_tensor_error_kg_m2": 4.038653092508504e-18
+    },
+    "shank_L": {
+      "parts": 14,
+      "mass_kg": 0.3634169651126805,
+      "max_tensor_error_kg_m2": 4.640385298237959e-17
+    },
+    "wheel_L_body": {
+      "parts": 4,
+      "mass_kg": 0.22152432587278809,
+      "max_tensor_error_kg_m2": 1.463672932855431e-18
+    },
+    "thigh_R": {
+      "parts": 10,
+      "mass_kg": 0.13892898080516053,
+      "max_tensor_error_kg_m2": 2.9815559743351372e-18
+    },
+    "shank_R": {
+      "parts": 14,
+      "mass_kg": 0.3633999049293946,
+      "max_tensor_error_kg_m2": 2.5153490401663703e-17
+    },
+    "wheel_R_body": {
+      "parts": 4,
+      "mass_kg": 0.22152432587278809,
+      "max_tensor_error_kg_m2": 1.5720931501039814e-18
+    }
+  },
+  "urdf_sha256": "ecef6836828fa31fad4bcc0474720cd978853caff0247b6c20c5595d202d30b1",
+  "mjcf_sha256": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6",
+  "mass_sha256": "eac0605fe3e8b876e1e687b8b4d35180a036c9644da962886c7c57cd86884c2b"
+}

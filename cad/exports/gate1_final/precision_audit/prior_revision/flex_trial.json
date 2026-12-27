@@ -1,0 +1,393 @@
+{
+  "assembly": "e1831b16cb09f1f02ca921308f7ae5ab492602e7a8b4e3fc9bead3009ad1f4f5",
+  "bore_mm": 5,
+  "wall_mm": 1,
+  "design_length_mm": 368,
+  "scope": "Unanchored centerline trial around knee only. Minimum 3.5 mm from solid to centerline. Drive and terminal fittings, clips, full travel, ToF, ground and slack control remain unqualified.",
+  "sides": {
+    "L": [
+      {
+        "pose": -1,
+        "length_mm": 368.04953296918893,
+        "radius_mm": 58.46797205042094,
+        "min_bend_mm": 3.000344392512479,
+        "violations_mm": {}
+      },
+      {
+        "pose": 0,
+        "length_mm": 368.07776290748,
+        "radius_mm": 55.74423040356487,
+        "min_bend_mm": 1.2714733654159536,
+        "violations_mm": {}
+      },
+      {
+        "pose": 1,
+        "length_mm": 368.0410856579657,
+        "radius_mm": 59.85158920194954,
+        "min_bend_mm": 4.145746933849776,
+        "violations_mm": {}
+      },
+      {
+        "pose": 2,
+        "length_mm": 368.11150973189774,
+        "radius_mm": 54.4472081521526,
+        "min_bend_mm": 0.6150484306872149,
+        "violations_mm": {}
+      },
+      {
+        "pose": 3,
+        "length_mm": 368.15468672370855,
+        "radius_mm": 53.256481542252004,
+        "min_bend_mm": 0.34837269092839546,
+        "violations_mm": {}
+      },
+      {
+        "pose": 4,
+        "length_mm": 368.09634606297305,
+        "radius_mm": 54.85124109778553,
+        "min_bend_mm": 0.8249421129109806,
+        "violations_mm": {}
+      },
+      {
+        "pose": 5,
+        "length_mm": 368.0619609525843,
+        "radius_mm": 56.98076973017305,
+        "min_bend_mm": 1.9841209773760318,
+        "violations_mm": {}
+      },
+      {
+        "pose": 6,
+        "length_mm": 368.0826013993666,
+        "radius_mm": 54.75424764212221,
+        "min_bend_mm": 1.144003826033061,
+        "violations_mm": {}
+      },
+      {
+        "pose": 7,
+        "length_mm": 368.1273197091994,
+        "radius_mm": 53.95566864032298,
+        "min_bend_mm": 0.4796217078620139,
+        "violations_mm": {}
+      },
+      {
+        "pose": 8,
+        "length_mm": 368.2439527194243,
+        "radius_mm": 50.68238784652203,
+        "min_bend_mm": 0.24791433368042604,
+        "violations_mm": {}
+      },
+      {
+        "pose": 9,
+        "length_mm": 368.36600326947143,
+        "radius_mm": 50.312342713586986,
+        "min_bend_mm": 0.3222408693640212,
+        "violations_mm": {}
+      },
+      {
+        "pose": 10,
+        "length_mm": 368.3999607136668,
+        "radius_mm": 50.756596338935196,
+        "min_bend_mm": 0.3657731255904198,
+        "violations_mm": {}
+      },
+      {
+        "pose": 11,
+        "length_mm": 368.1475429134741,
+        "radius_mm": 52.94499989505857,
+        "min_bend_mm": 0.3792851077773494,
+        "violations_mm": {}
+      },
+      {
+        "pose": 12,
+        "length_mm": 368.10256656705104,
+        "radius_mm": 48.02469557989389,
+        "min_bend_mm": 0.8954826652373629,
+        "violations_mm": {}
+      },
+      {
+        "pose": 13,
+        "length_mm": 368.1197572090097,
+        "radius_mm": 50.26813682448119,
+        "min_bend_mm": 0.6060875720042477,
+        "violations_mm": {}
+      },
+      {
+        "pose": 14,
+        "length_mm": 368.1305613707791,
+        "radius_mm": 48.012660038657486,
+        "min_bend_mm": 0.5585921498321899,
+        "violations_mm": {}
+      },
+      {
+        "pose": 15,
+        "length_mm": 368.62698130143525,
+        "radius_mm": 47.499067219905555,
+        "min_bend_mm": 0.25391959042072765,
+        "violations_mm": {}
+      },
+      {
+        "pose": 16,
+        "length_mm": 368.2220985838695,
+        "radius_mm": 49.342896905727684,
+        "min_bend_mm": 0.2641604180515336,
+        "violations_mm": {}
+      },
+      {
+        "pose": 17,
+        "length_mm": 368.1135020217698,
+        "radius_mm": 47.23445722553879,
+        "min_bend_mm": 0.7545043322172705,
+        "violations_mm": {}
+      },
+      {
+        "pose": 18,
+        "length_mm": 368.3808743843157,
+        "radius_mm": 47.11491725500673,
+        "min_bend_mm": 0.3480107631240746,
+        "violations_mm": {}
+      },
+      {
+        "pose": 19,
+        "length_mm": 368.8514720572698,
+        "radius_mm": 48.12172506097704,
+        "min_bend_mm": 0.1667806533259058,
+        "violations_mm": {}
+      },
+      {
+        "pose": 20,
+        "length_mm": 368.614844487149,
+        "radius_mm": 46.82022955548018,
+        "min_bend_mm": 0.26104177266645184,
+        "violations_mm": {}
+      },
+      {
+        "pose": 21,
+        "length_mm": 368.9825455243882,
+        "radius_mm": 45.572709986008704,
+        "min_bend_mm": 0.13817421963656962,
+        "violations_mm": {
+          "wheel_L_fender": 3.3499999999999943
+        }
+      },
+      {
+        "pose": 22,
+        "length_mm": 368.16984934929343,
+        "radius_mm": 43.29639595653862,
+        "min_bend_mm": 0.440485609563355,
+        "violations_mm": {
+          "wheel_L_fender": 3.34999999999998
+        }
+      },
+      {
+        "pose": 23,
+        "length_mm": 368.19197526281425,
+        "radius_mm": 42.33042196650058,
+        "min_bend_mm": 0.39025881406718654,
+        "violations_mm": {
+          "wheel_L_fender": 3.3499999999999943
+        }
+      },
+      {
+        "pose": 24,
+        "length_mm": 368.3362554681464,
+        "radius_mm": 42.357215960510075,
+        "min_bend_mm": 0.3254271763980161,
+        "violations_mm": {
+          "wheel_L_fender": 3.3499999999999943
+        }
+      }
+    ],
+    "R": [
+      {
+        "pose": -1,
+        "length_mm": 368.04953296918893,
+        "radius_mm": 58.46797205042094,
+        "min_bend_mm": 3.000344392512479,
+        "violations_mm": {}
+      },
+      {
+        "pose": 0,
+        "length_mm": 368.0458008640629,
+        "radius_mm": 59.00139340106398,
+        "min_bend_mm": 3.4452199175584997,
+        "violations_mm": {}
+      },
+      {
+        "pose": 1,
+        "length_mm": 368.0460230297351,
+        "radius_mm": 60.231895360164344,
+        "min_bend_mm": 3.3862870417392084,
+        "violations_mm": {}
+      },
+      {
+        "pose": 2,
+        "length_mm": 368.0788570732476,
+        "radius_mm": 55.773353728465736,
+        "min_bend_mm": 1.2339652942350126,
+        "violations_mm": {}
+      },
+      {
+        "pose": 3,
+        "length_mm": 368.07821369736996,
+        "radius_mm": 55.98636393900961,
+        "min_bend_mm": 1.2500280839583835,
+        "violations_mm": {}
+      },
+      {
+        "pose": 4,
+        "length_mm": 368.0995324537662,
+        "radius_mm": 54.29314069170505,
+        "min_bend_mm": 0.7813044621946628,
+        "violations_mm": {}
+      },
+      {
+        "pose": 5,
+        "length_mm": 368.06239851528477,
+        "radius_mm": 57.21425739955157,
+        "min_bend_mm": 1.949570849109552,
+        "violations_mm": {}
+      },
+      {
+        "pose": 6,
+        "length_mm": 368.11887557097333,
+        "radius_mm": 54.19547225814313,
+        "min_bend_mm": 0.544454328958926,
+        "violations_mm": {}
+      },
+      {
+        "pose": 7,
+        "length_mm": 368.21852187650677,
+        "radius_mm": 50.36900342348963,
+        "min_bend_mm": 0.2592953932653026,
+        "violations_mm": {}
+      },
+      {
+        "pose": 8,
+        "length_mm": 368.13022180698886,
+        "radius_mm": 49.47219119872898,
+        "min_bend_mm": 0.5310719705539786,
+        "violations_mm": {}
+      },
+      {
+        "pose": 9,
+        "length_mm": 368.1312416584649,
+        "radius_mm": 53.34160726238042,
+        "min_bend_mm": 0.460960759481898,
+        "violations_mm": {}
+      },
+      {
+        "pose": 10,
+        "length_mm": 368.1149665416327,
+        "radius_mm": 53.30635891202837,
+        "min_bend_mm": 0.5967216575174725,
+        "violations_mm": {}
+      },
+      {
+        "pose": 11,
+        "length_mm": 368.1489715656044,
+        "radius_mm": 53.032342293299735,
+        "min_bend_mm": 0.37232728800238885,
+        "violations_mm": {}
+      },
+      {
+        "pose": 12,
+        "length_mm": 368.16500675586417,
+        "radius_mm": 52.68563905078918,
+        "min_bend_mm": 0.32181496557007455,
+        "violations_mm": {}
+      },
+      {
+        "pose": 13,
+        "length_mm": 368.13215774314654,
+        "radius_mm": 48.95409637596458,
+        "min_bend_mm": 0.5267081900006433,
+        "violations_mm": {}
+      },
+      {
+        "pose": 14,
+        "length_mm": 368.5162951989843,
+        "radius_mm": 49.93719910364598,
+        "min_bend_mm": 0.32088115662191874,
+        "violations_mm": {}
+      },
+      {
+        "pose": 15,
+        "length_mm": 368.1480600009159,
+        "radius_mm": 48.22689429204911,
+        "min_bend_mm": 0.4425788857620751,
+        "violations_mm": {}
+      },
+      {
+        "pose": 16,
+        "length_mm": 368.2941178849403,
+        "radius_mm": 49.61357806343585,
+        "min_bend_mm": 0.26358200330662424,
+        "violations_mm": {}
+      },
+      {
+        "pose": 17,
+        "length_mm": 368.1816879444476,
+        "radius_mm": 46.05488676112145,
+        "min_bend_mm": 0.35531367325662994,
+        "violations_mm": {}
+      },
+      {
+        "pose": 18,
+        "length_mm": 368.57634706352053,
+        "radius_mm": 46.585798184387386,
+        "min_bend_mm": 0.2832627858132969,
+        "violations_mm": {}
+      },
+      {
+        "pose": 19,
+        "length_mm": 368.88307931941983,
+        "radius_mm": 44.19727705884725,
+        "min_bend_mm": 0.16368979746029594,
+        "violations_mm": {
+          "wheel_R_fender": 3.3499999999999943
+        }
+      },
+      {
+        "pose": 20,
+        "length_mm": 368.7923609044065,
+        "radius_mm": 47.695170477963984,
+        "min_bend_mm": 0.18527146858201993,
+        "violations_mm": {}
+      },
+      {
+        "pose": 21,
+        "length_mm": 368.1845339165267,
+        "radius_mm": 43.336278325878084,
+        "min_bend_mm": 0.39149490821162897,
+        "violations_mm": {
+          "wheel_R_fender": 3.3499999999999943
+        }
+      },
+      {
+        "pose": 22,
+        "length_mm": 368.1309979863961,
+        "radius_mm": 45.985591690056026,
+        "min_bend_mm": 0.6038833355884874,
+        "violations_mm": {}
+      },
+      {
+        "pose": 23,
+        "length_mm": 368.4594720856123,
+        "radius_mm": 44.10104142781347,
+        "min_bend_mm": 0.37547016875557787,
+        "violations_mm": {
+          "wheel_R_fender": 3.34999999999998
+        }
+      },
+      {
+        "pose": 24,
+        "length_mm": 368.80248088890244,
+        "radius_mm": 44.431155492551625,
+        "min_bend_mm": 0.18660736254162236,
+        "violations_mm": {
+          "wheel_R_fender": 3.3499999999999943
+        }
+      }
+    ]
+  }
+}

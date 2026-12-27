@@ -1,0 +1,405 @@
+{
+  "status": "PRECISION_AUDIT_PASS",
+  "checks": {
+    "previous_stages": true,
+    "leg_exports": true,
+    "files_and_jaws": true,
+    "six_poses": true,
+    "leg_geometry": true,
+    "spec_tests": true,
+    "23_drives": true,
+    "mass_limit": true,
+    "mesh_coverage": true,
+    "orca_receipts": true,
+    "simulation": true,
+    "static_fem": true,
+    "standing_neutral": true,
+    "fold_to_carry_pod": true,
+    "forward_arm_grasp_250g": true,
+    "parked_0w_kickstand": true,
+    "stair_step_160mm": true,
+    "slope_horizon_level": true,
+    "images": true
+  },
+  "dof": 23,
+  "assembly_sha256": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "physical_bench_mass_qualification": "pending",
+  "mass_source": "datasheet_estimate_pending_bench_scale",
+  "mass_kg": 4.451819871506756,
+  "filament_g": 1689.7153848001944,
+  "slice_jobs": 67,
+  "poses": {
+    "standing_neutral": {
+      "mass_kg": 4.451819871506755,
+      "com_mm": [
+        -21.222599126838052,
+        0.04529703081005775,
+        216.1640173476166
+      ],
+      "pitch_deg": 0.0,
+      "passed": true,
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    },
+    "fold_to_carry_pod": {
+      "mass_kg": 4.451819871506755,
+      "com_mm": [
+        -23.50253158904554,
+        0.045297017144206524,
+        106.16579968451234
+      ],
+      "pitch_deg": 0.0,
+      "passed": true,
+      "handle_dx_mm": -6.997468410954454,
+      "finger_tunnel_intrusions": [],
+      "height_mm": 338.8276467299939,
+      "lip_ground_mm": [
+        25.432067075617802,
+        25.432067075617802
+      ],
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    },
+    "forward_arm_grasp_250g": {
+      "mass_kg": 4.701819871506755,
+      "com_mm": [
+        -0.0314187151696847,
+        6.901917202908851,
+        223.82456656170257
+      ],
+      "pitch_deg": -21.674130167346057,
+      "passed": true,
+      "right_payload_clashes": [],
+      "axle_error_mm": -0.031418715170951614,
+      "pad_gaps_mm": {
+        "L": [
+          6.565476396986689e-12,
+          8.355982572538778e-12
+        ],
+        "R": [
+          9.663381206337363e-13,
+          5.963210595857217e-12
+        ]
+      },
+      "reach_past_tire_mm": 125.64843210838524,
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    },
+    "parked_0w_kickstand": {
+      "mass_kg": 4.451819871506755,
+      "com_mm": [
+        -34.9488358606722,
+        0.04529703081005816,
+        187.6015915629273
+      ],
+      "pitch_deg": 0.0,
+      "passed": true,
+      "polygon_mm": [
+        [
+          -55.99999999999829,
+          -131.49999999999906
+        ],
+        [
+          129.27539271214533,
+          -28.0
+        ],
+        [
+          129.27539271214533,
+          28.0
+        ],
+        [
+          -55.99999999999829,
+          131.49999999999906
+        ]
+      ],
+      "margin_mm": 21.05116413932609,
+      "pad_z_mm": -0.4871058533602538,
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    },
+    "stair_step_160mm": {
+      "mass_kg": 4.451819871506755,
+      "com_mm": [
+        -17.17601208222474,
+        0.04529703081006169,
+        289.7362761267864
+      ],
+      "pitch_deg": 0.0,
+      "passed": true,
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    },
+    "slope_horizon_level": {
+      "mass_kg": 4.451819871506755,
+      "com_mm": [
+        -16.16784160908145,
+        0.045291913332020727,
+        222.83215581739827
+      ],
+      "pitch_deg": 12.0,
+      "passed": true,
+      "fov_deg": 354.41157536258925,
+      "mating_checks": 247,
+      "heim_ends": 12,
+      "collisions": []
+    }
+  },
+  "max_common_mm3": 0.0009939495788314214,
+  "revision": "double_shear_fork",
+  "static_safety_factors": {
+    "knee": 3.7537755604594665,
+    "tibia": 8.69813114277571,
+    "shoulder": 2.0743158340507115,
+    "carry": 18.32933007471681
+  },
+  "comparison_old_new": {
+    "Combined legs (g)": [
+      1247.6947008094141,
+      1557.6795802689571
+    ],
+    "Robot (kg)": [
+      4.100774030413053,
+      4.451819871506756
+    ],
+    "Knee SF": [
+      null,
+      3.7537755604594665
+    ],
+    "Tibia SF": [
+      2.1685888093734125,
+      8.69813114277571
+    ],
+    "Guard gap (mm)": [
+      6.0,
+      6.999999999999989
+    ],
+    "Fold height (mm)": [
+      338.80458603596327,
+      338.8276467299939
+    ]
+  },
+  "simulation_ticks": 400,
+  "spec_tests": 18,
+  "max_contact_N": 24.411286680377764,
+  "leg_geometry": {
+    "L": {
+      "passed": true,
+      "spans_mm": [
+        114.99999999999999,
+        115.00000000000001
+      ],
+      "axis_error_mm": 5.123796534383003e-14,
+      "tire_overflow_mm3": 0.0,
+      "waist_web_mm": [
+        4.6000000000000085,
+        3.75,
+        4.6000000000000085
+      ],
+      "waist_flange_mm": [
+        3.9283898589003403,
+        3.9283898589013546,
+        3.9283898589003403,
+        3.9283898589003456
+      ],
+      "matched_4_bolt_PCD_mm": [
+        34,
+        32
+      ],
+      "spin_clearance_mm": 3.1500000000000057,
+      "side_gaps_mm": [
+        3.1500000000000057,
+        4.5
+      ],
+      "fender_radial_mm": 6.999999999999989,
+      "lean_pelvis_gaps_mm": {
+        "fork": 16.045365727293575,
+        "fender": 71.67071511389898,
+        "bearing": 133.50806256683245
+      },
+      "fork_fender_overlap_mm3": 0.0,
+      "clevis_split_ok": true,
+      "split_volume_error_mm3": 1.673470251262188e-10,
+      "lean_rear_tof_gap_mm": 34.23271864125643,
+      "lead_split_gap_mm": 0.0,
+      "lead_split_overlap_mm3": 0.0,
+      "cable_arc_on_solid": true,
+      "cable_centerline_radius_mm": 63.35382979936263,
+      "cable_length_mm": 349.9999999999999
+    },
+    "R": {
+      "passed": true,
+      "spans_mm": [
+        114.99999999999999,
+        115.00000000000001
+      ],
+      "axis_error_mm": 5.123796534383003e-14,
+      "tire_overflow_mm3": 0.0,
+      "waist_web_mm": [
+        4.6000000000000085,
+        3.75,
+        4.6000000000000085
+      ],
+      "waist_flange_mm": [
+        3.9283898589003403,
+        3.9283898589013546,
+        3.9283898589003403,
+        3.9283898589003456
+      ],
+      "matched_4_bolt_PCD_mm": [
+        34,
+        32
+      ],
+      "spin_clearance_mm": 3.1500000000000057,
+      "side_gaps_mm": [
+        3.1500000000000057,
+        4.5
+      ],
+      "fender_radial_mm": 6.999999999999989,
+      "lean_pelvis_gaps_mm": {
+        "fork": 16.0453657272937,
+        "fender": 71.670715113899,
+        "bearing": 133.50806256683245
+      },
+      "fork_fender_overlap_mm3": 0.0,
+      "clevis_split_ok": true,
+      "split_volume_error_mm3": 1.382431946694851e-10,
+      "lean_rear_tof_gap_mm": 34.23271864125643,
+      "lead_split_gap_mm": 0.0,
+      "lead_split_overlap_mm3": 0.0,
+      "cable_arc_on_solid": true,
+      "cable_centerline_radius_mm": 63.35382979936263,
+      "cable_length_mm": 349.9999999999999
+    }
+  },
+  "reference_handoff_deg": -24.64,
+  "collisions_over_tolerance": 0,
+  "review_images": [
+    "alice_full_hero_front.png",
+    "alice_full_hero_rear.png",
+    "alice_gripper_closeup.png",
+    "alice_6_life_modes_sheet.png",
+    "alice_left_leg_closeup.png",
+    "alice_straddle_fork.png"
+  ],
+  "source_reports": [
+    "file_audit.json",
+    "pose_audit.json",
+    "mass_report.json",
+    "slicer_receipts.json",
+    "leg_geometry.json",
+    "leg_exports.json",
+    "spec_tests.json",
+    "fem_stress_report.json",
+    "physics_smoke.json"
+  ],
+  "review_required": [
+    "Weigh purchased parts and the as-built robot. Recompute balance after wiring and weighing. Printed mass uses one density and geometric mass distribution.",
+    "One 250 g payload at a time, either hand. Validate pad friction, gear backlash, motor heating, grip force and floor recovery on hardware.",
+    "Discrete postures and local jaw travel checks. No continuous motion, impact or stair ascent qualification.",
+    "LiDAR assumes transmission through the optical band. Confirm the narrow angular margin and all cliff sensor fields on hardware.",
+    "Park margin uses a latched stand and compliant foot pads. PD holds test numerical stability for 0.4 seconds. Actual zero-power parking and closed-loop balance require bench testing.",
+    "Static equivalent loads on idealized PLA-CF solids. Confirm bonded housing seams, harness retention, actual gearbox loads, infill, layer adhesion, printed tolerances, fatigue and fixtures before physical loading."
+  ],
+  "FREEZE_READY_FOR_GATE2": true,
+  "precision_ledger": "gate1_zero_gap_freeze_audit.json",
+  "precision_summary": {
+    "solids": 266,
+    "connected_components": 1,
+    "interfaces": 298,
+    "solid_pairs": 35245,
+    "exact_distances": 35245,
+    "bounds_only": 0,
+    "max_interface_gap_mm": 0.5,
+    "max_nearest_external_mm": 0.34999999999999937,
+    "max_coaxial_error_mm": 6.844854043943255e-13,
+    "max_measured_angle_deg": 0.0,
+    "samples": 25,
+    "collisions": 0,
+    "max_swivel_deg": 20.442994963291984,
+    "heim_violations": 0,
+    "max_heim_center_error_mm": 1.75814463882185e-13,
+    "lidar_deg": 354.41144641396164,
+    "tof_pyramids": 24,
+    "skin_mm": [
+      1.6999898999999914,
+      1.6999898999999914
+    ],
+    "mass_kg": 4.451819871506756,
+    "srs_budget_kg": 5.5,
+    "mass_margin_kg": 1.048180128493244,
+    "head_solver_max_mm": 0.0010887195650391575,
+    "head_solver_max_deg": 0.00272825262317053,
+    "head_solver_poses": 25,
+    "limb_harness_poses": 31,
+    "hip_minimum_radius_mm": 15.25,
+    "arm_minimum_radius_mm": 12.29999999811401,
+    "mass_spread_g": 1.2434497875801753e-11,
+    "max_common_frame_error_mm": 0.0,
+    "max_visual_error_mm": 0.0,
+    "max_mesh_error_mm": 5.7225180962609686e-06,
+    "max_link_tensor_error_kg_m2": 4.662069341687669e-17,
+    "simulation_ticks": 400,
+    "atlas_panels": 12,
+    "minimum_service_bend_mm": 21.99999999999992,
+    "minimum_step_gap_mm": 1.9706136340735882,
+    "stair_approach_stations": 61,
+    "minimum_approach_gap_mm": 1.6891199647545339,
+    "closest_approach_at_mm": 35,
+    "service_pinch_mm3": 0,
+    "peak_service_intersection_mm3": 0.0,
+    "folded_height_mm": 338.8276467299939,
+    "balanced_pitch_deg": -21.674130167346057,
+    "open": []
+  },
+  "precision_checks": {
+    "single_component": true,
+    "all_declared_interfaces": true,
+    "all_pairwise_exact": true,
+    "saved_view": true,
+    "measured_axes": true,
+    "all_requested_shaft_hardware_modeled": true,
+    "randomized_motion": true,
+    "stereo": true,
+    "oled_samples": true,
+    "ports": true,
+    "skin": true,
+    "lidar": true,
+    "cliff": true,
+    "board_and_battery_mounts": true,
+    "spine_and_drive_entries": true,
+    "head_cable": true,
+    "external_knee_service_loop": true,
+    "stair_service_approach": true,
+    "antenna_revolutes": true,
+    "spline_bosses": true,
+    "continuous_limb_bores": true,
+    "cross_engine_neutral": true,
+    "mesh_sync": true,
+    "srs_mass_budget": true,
+    "cross_file_mass_sync": true,
+    "physical_stewart_branches": true,
+    "sdf_closed_loops": true,
+    "closed_loop_equivalence": true,
+    "mujoco": true,
+    "atlas": true,
+    "six_modes": true,
+    "stewart_anchors_and_limits": true,
+    "spec_tests": true,
+    "leg_geometry": true,
+    "leg_exports": true,
+    "fem_stress_report": true,
+    "file_audit": true,
+    "full_gate_regression": true,
+    "fem_margin": true
+  }
+}

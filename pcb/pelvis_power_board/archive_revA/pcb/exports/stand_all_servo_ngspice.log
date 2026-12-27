@@ -1,0 +1,22 @@
+stdout Note: No compatibility mode selected!
+stdout Circuit: alice board1 / stand_all_servo / behavioral load line, switched dump
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout m                                      10.1874
+stdout s                                      10.1874
+stdout wheel                                  10.1874
+stdout c1                                     10.1874
+stdout c2                                     10.1874
+stdout sense                                        0
+stdout g                                            0
+stdout iso                                     9.7874
+stdout logic                                     4.98
+stdout cap                                       4.98
+stdout bdiode#branch                                0
+stdout bcmp#branch                                  0
+ Reference value :  0.00000e+00
+stdout No. of Data Rows : 20632

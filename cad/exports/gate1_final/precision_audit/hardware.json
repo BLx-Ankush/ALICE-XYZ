@@ -1,0 +1,457 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "mounts": {
+    "pelvis_pcb_board1": {
+      "holes_mm": [
+        [
+          -66.5,
+          -30.0
+        ],
+        [
+          -66.5,
+          30.0
+        ],
+        [
+          18.5,
+          30.0
+        ],
+        [
+          18.5,
+          -30.0
+        ]
+      ],
+      "pitch_mm": [
+        85.0,
+        60.0
+      ],
+      "offsets_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_and_board_gaps_mm": [
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ]
+      ],
+      "passed": true
+    },
+    "torso_pcb_board2": {
+      "holes_mm": [
+        [
+          55.5,
+          -42.5
+        ],
+        [
+          -9.5,
+          -42.5
+        ],
+        [
+          -9.5,
+          42.5
+        ],
+        [
+          55.5,
+          42.5
+        ]
+      ],
+      "pitch_mm": [
+        85.0,
+        65.0
+      ],
+      "offsets_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_and_board_gaps_mm": [
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ],
+        [
+          0.05000000000001137,
+          0.05000000000001137
+        ]
+      ],
+      "passed": true
+    },
+    "battery": {
+      "sizes_mm": [
+        142.0,
+        74.0,
+        38.0
+      ],
+      "contacts": {
+        "pelvis": {
+          "gap_mm": 0.0,
+          "interference_mm3": 0.0
+        },
+        "pelvis_battery_door": {
+          "gap_mm": 0.0,
+          "interference_mm3": 0.0
+        }
+      },
+      "top_stops_mm": {
+        "fore": [
+          1.0
+        ],
+        "aft": [
+          1.0
+        ]
+      },
+      "passed": true
+    }
+  },
+  "paths": {
+    "board1_spine_board2": {
+      "points_mm": [
+        [
+          -55,
+          0,
+          219
+        ],
+        [
+          -80,
+          0,
+          219
+        ],
+        [
+          -80,
+          0,
+          270.55
+        ],
+        [
+          -4,
+          0,
+          270.55
+        ],
+        [
+          -4,
+          0,
+          275.15
+        ]
+      ],
+      "probe_diameter_mm": 5.0,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "board2_neck": {
+      "points_mm": [
+        [
+          0,
+          0,
+          280.15
+        ],
+        [
+          0,
+          0,
+          339.55
+        ]
+      ],
+      "probe_diameter_mm": 7.5,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "head_entry": {
+      "points_mm": [
+        [
+          0,
+          0,
+          393.85
+        ],
+        [
+          0,
+          0,
+          406
+        ]
+      ],
+      "probe_diameter_mm": 7.5,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "board1_hip_L": {
+      "points_mm": [
+        [
+          0,
+          29,
+          216.5
+        ],
+        [
+          0,
+          54.9,
+          216.5
+        ]
+      ],
+      "probe_diameter_mm": 5.0,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "board2_shoulder_L": {
+      "points_mm": [
+        [
+          4,
+          30,
+          280.15
+        ],
+        [
+          4,
+          30,
+          319.05
+        ],
+        [
+          4,
+          99.5,
+          319.05
+        ],
+        [
+          4,
+          99.5,
+          293
+        ],
+        [
+          4,
+          111.5,
+          293
+        ]
+      ],
+      "probe_diameter_mm": 5.0,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "knee_to_hub_L": {
+      "pin_bore_mm": 0,
+      "pin_shaft_mm": 4.0,
+      "boot_bores_mm": [
+        6.060000000000001,
+        6.059999999999999
+      ],
+      "protected_od_mm": [
+        6.0,
+        6.0
+      ],
+      "lead_mm": 5.0,
+      "sheath_wall_mm": 0.5,
+      "split_gap_mm": 0.0,
+      "clear": true,
+      "reason": "Full diameter sleeve routed externally from hip-side to hub-side termination. Solid M4 pin."
+    },
+    "loom_hip_L": {
+      "clear": true,
+      "lead_mm": 5.5,
+      "jacket_mm": 6.0,
+      "terminal_centers_mm": [
+        [
+          18.75,
+          11.0,
+          211.4
+        ],
+        [
+          -31.736152331990677,
+          96.35000000000001,
+          170.65217391304344
+        ]
+      ],
+      "board_end_gap_mm": 0.25,
+      "limb_seat_gap_mm": 0.25,
+      "guide_gap_mm": 0.32499995027411377,
+      "guide_bores": 1,
+      "chamfers": 2,
+      "min_bend_mm": 15.25
+    },
+    "loom_arm_L": {
+      "clear": true,
+      "lead_mm": 3.8,
+      "jacket_mm": 4.4,
+      "terminal_centers_mm": [
+        [
+          39.0,
+          24.0,
+          277.0
+        ],
+        [
+          -127.72431002743083,
+          135.0,
+          381.1656284167
+        ]
+      ],
+      "board_end_gap_mm": 0.25,
+      "limb_seat_gap_mm": 0.2799999674933831,
+      "guide_gap_mm": 0.2999999423218105,
+      "guide_bores": 1,
+      "chamfers": 2,
+      "min_bend_mm": 12.299999999997853
+    },
+    "board1_hip_R": {
+      "points_mm": [
+        [
+          0,
+          -29,
+          216.5
+        ],
+        [
+          0,
+          -54.9,
+          216.5
+        ]
+      ],
+      "probe_diameter_mm": 5.0,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "board2_shoulder_R": {
+      "points_mm": [
+        [
+          4,
+          -30,
+          280.15
+        ],
+        [
+          4,
+          -30,
+          319.05
+        ],
+        [
+          4,
+          -99.5,
+          319.05
+        ],
+        [
+          4,
+          -99.5,
+          293
+        ],
+        [
+          4,
+          -111.5,
+          293
+        ]
+      ],
+      "probe_diameter_mm": 5.0,
+      "obstructions_mm3": [],
+      "clear": true
+    },
+    "knee_to_hub_R": {
+      "pin_bore_mm": 0,
+      "pin_shaft_mm": 4.0,
+      "boot_bores_mm": [
+        6.060000000000001,
+        6.059999999999999
+      ],
+      "protected_od_mm": [
+        6.0,
+        6.0
+      ],
+      "lead_mm": 5.0,
+      "sheath_wall_mm": 0.5,
+      "split_gap_mm": 0.0,
+      "clear": true,
+      "reason": "Full diameter sleeve routed externally from hip-side to hub-side termination. Solid M4 pin."
+    },
+    "loom_hip_R": {
+      "clear": true,
+      "lead_mm": 5.5,
+      "jacket_mm": 6.0,
+      "terminal_centers_mm": [
+        [
+          18.75,
+          -11.0,
+          211.4
+        ],
+        [
+          -31.736152331990677,
+          -96.35000000000001,
+          170.65217391304344
+        ]
+      ],
+      "board_end_gap_mm": 0.25,
+      "limb_seat_gap_mm": 0.25,
+      "guide_gap_mm": 0.32499994997841214,
+      "guide_bores": 1,
+      "chamfers": 2,
+      "min_bend_mm": 15.25
+    },
+    "loom_arm_R": {
+      "clear": true,
+      "lead_mm": 3.8,
+      "jacket_mm": 4.4,
+      "terminal_centers_mm": [
+        [
+          39.0,
+          -24.0,
+          277.0
+        ],
+        [
+          -127.72431002743083,
+          -135.0,
+          381.1656284167
+        ]
+      ],
+      "board_end_gap_mm": 0.25,
+      "limb_seat_gap_mm": 0.2799999674933852,
+      "guide_gap_mm": 0.29999994129205937,
+      "guide_bores": 1,
+      "chamfers": 2,
+      "min_bend_mm": 12.299999999997853
+    }
+  },
+  "umbilical_ends": [
+    [
+      7.5,
+      [
+        0.0,
+        0.0,
+        339.55
+      ]
+    ],
+    [
+      7.5,
+      [
+        0.0,
+        0.0,
+        341.55
+      ]
+    ],
+    [
+      7.5,
+      [
+        0.0,
+        0.0,
+        393.85
+      ]
+    ]
+  ],
+  "umbilical_bounds": [
+    -10.218097310621355,
+    -10.218097310621365,
+    339.55,
+    10.21809731062137,
+    10.218097310621356,
+    393.85000010000005
+  ],
+  "method": "Full diameter trunk and head probes. Limb coverage from board edges through actual shell ports to the recessed femur pocket and inside the forearm, plus the external knee harness. OEM internal contacts and conductor termination details are outside this mechanical envelope test.",
+  "unresolved": []
+}

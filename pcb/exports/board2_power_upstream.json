@@ -1,0 +1,67 @@
+{
+  "pcb_sha256": "9072f0d951a0f31a0515cf6ad96a403740d2840842ae11397cde3ab4a7232e45",
+  "source_ohms": {
+    "battery": 0.035,
+    "harness_16AWG_0p4m_loop": 0.005268,
+    "soldered_termination": 0.0005,
+    "fuse": 0.002,
+    "pmos": 0.0041,
+    "shunt": 0.002,
+    "input_tracks": 0.0012989631204240698,
+    "motor_to_R13": 0.009245673486560135,
+    "R13": 0.001,
+    "supply_to_J4": 0.0006116007338567266,
+    "return_to_pack": 0.00608258289256272
+  },
+  "total_ohms": 0.06710682023340366,
+  "sheet_solve": [
+    {
+      "net": "+12V_MOTOR",
+      "source": {
+        "R2.2": 1
+      },
+      "sink": {
+        "R13.1": 1
+      },
+      "step_mm": 0.125,
+      "sheet_nodes": 39053,
+      "branch_ohms": {
+        "R13.1": 0.009245673486560135
+      },
+      "equivalent_ohms": 0.009245673486560135,
+      "worst_ohms": 0.009245673486560135
+    },
+    {
+      "net": "+12V_TRUNK",
+      "source": {
+        "R13.2": 1
+      },
+      "sink": {
+        "J4.1": 1
+      },
+      "step_mm": 0.125,
+      "sheet_nodes": 3084,
+      "branch_ohms": {
+        "J4.1": 0.0006116007338567266
+      },
+      "equivalent_ohms": 0.0006116007338567266,
+      "worst_ohms": 0.0006116007338567266
+    },
+    {
+      "net": "GND",
+      "source": {
+        "J16.1": 1
+      },
+      "sink": {
+        "J1.1": 1
+      },
+      "step_mm": 0.125,
+      "sheet_nodes": 338605,
+      "branch_ohms": {
+        "J1.1": 0.0060825828925627195
+      },
+      "equivalent_ohms": 0.00608258289256272,
+      "worst_ohms": 0.0060825828925627195
+    }
+  ]
+}

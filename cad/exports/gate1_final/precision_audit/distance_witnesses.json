@@ -1,0 +1,56 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "checks": [
+    {
+      "a": "shoulder_L#1",
+      "b": "torso_rear_service_shell#1",
+      "lower_bound_mm": 12.047314120171364,
+      "rejected_result_mm": 0.0,
+      "shell_distance_mm": 17.40776432883511,
+      "face_minimum_mm": 17.40776432883511,
+      "face_pairs": 11352,
+      "face_tests": 18,
+      "witness": {
+        "face_a": 5,
+        "face_b": 28,
+        "a_mm": [
+          -16.73914807095161,
+          105.30000000000001,
+          321.00543580796295
+        ],
+        "b_mm": [
+          -22.099999999999994,
+          89.69633633349905,
+          315.4541111276907
+        ],
+        "separation_mm": 17.40776432883511
+      }
+    },
+    {
+      "a": "shoulder_pitch_L_horn#1",
+      "b": "torso_rear_service_shell#1",
+      "lower_bound_mm": 55.62810834885726,
+      "rejected_result_mm": 0.0,
+      "shell_distance_mm": 58.92616950109856,
+      "face_minimum_mm": 58.92616950109856,
+      "face_pairs": 27720,
+      "face_tests": 126,
+      "witness": {
+        "face_a": 5,
+        "face_b": 28,
+        "a_mm": [
+          -4.837977092714917,
+          147.9,
+          314.37130777795267
+        ],
+        "b_mm": [
+          -22.099999999999994,
+          92.30496154831867,
+          305.233052103228
+        ],
+        "separation_mm": 58.92616950109856
+      }
+    }
+  ],
+  "method": "Shell distances checked against individual face distances after a solid result contradicted the bounding box. Prior measurements retained for unchanged BReps only."
+}

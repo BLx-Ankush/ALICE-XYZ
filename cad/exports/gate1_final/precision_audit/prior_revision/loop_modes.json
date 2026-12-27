@@ -1,0 +1,83 @@
+{
+  "assembly": "e1831b16cb09f1f02ca921308f7ae5ab492602e7a8b4e3fc9bead3009ad1f4f5",
+  "id_mm": 5.0,
+  "od_mm": 6.4,
+  "modes": {
+    "standing_neutral": {
+      "L": {
+        "min_bend_mm": 58.14212799163603,
+        "ground_mm": 51.799999999999955,
+        "length_mm": 368.00102866961555,
+        "violations_mm": {}
+      },
+      "R": {
+        "min_bend_mm": 58.14212799163603,
+        "ground_mm": 51.799999999999955,
+        "length_mm": 368.00102866961555,
+        "violations_mm": {}
+      }
+    },
+    "fold_to_carry_pod": {
+      "L": {
+        "error": "No admissible arc for the 368 mm length."
+      },
+      "R": {
+        "error": "No admissible arc for the 368 mm length."
+      }
+    },
+    "forward_arm_grasp_250g": {
+      "L": {
+        "min_bend_mm": 58.14212799162107,
+        "ground_mm": 51.79999999999996,
+        "length_mm": 368.0010286696154,
+        "violations_mm": {}
+      },
+      "R": {
+        "min_bend_mm": 58.14212799162107,
+        "ground_mm": 51.79999999999996,
+        "length_mm": 368.0010286696154,
+        "violations_mm": {}
+      }
+    },
+    "parked_0w_kickstand": {
+      "L": {
+        "min_bend_mm": 52.46056686039202,
+        "ground_mm": 51.79999999999991,
+        "length_mm": 368.0011261340328,
+        "violations_mm": {}
+      },
+      "R": {
+        "min_bend_mm": 52.46056686039202,
+        "ground_mm": 51.79999999999991,
+        "length_mm": 368.0011261340328,
+        "violations_mm": {}
+      }
+    },
+    "stair_step_160mm": {
+      "L": {
+        "min_bend_mm": 48.20600756520997,
+        "ground_mm": 112.82306777713204,
+        "length_mm": 368.0012319938854,
+        "violations_mm": {}
+      },
+      "R": {
+        "error": "No admissible arc for the 368 mm length."
+      }
+    },
+    "slope_horizon_level": {
+      "L": {
+        "min_bend_mm": 47.925459051112604,
+        "ground_mm": 113.54819194129544,
+        "length_mm": 368.0012400048637,
+        "violations_mm": {}
+      },
+      "R": {
+        "min_bend_mm": 69.38539035034668,
+        "ground_mm": 15.733431867914948,
+        "length_mm": 368.00093708756935,
+        "violations_mm": {}
+      }
+    }
+  },
+  "scope": "Unattached routing trial. Only leg, stand and pelvis packaging checked. No connectors, strain relief, optical mask or cable life qualification."
+}

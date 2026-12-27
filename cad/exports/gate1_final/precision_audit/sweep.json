@@ -1,0 +1,4857 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "seed": 63023,
+  "poses": [
+    {
+      "index": 0,
+      "command": {
+        "hip_pitch_L": 0.11063075748246466,
+        "knee_pitch_L": -0.14019430991596663,
+        "wheel_L": -1.5963339269647514,
+        "shoulder_pitch_L": 0.11969741869114983,
+        "shoulder_roll_L": -0.10885224391795434,
+        "elbow_pitch_L": 0.17593855848464313,
+        "gripper_L": 0.007990913373016648,
+        "gripper_L__opposed": 0.007990913373016648,
+        "antenna_L": 0.576778253406183,
+        "hip_pitch_R": -0.024415872778551593,
+        "knee_pitch_R": 0.02623583549028683,
+        "wheel_R": -1.9957671928629672,
+        "shoulder_pitch_R": 1.9528117964998142,
+        "shoulder_roll_R": 0.008245254753700249,
+        "elbow_pitch_R": 1.3949814146550215,
+        "gripper_R": 0.02153575938686713,
+        "gripper_R__opposed": 0.02153575938686713,
+        "antenna_R": 0.4179503962494787,
+        "kickstand_pitch": -1.6402015009079576,
+        "stewart_1": -0.3749993357116157,
+        "stewart_2": -0.33675166341501095,
+        "stewart_3": -0.35383137346278226,
+        "stewart_4": -0.6238572951194306,
+        "stewart_5": -0.6024096514256647,
+        "stewart_6": -0.4655921792941544
+      },
+      "head_mm_deg": [
+        0.7488888469330917,
+        0.6234242343440761,
+        -9.520369486364169,
+        4.736140614629974,
+        -1.5490203178327242,
+        -4.613808411340422
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          3.06508393483778,
+          0.0
+        ],
+        "stewart_1_head": [
+          4.367354382248235,
+          5.865340917345583e-14
+        ],
+        "stewart_2_base": [
+          15.852513483450062,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.652575131397729,
+          5.753312400962914e-14
+        ],
+        "stewart_3_base": [
+          2.8962673229272244,
+          0.0
+        ],
+        "stewart_3_head": [
+          9.752737617957532,
+          6.112319729142702e-14
+        ],
+        "stewart_4_base": [
+          14.187805131959708,
+          0.0
+        ],
+        "stewart_4_head": [
+          13.089390969032523,
+          6.56050691554078e-14
+        ],
+        "stewart_5_base": [
+          6.063305411480075,
+          0.0
+        ],
+        "stewart_5_head": [
+          3.3891480692412,
+          1.5888218580782548e-14
+        ],
+        "stewart_6_base": [
+          11.875971716238293,
+          0.0
+        ],
+        "stewart_6_head": [
+          12.589237462467858,
+          1.1740092732181256e-13
+        ]
+      },
+      "service": {
+        "pose": 0,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000014813,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999811401,
+              12.300000000000098,
+              12.299999999999972
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 54,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999836774,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000018,
+              12.299999999999189,
+              12.30000000000001
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 31,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811104,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 148,
+        "bend_mm": {
+          "L": 59.781463133475256,
+          "R": 64.05737257813966
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 15.852513483450062,
+      "max_error_mm": 1.1740092732181256e-13,
+      "checked": 755,
+      "reused": 0,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 1,
+      "command": {
+        "hip_pitch_L": -0.03017025443998629,
+        "knee_pitch_L": 0.06728421898554057,
+        "wheel_L": -0.834449609575044,
+        "shoulder_pitch_L": 1.4085494736178679,
+        "shoulder_roll_L": -0.14199577984843348,
+        "elbow_pitch_L": 0.9047279302125936,
+        "gripper_L": 0.009798563681275331,
+        "gripper_L__opposed": 0.009798563681275331,
+        "antenna_L": 0.785943493198042,
+        "hip_pitch_R": -0.1304003142114049,
+        "knee_pitch_R": 0.08534963720507263,
+        "wheel_R": 2.461626077664695,
+        "shoulder_pitch_R": 0.9685872585723408,
+        "shoulder_roll_R": -0.09377640087880104,
+        "elbow_pitch_R": 0.6550565952961633,
+        "gripper_R": 0.02419563794122494,
+        "gripper_R__opposed": 0.02419563794122494,
+        "antenna_R": 0.3330962193742011,
+        "kickstand_pitch": -1.4325583129343022,
+        "stewart_1": 0.1506574654165953,
+        "stewart_2": 0.05542122478819267,
+        "stewart_3": -0.03093600859302459,
+        "stewart_4": -0.141387543984262,
+        "stewart_5": -0.12773535626622157,
+        "stewart_6": 0.12595978012332165
+      },
+      "head_mm_deg": [
+        1.1947322056668206,
+        0.7200476311929895,
+        -0.27893081211330717,
+        3.7237732545746667,
+        -5.088523719261078,
+        6.3079492155560875
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          11.13846333720408,
+          0.0
+        ],
+        "stewart_1_head": [
+          3.8946462366885695,
+          1.180442248897588e-13
+        ],
+        "stewart_2_base": [
+          8.544871562212748,
+          0.0
+        ],
+        "stewart_2_head": [
+          7.706872452814412,
+          5.904883742358415e-14
+        ],
+        "stewart_3_base": [
+          4.854414534520738,
+          0.0
+        ],
+        "stewart_3_head": [
+          10.185971163449588,
+          1.9131948672901813e-14
+        ],
+        "stewart_4_base": [
+          4.8166041206451355,
+          0.0
+        ],
+        "stewart_4_head": [
+          8.96707350323823,
+          5.880787539512812e-14
+        ],
+        "stewart_5_base": [
+          2.2001251206778365,
+          0.0
+        ],
+        "stewart_5_head": [
+          1.4999873043012388,
+          6.07087979554246e-14
+        ],
+        "stewart_6_base": [
+          6.0408574955958,
+          0.0
+        ],
+        "stewart_6_head": [
+          6.158937157882768,
+          5.870046366090628e-14
+        ]
+      },
+      "service": {
+        "pose": 1,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999865173,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999999,
+              12.30000000000016,
+              12.300000000000002
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000015773,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000049,
+              12.299999999999873,
+              12.299999999999986
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 44,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 142,
+        "bend_mm": {
+          "L": 65.1811004367063,
+          "R": 65.68466203026222
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 11.13846333720408,
+      "max_error_mm": 1.180442248897588e-13,
+      "checked": 418,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 2,
+      "command": {
+        "hip_pitch_L": 0.06729203668426634,
+        "knee_pitch_L": -0.21093022772484724,
+        "wheel_L": -0.8814598771763063,
+        "shoulder_pitch_L": 0.3256455692595325,
+        "shoulder_roll_L": -0.12118586945349975,
+        "elbow_pitch_L": 0.2762265423920338,
+        "gripper_L": 0.0241883688216582,
+        "gripper_L__opposed": 0.0241883688216582,
+        "antenna_L": -0.12570327294032338,
+        "hip_pitch_R": 0.06858114306354822,
+        "knee_pitch_R": -0.13863691957000054,
+        "wheel_R": -2.063902949360749,
+        "shoulder_pitch_R": 1.3017597708133166,
+        "shoulder_roll_R": -0.03556003508198982,
+        "elbow_pitch_R": 0.9523681095789489,
+        "gripper_R": 0.020493022517107638,
+        "gripper_R__opposed": 0.020493022517107638,
+        "antenna_R": 0.7317816173173398,
+        "kickstand_pitch": -1.5327477916423187,
+        "stewart_1": -0.5316895618411401,
+        "stewart_2": -0.46833851036347984,
+        "stewart_3": -0.5208544237973742,
+        "stewart_4": -0.39176785651570434,
+        "stewart_5": -0.4334832582507395,
+        "stewart_6": -0.46728221152642413
+      },
+      "head_mm_deg": [
+        -1.0582972066394314,
+        -1.1219536252988398,
+        -9.918567933452481,
+        -2.0504972135470516,
+        1.0313935974278667,
+        7.259755045586843
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          6.075520975197262,
+          0.0
+        ],
+        "stewart_1_head": [
+          10.451781847511329,
+          5.955433342649105e-14
+        ],
+        "stewart_2_base": [
+          10.962742526927933,
+          0.0
+        ],
+        "stewart_2_head": [
+          17.022092618366436,
+          1.2000601937284141e-13
+        ],
+        "stewart_3_base": [
+          4.654219285286353,
+          0.0
+        ],
+        "stewart_3_head": [
+          5.837584372227807,
+          6.23498720201505e-14
+        ],
+        "stewart_4_base": [
+          7.186892635524121,
+          0.0
+        ],
+        "stewart_4_head": [
+          9.77340643119525,
+          3.197442310920451e-14
+        ],
+        "stewart_5_base": [
+          3.7238643901784205,
+          0.0
+        ],
+        "stewart_5_head": [
+          10.907783686857625,
+          2.0097183471152322e-14
+        ],
+        "stewart_6_base": [
+          6.382391586825547,
+          0.0
+        ],
+        "stewart_6_head": [
+          5.913231748691171,
+          6.163727865135184e-14
+        ]
+      },
+      "service": {
+        "pose": 2,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000034464,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000631,
+              12.299999999999892,
+              12.29999999999996
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 56,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000002528,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000045,
+              12.300000000000015,
+              12.30000000000011
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.2732199181108,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 155,
+        "bend_mm": {
+          "L": 58.093428053184866,
+          "R": 59.81946875247325
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 17.022092618366436,
+      "max_error_mm": 1.2000601937284141e-13,
+      "checked": 422,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 3,
+      "command": {
+        "hip_pitch_L": 0.12803814835064908,
+        "knee_pitch_L": -0.27835418246917143,
+        "wheel_L": -3.068217683065227,
+        "shoulder_pitch_L": 2.1620476842731478,
+        "shoulder_roll_L": -0.15695715952043424,
+        "elbow_pitch_L": 1.452366471813748,
+        "gripper_L": 0.009406322214364514,
+        "gripper_L__opposed": 0.009406322214364514,
+        "antenna_L": 0.21812714342447356,
+        "hip_pitch_R": -0.01093183022179274,
+        "knee_pitch_R": -0.12728611997668265,
+        "wheel_R": 2.0080445311649457,
+        "shoulder_pitch_R": 0.7896136844847866,
+        "shoulder_roll_R": -0.007769934957967323,
+        "elbow_pitch_R": 0.4717211917467416,
+        "gripper_R": 0.005588326165477636,
+        "gripper_R__opposed": 0.005588326165477636,
+        "antenna_R": 0.6784841093849701,
+        "kickstand_pitch": -1.077270691669899,
+        "stewart_1": -0.0603549120383009,
+        "stewart_2": 0.2076443158114818,
+        "stewart_3": 0.21179288905820104,
+        "stewart_4": -0.0018195278483079669,
+        "stewart_5": -0.09631279641256851,
+        "stewart_6": -0.11376411371162298
+      },
+      "head_mm_deg": [
+        0.7592554631522188,
+        0.9881058967594023,
+        0.26341980260274944,
+        5.785526209874806,
+        3.954870304188997,
+        5.0753219443552045
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          6.37921560850517,
+          0.0
+        ],
+        "stewart_1_head": [
+          4.387398668504805,
+          1.180442248897588e-13
+        ],
+        "stewart_2_base": [
+          10.17354703364073,
+          0.0
+        ],
+        "stewart_2_head": [
+          6.61332718308397,
+          2.5618982671915014e-14
+        ],
+        "stewart_3_base": [
+          9.82465504720165,
+          0.0
+        ],
+        "stewart_3_head": [
+          2.795313069407921,
+          5.728578676879116e-14
+        ],
+        "stewart_4_base": [
+          4.179819866534438,
+          0.0
+        ],
+        "stewart_4_head": [
+          3.356219632404168,
+          6.050053388380548e-14
+        ],
+        "stewart_5_base": [
+          2.2590222750494413,
+          0.0
+        ],
+        "stewart_5_head": [
+          2.760158429135254,
+          6.196914463356652e-14
+        ],
+        "stewart_6_base": [
+          4.205952423958032,
+          0.0
+        ],
+        "stewart_6_head": [
+          6.429690971039156,
+          5.90221124448794e-14
+        ]
+      },
+      "service": {
+        "pose": 3,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000047345,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000018,
+              12.299999999998699,
+              12.299999999999992
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 24,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999995159,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999967,
+              12.300000000000173,
+              12.300000000000002
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 53,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811095,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 140,
+        "bend_mm": {
+          "L": 56.55199697007836,
+          "R": 60.09757859761456
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 10.17354703364073,
+      "max_error_mm": 1.180442248897588e-13,
+      "checked": 422,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 4,
+      "command": {
+        "hip_pitch_L": 0.09925082739877246,
+        "knee_pitch_L": -0.18860171637850218,
+        "wheel_L": -1.8531574073868728,
+        "shoulder_pitch_L": 2.2432734494623117,
+        "shoulder_roll_L": -0.08136519487428209,
+        "elbow_pitch_L": 1.607259822285596,
+        "gripper_L": 0.023607738931348318,
+        "gripper_L__opposed": 0.023607738931348318,
+        "antenna_L": 0.5384502944252597,
+        "hip_pitch_R": 0.04274732416993213,
+        "knee_pitch_R": -0.2195165280351533,
+        "wheel_R": 1.639553593022666,
+        "shoulder_pitch_R": 0.9417823524696447,
+        "shoulder_roll_R": -0.10729403526136871,
+        "elbow_pitch_R": 0.7127592921181244,
+        "gripper_R": 0.013825633858130926,
+        "gripper_R__opposed": 0.013825633858130926,
+        "antenna_R": -0.1521092251608314,
+        "kickstand_pitch": -0.6270241946549984,
+        "stewart_1": -0.15948638827347894,
+        "stewart_2": -0.07780958806057825,
+        "stewart_3": 0.006920289792896606,
+        "stewart_4": 0.10778357703587949,
+        "stewart_5": 0.08693965953111937,
+        "stewart_6": -0.15437724592619406
+      },
+      "head_mm_deg": [
+        -0.25146473159220983,
+        -1.7926869568956918,
+        -1.1731413104176411,
+        -3.3088972737461666,
+        5.040034184884028,
+        -7.590399128669267
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          6.933531076407175,
+          0.0
+        ],
+        "stewart_1_head": [
+          20.442994963291984,
+          1.2017680913049025e-13
+        ],
+        "stewart_2_base": [
+          16.355064922092854,
+          0.0
+        ],
+        "stewart_2_head": [
+          19.948303202777854,
+          5.811293776132086e-14
+        ],
+        "stewart_3_base": [
+          8.20695517294773,
+          0.0
+        ],
+        "stewart_3_head": [
+          10.891669466019465,
+          6.163727865135184e-14
+        ],
+        "stewart_4_base": [
+          13.558376297796636,
+          0.0
+        ],
+        "stewart_4_head": [
+          15.953020178198535,
+          6.759498770648678e-14
+        ],
+        "stewart_5_base": [
+          9.789630375882192,
+          0.0
+        ],
+        "stewart_5_head": [
+          9.609963554820874,
+          1.5888218580782548e-14
+        ],
+        "stewart_6_base": [
+          10.443421862633672,
+          0.0
+        ],
+        "stewart_6_head": [
+          9.79783972884056,
+          1.1958457463170785e-13
+        ]
+      },
+      "service": {
+        "pose": 4,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999868066,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999976,
+              12.299999999997745,
+              12.30000000000004
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 23,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999912416,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999998,
+              12.29999999999996,
+              12.299999999999983
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 43,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811104,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 130,
+        "bend_mm": {
+          "L": 58.618288285861745,
+          "R": 57.89352557543529
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 20.442994963291984,
+      "max_error_mm": 1.2017680913049025e-13,
+      "checked": 408,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 5,
+      "command": {
+        "hip_pitch_L": 0.12585535180594193,
+        "knee_pitch_L": -0.07520973685204593,
+        "wheel_L": 2.34348196975057,
+        "shoulder_pitch_L": 1.793906590555408,
+        "shoulder_roll_L": -0.06287181373261774,
+        "elbow_pitch_L": 1.1636886351442384,
+        "gripper_L": 0.014056260963199521,
+        "gripper_L__opposed": 0.014056260963199521,
+        "antenna_L": -0.04282712797079549,
+        "hip_pitch_R": -0.06413030362909328,
+        "knee_pitch_R": -0.06319454465079499,
+        "wheel_R": 0.4824119991530176,
+        "shoulder_pitch_R": 1.0429614590794034,
+        "shoulder_roll_R": -0.09761865141974771,
+        "elbow_pitch_R": 0.8073944748940022,
+        "gripper_R": 0.017240153607881347,
+        "gripper_R__opposed": 0.017240153607881347,
+        "antenna_R": 0.536809902840146,
+        "kickstand_pitch": -0.4413973887747715,
+        "stewart_1": -0.33592547208311174,
+        "stewart_2": -0.18904180674496462,
+        "stewart_3": -0.11016056541924857,
+        "stewart_4": -0.15209358686369234,
+        "stewart_5": -0.19169687485580655,
+        "stewart_6": -0.3799314261582676
+      },
+      "head_mm_deg": [
+        1.464028075519285,
+        0.004823014763160938,
+        -5.17471357012352,
+        0.321868202804918,
+        3.7654930412943486,
+        -7.363976896083152
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          5.02917678274855,
+          0.0
+        ],
+        "stewart_1_head": [
+          12.807801183562228,
+          1.687538997430238e-14
+        ],
+        "stewart_2_base": [
+          17.2346588870239,
+          0.0
+        ],
+        "stewart_2_head": [
+          17.433918506160538,
+          1.7218753805611633e-13
+        ],
+        "stewart_3_base": [
+          6.611506770931391,
+          0.0
+        ],
+        "stewart_3_head": [
+          10.381271616706083,
+          6.608429443751005e-14
+        ],
+        "stewart_4_base": [
+          11.321963453989557,
+          0.0
+        ],
+        "stewart_4_head": [
+          12.904264369283926,
+          3.907985046680551e-14
+        ],
+        "stewart_5_base": [
+          4.827700708743703,
+          0.0
+        ],
+        "stewart_5_head": [
+          4.800283761581561,
+          6.325426871983402e-14
+        ],
+        "stewart_6_base": [
+          11.818044800246286,
+          0.0
+        ],
+        "stewart_6_head": [
+          11.93252211956489,
+          5.883469768860719e-14
+        ]
+      },
+      "service": {
+        "pose": 5,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000042905,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000013,
+              12.300000000000589,
+              12.30000000000004
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 34,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999960426,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999994,
+              12.300000000000022,
+              12.30000000000001
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 39,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811104,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 137,
+        "bend_mm": {
+          "L": 61.3989027765853,
+          "R": 61.7051515327446
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 17.433918506160538,
+      "max_error_mm": 1.7218753805611633e-13,
+      "checked": 415,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 6,
+      "command": {
+        "hip_pitch_L": 0.015080723702054391,
+        "knee_pitch_L": -0.19393727854019285,
+        "wheel_L": -1.0985902331275441,
+        "shoulder_pitch_L": 1.5043435264894343,
+        "shoulder_roll_L": 0.07780614700585059,
+        "elbow_pitch_L": 0.9795172911269081,
+        "gripper_L": 0.005888001277043812,
+        "gripper_L__opposed": 0.005888001277043812,
+        "antenna_L": 0.649082750000355,
+        "hip_pitch_R": 0.059394376002696966,
+        "knee_pitch_R": -0.22498048264914883,
+        "wheel_R": 2.515925408362196,
+        "shoulder_pitch_R": 0.7808621771374953,
+        "shoulder_roll_R": -0.11269851536009778,
+        "elbow_pitch_R": 0.5035108989165744,
+        "gripper_R": 0.002323216125663413,
+        "gripper_R__opposed": 0.002323216125663413,
+        "antenna_R": -0.08307691843255863,
+        "kickstand_pitch": -0.9944455444914313,
+        "stewart_1": 0.042441018934358254,
+        "stewart_2": 0.20806655779246608,
+        "stewart_3": 0.20054740154303063,
+        "stewart_4": -0.020558107643842805,
+        "stewart_5": -0.06861674592360756,
+        "stewart_6": -0.04277574716998722
+      },
+      "head_mm_deg": [
+        -0.440756756811465,
+        -1.7625832278695293,
+        0.988533256201972,
+        4.520747943182137,
+        2.1901909359148295,
+        -4.10067253380144
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          7.213876882537624,
+          0.0
+        ],
+        "stewart_1_head": [
+          12.217646529798685,
+          1.1723955140041653e-13
+        ],
+        "stewart_2_base": [
+          13.053687977193137,
+          0.0
+        ],
+        "stewart_2_head": [
+          11.643034542577144,
+          5.861977570020827e-14
+        ],
+        "stewart_3_base": [
+          9.675843995981085,
+          0.0
+        ],
+        "stewart_3_head": [
+          9.38849566711231,
+          2.2469334198890888e-14
+        ],
+        "stewart_4_base": [
+          10.962793290529826,
+          0.0
+        ],
+        "stewart_4_head": [
+          9.547304890877184,
+          6.453824896576403e-14
+        ],
+        "stewart_5_base": [
+          6.734243713984583,
+          0.0
+        ],
+        "stewart_5_head": [
+          4.95825224719329,
+          2.1390168887322673e-14
+        ],
+        "stewart_6_base": [
+          9.80082750594407,
+          0.0
+        ],
+        "stewart_6_head": [
+          8.358056131843213,
+          1.191616393558691e-13
+        ]
+      },
+      "service": {
+        "pose": 6,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999972067,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999996,
+              12.3000000000001,
+              12.300000000000006
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000008913,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.3000000000001,
+              12.300000000000066,
+              12.300000000000022
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 54,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 153,
+        "bend_mm": {
+          "L": 58.49220654195693,
+          "R": 57.766870036152234
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 13.053687977193137,
+      "max_error_mm": 1.191616393558691e-13,
+      "checked": 432,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 7,
+      "command": {
+        "hip_pitch_L": 0.08936992472554577,
+        "knee_pitch_L": -0.2384651873000816,
+        "wheel_L": 0.5627325186395056,
+        "shoulder_pitch_L": 1.1925641866043868,
+        "shoulder_roll_L": -0.0630675732554272,
+        "elbow_pitch_L": 0.8838299042718805,
+        "gripper_L": 0.018855867193718085,
+        "gripper_L__opposed": 0.018855867193718085,
+        "antenna_L": -0.17883476075469487,
+        "hip_pitch_R": 0.20547978744294795,
+        "knee_pitch_R": -0.4528100565243899,
+        "wheel_R": 2.116969093556781,
+        "shoulder_pitch_R": 2.300031313209574,
+        "shoulder_roll_R": -0.22807005183015214,
+        "elbow_pitch_R": 1.50277930499591,
+        "gripper_R": 0.010909271148384345,
+        "gripper_R__opposed": 0.010909271148384345,
+        "antenna_R": 0.5539905995516775,
+        "kickstand_pitch": -1.6361981621892956,
+        "stewart_1": -0.19992811981307224,
+        "stewart_2": -0.22888100429443625,
+        "stewart_3": -0.30443352024328063,
+        "stewart_4": -0.5037997666414995,
+        "stewart_5": -0.5099106103448439,
+        "stewart_6": -0.2592879386281679
+      },
+      "head_mm_deg": [
+        0.5457919878553756,
+        -0.19360557813818868,
+        -6.99714777202102,
+        4.359634525291851,
+        -3.547348459886263,
+        1.0711769326500278
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          4.1812998485253345,
+          0.0
+        ],
+        "stewart_1_head": [
+          1.4739817281280743,
+          1.2809491335957507e-14
+        ],
+        "stewart_2_base": [
+          12.000423476027962,
+          0.0
+        ],
+        "stewart_2_head": [
+          12.195605554270303,
+          5.859285502108464e-14
+        ],
+        "stewart_3_base": [
+          0.45615919438613267,
+          0.0
+        ],
+        "stewart_3_head": [
+          10.016820938767097,
+          6.674942990534282e-14
+        ],
+        "stewart_4_base": [
+          10.535637292089941,
+          0.0
+        ],
+        "stewart_4_head": [
+          10.372176518110548,
+          4.263256414560601e-14
+        ],
+        "stewart_5_base": [
+          2.786007410308347,
+          0.0
+        ],
+        "stewart_5_head": [
+          0.5190115426935611,
+          1.5888218580782548e-14
+        ],
+        "stewart_6_base": [
+          8.201472510088239,
+          0.0
+        ],
+        "stewart_6_head": [
+          9.296839841402184,
+          7.944109290391274e-15
+        ]
+      },
+      "service": {
+        "pose": 7,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000049334,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000056,
+              12.300000000000143,
+              12.300000000000013
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999991038,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000027,
+              12.300000000001413,
+              12.300000000000058
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 20,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811107,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 119,
+        "bend_mm": {
+          "L": 57.456124835456755,
+          "R": 52.85011984724129
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 12.195605554270303,
+      "max_error_mm": 6.674942990534282e-14,
+      "checked": 396,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 8,
+      "command": {
+        "hip_pitch_L": 0.20348130616600915,
+        "knee_pitch_L": -0.43306880850587126,
+        "wheel_L": -0.07826683922176425,
+        "shoulder_pitch_L": 0.24324301977648788,
+        "shoulder_roll_L": 0.10777285490672794,
+        "elbow_pitch_L": 0.16134266041697298,
+        "gripper_L": 0.020634431064952226,
+        "gripper_L__opposed": 0.020634431064952226,
+        "antenna_L": 0.29322604712607914,
+        "hip_pitch_R": 0.19048247311670907,
+        "knee_pitch_R": -0.510473905309235,
+        "wheel_R": -1.714593722689071,
+        "shoulder_pitch_R": 1.3611306183386038,
+        "shoulder_roll_R": -0.0420990137293632,
+        "elbow_pitch_R": 0.9003278959309415,
+        "gripper_R": 0.011190526497671854,
+        "gripper_R__opposed": 0.011190526497671854,
+        "antenna_R": 0.4127679656440333,
+        "kickstand_pitch": -0.9276121124408283,
+        "stewart_1": -0.3186999024029562,
+        "stewart_2": -0.2304309594910643,
+        "stewart_3": -0.21130743208640101,
+        "stewart_4": -0.14830418038588933,
+        "stewart_5": -0.16704051892977634,
+        "stewart_6": -0.26971374748873456
+      },
+      "head_mm_deg": [
+        -1.8242933361262579,
+        1.9292301033746235,
+        -4.9724006122703095,
+        -0.7030735807657882,
+        3.232189592484067,
+        3.9514750646942876
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          2.038940468275652,
+          0.0
+        ],
+        "stewart_1_head": [
+          10.438622197497896,
+          6.444038954788686e-14
+        ],
+        "stewart_2_base": [
+          10.988439966576538,
+          0.0
+        ],
+        "stewart_2_head": [
+          13.13782616374436,
+          6.112319729142702e-14
+        ],
+        "stewart_3_base": [
+          6.702442368411094,
+          0.0
+        ],
+        "stewart_3_head": [
+          0.5087889574564383,
+          1.4210854715202004e-14
+        ],
+        "stewart_4_base": [
+          6.93614547681743,
+          0.0
+        ],
+        "stewart_4_head": [
+          8.76819773245139,
+          6.531584628124504e-14
+        ],
+        "stewart_5_base": [
+          1.441494117446704,
+          0.0
+        ],
+        "stewart_5_head": [
+          2.9888360078914453,
+          1.7495085916501026e-14
+        ],
+        "stewart_6_base": [
+          6.142345803457206,
+          0.0
+        ],
+        "stewart_6_head": [
+          6.538107925838317,
+          6.429945570736445e-14
+        ]
+      },
+      "service": {
+        "pose": 8,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999893026,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999998222,
+              12.300000000000063,
+              12.300000000000017
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 57,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000045804,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000011,
+              12.299999999999978,
+              12.300000000000068
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 157,
+        "bend_mm": {
+          "L": 53.24927578332169,
+          "R": 51.711567757336105
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 13.13782616374436,
+      "max_error_mm": 6.531584628124504e-14,
+      "checked": 442,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 9,
+      "command": {
+        "hip_pitch_L": 0.32581651784097454,
+        "knee_pitch_L": -0.4564015445815167,
+        "wheel_L": -0.1913428628475491,
+        "shoulder_pitch_L": 1.4711881684696595,
+        "shoulder_roll_L": -0.03974879945172796,
+        "elbow_pitch_L": 1.111766747112543,
+        "gripper_L": 0.015445691343774607,
+        "gripper_L__opposed": 0.015445691343774607,
+        "antenna_L": 0.7260755573795785,
+        "hip_pitch_R": 0.21207792466792805,
+        "knee_pitch_R": -0.2734514210976279,
+        "wheel_R": -1.526327667501458,
+        "shoulder_pitch_R": 0.5192077174994171,
+        "shoulder_roll_R": -0.07112453664998086,
+        "elbow_pitch_R": 0.4022038854900727,
+        "gripper_R": 0.0071182707243589915,
+        "gripper_R__opposed": 0.0071182707243589915,
+        "antenna_R": 0.1932972694212309,
+        "kickstand_pitch": -0.38888539524489474,
+        "stewart_1": -0.14922240509037787,
+        "stewart_2": -0.2938103228403548,
+        "stewart_3": -0.25292958489641926,
+        "stewart_4": -0.163595106082689,
+        "stewart_5": -0.11465613850791057,
+        "stewart_6": -0.1293103996513525
+      },
+      "head_mm_deg": [
+        1.996713373972253,
+        0.5814189011251072,
+        -4.285892857894219,
+        -2.776512432972582,
+        -2.3536077631437364,
+        -6.555623444103665
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          7.153700755048904,
+          0.0
+        ],
+        "stewart_1_head": [
+          9.255016367045549,
+          5.870046366090628e-14
+        ],
+        "stewart_2_base": [
+          17.18190121946236,
+          0.0
+        ],
+        "stewart_2_head": [
+          18.477730377396437,
+          5.695433295429594e-14
+        ],
+        "stewart_3_base": [
+          5.791342360411776,
+          0.0
+        ],
+        "stewart_3_head": [
+          16.824807360629578,
+          5.695433295429594e-14
+        ],
+        "stewart_4_base": [
+          11.964732998856462,
+          0.0
+        ],
+        "stewart_4_head": [
+          12.024848842515565,
+          6.608429443751005e-14
+        ],
+        "stewart_5_base": [
+          6.249218595254621,
+          0.0
+        ],
+        "stewart_5_head": [
+          7.4039955547848155,
+          2.1390168887322673e-14
+        ],
+        "stewart_6_base": [
+          11.432593117841959,
+          0.0
+        ],
+        "stewart_6_head": [
+          13.439524057620902,
+          1.75814463882185e-13
+        ]
+      },
+      "service": {
+        "pose": 9,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999954696,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999998,
+              12.300000000000065,
+              12.299999999999997
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000008879,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999756,
+              12.29999999999999,
+              12.300000000000024
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 54,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.2732199181108,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 157,
+        "bend_mm": {
+          "L": 52.77802248225498,
+          "R": 56.66192048418506
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 18.477730377396437,
+      "max_error_mm": 1.75814463882185e-13,
+      "checked": 446,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 10,
+      "command": {
+        "hip_pitch_L": 0.23090370826919224,
+        "knee_pitch_L": -0.42842436514702753,
+        "wheel_L": 0.7700701030610535,
+        "shoulder_pitch_L": 0.9542510620303837,
+        "shoulder_roll_L": -0.19386521110268937,
+        "elbow_pitch_L": 0.6843839618748109,
+        "gripper_L": 0.0014992172797453436,
+        "gripper_L__opposed": 0.0014992172797453436,
+        "antenna_L": -0.001678829257896114,
+        "hip_pitch_R": 0.07938664053923336,
+        "knee_pitch_R": -0.27547994885920735,
+        "wheel_R": 2.8699834511029474,
+        "shoulder_pitch_R": 0.9485718856928615,
+        "shoulder_roll_R": -0.1367360862108709,
+        "elbow_pitch_R": 0.5743212911570426,
+        "gripper_R": 0.02284602530661145,
+        "gripper_R__opposed": 0.02284602530661145,
+        "antenna_R": 0.12282247521332731,
+        "kickstand_pitch": -0.8450588164001258,
+        "stewart_1": -0.21237497742194877,
+        "stewart_2": -0.016330281049956374,
+        "stewart_3": 0.010714716785641398,
+        "stewart_4": -0.036517632130897315,
+        "stewart_5": -0.10698755342775312,
+        "stewart_6": -0.20833047168208663
+      },
+      "head_mm_deg": [
+        0.0455127624421956,
+        0.7373619564685647,
+        -2.2883940653960124,
+        1.6213104835565986,
+        4.169760031728989,
+        5.654829037267115
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          3.2967634202149805,
+          0.0
+        ],
+        "stewart_1_head": [
+          8.176273006874977,
+          5.989774116730248e-14
+        ],
+        "stewart_2_base": [
+          9.156197006564678,
+          0.0
+        ],
+        "stewart_2_head": [
+          11.041568619307238,
+          6.052660608233687e-14
+        ],
+        "stewart_3_base": [
+          7.494799097976299,
+          0.0
+        ],
+        "stewart_3_head": [
+          0.5917874369252002,
+          1.464821375527116e-14
+        ],
+        "stewart_4_base": [
+          5.043389121507617,
+          0.0
+        ],
+        "stewart_4_head": [
+          5.8479953900978545,
+          6.365209823104904e-14
+        ],
+        "stewart_5_base": [
+          3.561497613319638,
+          0.0
+        ],
+        "stewart_5_head": [
+          2.9549632116595874,
+          2.0097183471152322e-14
+        ],
+        "stewart_6_base": [
+          4.125969989843156,
+          0.0
+        ],
+        "stewart_6_head": [
+          5.418393560892155,
+          6.163727865135184e-14
+        ]
+      },
+      "service": {
+        "pose": 10,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999999705,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999946,
+              12.30000000000004,
+              12.299999999999986
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 41,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999926797,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000079,
+              12.299999999999972,
+              12.299999999999923
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 44,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 148,
+        "bend_mm": {
+          "L": 53.3438913035322,
+          "R": 56.61639883206482
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 11.041568619307238,
+      "max_error_mm": 6.365209823104904e-14,
+      "checked": 429,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 11,
+      "command": {
+        "hip_pitch_L": 0.10758203286892401,
+        "knee_pitch_L": -0.2964053177660778,
+        "wheel_L": 0.3407961697951647,
+        "shoulder_pitch_L": 1.3277167832131291,
+        "shoulder_roll_L": -0.18405211229670654,
+        "elbow_pitch_L": 0.9508336471030094,
+        "gripper_L": 0.017368752528630085,
+        "gripper_L__opposed": 0.017368752528630085,
+        "antenna_L": 0.7612149682393659,
+        "hip_pitch_R": 0.19732556979747853,
+        "knee_pitch_R": -0.2913258268420048,
+        "wheel_R": -2.8781187383739706,
+        "shoulder_pitch_R": 0.1714765864566383,
+        "shoulder_roll_R": -0.05572627777634495,
+        "elbow_pitch_R": 0.02626671521876088,
+        "gripper_R": 0.007575720916482856,
+        "gripper_R__opposed": 0.007575720916482856,
+        "antenna_R": 0.441970203847989,
+        "kickstand_pitch": -0.9025901181095158,
+        "stewart_1": 0.29384063876291855,
+        "stewart_2": 0.27212205696874237,
+        "stewart_3": 0.2720796504340447,
+        "stewart_4": 0.1660570574704261,
+        "stewart_5": 0.18265167468048538,
+        "stewart_6": 0.24799825594337088
+      },
+      "head_mm_deg": [
+        0.7241370881912057,
+        0.8596219474059659,
+        4.795872090623595,
+        2.229737565786319,
+        -1.69944706709747,
+        -7.927516160276102
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          13.275765619378252,
+          0.0
+        ],
+        "stewart_1_head": [
+          12.624632141688627,
+          5.883469768860719e-14
+        ],
+        "stewart_2_base": [
+          16.975065953296824,
+          0.0
+        ],
+        "stewart_2_head": [
+          12.404950123559054,
+          1.7763568394002505e-14
+        ],
+        "stewart_3_base": [
+          11.987173590230164,
+          0.0
+        ],
+        "stewart_3_head": [
+          16.116810887659692,
+          5.684341886080802e-14
+        ],
+        "stewart_4_base": [
+          11.346508240687958,
+          0.0
+        ],
+        "stewart_4_head": [
+          9.137968663009193,
+          1.2100106776761097e-13
+        ],
+        "stewart_5_base": [
+          10.2250540271542,
+          0.0
+        ],
+        "stewart_5_head": [
+          10.01881229708291,
+          1.7495085916501026e-14
+        ],
+        "stewart_6_base": [
+          12.259396658741949,
+          0.0
+        ],
+        "stewart_6_head": [
+          8.926251121542217,
+          5.329070518200751e-15
+        ]
+      },
+      "service": {
+        "pose": 11,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999983596,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999992,
+              12.299999999999821,
+              12.299999999999933
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000012154,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000079933,
+              12.300000000000091,
+              12.299999999999994
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 56,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811087,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 156,
+        "bend_mm": {
+          "L": 56.150147384475716,
+          "R": 56.26277099975475
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 16.975065953296824,
+      "max_error_mm": 1.2100106776761097e-13,
+      "checked": 440,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 12,
+      "command": {
+        "hip_pitch_L": 0.20380131048838906,
+        "knee_pitch_L": -0.6074104860295044,
+        "wheel_L": 0.5947118986052176,
+        "shoulder_pitch_L": 0.39550020300148964,
+        "shoulder_roll_L": -0.2104120090183901,
+        "elbow_pitch_L": 0.20558970279443506,
+        "gripper_L": 0.014707728906124734,
+        "gripper_L__opposed": 0.014707728906124734,
+        "antenna_L": 0.4379193816998196,
+        "hip_pitch_R": 0.21201857374826302,
+        "knee_pitch_R": -0.31157129030874076,
+        "wheel_R": -0.9649984549793036,
+        "shoulder_pitch_R": 0.6903803537177559,
+        "shoulder_roll_R": -0.10192340698324004,
+        "elbow_pitch_R": 0.409337178456495,
+        "gripper_R": 0.0087534126669034,
+        "gripper_R__opposed": 0.0087534126669034,
+        "antenna_R": -0.15532219885562296,
+        "kickstand_pitch": -0.034231373253216235,
+        "stewart_1": 0.24223651046284878,
+        "stewart_2": 0.1006833736134054,
+        "stewart_3": 0.09971900894866348,
+        "stewart_4": 0.2918312768265737,
+        "stewart_5": 0.31168946156478605,
+        "stewart_6": 0.30960533119307054
+      },
+      "head_mm_deg": [
+        1.984253859610225,
+        -1.7728085046642335,
+        4.5237644377571105,
+        -4.688488185020476,
+        -3.040394397634961,
+        6.003850205013837
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          10.716332335649842,
+          0.0
+        ],
+        "stewart_1_head": [
+          5.979940634457949,
+          5.955433342649105e-14
+        ],
+        "stewart_2_base": [
+          6.734477956693508,
+          0.0
+        ],
+        "stewart_2_head": [
+          19.02165399140862,
+          2.0097183471152322e-14
+        ],
+        "stewart_3_base": [
+          2.907189167933004,
+          0.0
+        ],
+        "stewart_3_head": [
+          14.505037259306931,
+          1.1234667099445444e-14
+        ],
+        "stewart_4_base": [
+          4.648809552222984,
+          0.0
+        ],
+        "stewart_4_head": [
+          1.4738725558843708,
+          1.1396405548925828e-13
+        ],
+        "stewart_5_base": [
+          14.087956421115374,
+          0.0
+        ],
+        "stewart_5_head": [
+          15.074119258722996,
+          1.865174681370263e-14
+        ],
+        "stewart_6_base": [
+          10.825982833242254,
+          0.0
+        ],
+        "stewart_6_head": [
+          10.972692199641832,
+          8.881784197001252e-15
+        ]
+      },
+      "service": {
+        "pose": 12,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999987489,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000123,
+              12.299999999999937,
+              12.3
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 55,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999966997,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999736,
+              12.29999999999995,
+              12.3
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 53,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811104,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 14,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 14,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 177,
+        "bend_mm": {
+          "L": 49.885898121231385,
+          "R": 55.81598764324182
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 19.02165399140862,
+      "max_error_mm": 1.1396405548925828e-13,
+      "checked": 463,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 13,
+      "command": {
+        "hip_pitch_L": 0.16169947019283903,
+        "knee_pitch_L": -0.4592083486565341,
+        "wheel_L": -2.8141438566031782,
+        "shoulder_pitch_L": 0.7007817232201153,
+        "shoulder_roll_L": -0.12508796574021347,
+        "elbow_pitch_L": 0.5755863913147007,
+        "gripper_L": 0.003146962484878885,
+        "gripper_L__opposed": 0.003146962484878885,
+        "antenna_L": 0.6613820566105245,
+        "hip_pitch_R": 0.2057468679680341,
+        "knee_pitch_R": -0.5446055031941793,
+        "wheel_R": 3.016607857047311,
+        "shoulder_pitch_R": 1.6961487916918792,
+        "shoulder_roll_R": -0.23333200178008087,
+        "elbow_pitch_R": 1.2737422992801202,
+        "gripper_R": 0.018170442116359035,
+        "gripper_R__opposed": 0.018170442116359035,
+        "antenna_R": -0.04261897322857669,
+        "kickstand_pitch": -1.4760681577520218,
+        "stewart_1": -0.21345330578192656,
+        "stewart_2": -0.22853260453851676,
+        "stewart_3": -0.18485613916677557,
+        "stewart_4": 0.042412419739817686,
+        "stewart_5": 0.037177536072431794,
+        "stewart_6": -0.11596638509888324
+      },
+      "head_mm_deg": [
+        1.4267881120152386,
+        1.5086571442892205,
+        -2.743661491051853,
+        -4.143364288642083,
+        1.3853521556136332,
+        6.916760474624251
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          5.8576642389946185,
+          0.0
+        ],
+        "stewart_1_head": [
+          7.122082376183094,
+          6.23498720201505e-14
+        ],
+        "stewart_2_base": [
+          8.885351800883214,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.983088466085489,
+          1.165376734978219e-13
+        ],
+        "stewart_3_base": [
+          3.4119022664970644,
+          0.0
+        ],
+        "stewart_3_head": [
+          7.053656193843629,
+          1.0658141036401503e-14
+        ],
+        "stewart_4_base": [
+          3.8258670228762304,
+          0.0
+        ],
+        "stewart_4_head": [
+          4.334099035058463,
+          6.112319729142702e-14
+        ],
+        "stewart_5_base": [
+          5.474282122863282,
+          0.0
+        ],
+        "stewart_5_head": [
+          9.63508275518895,
+          2.0097183471152322e-14
+        ],
+        "stewart_6_base": [
+          3.6658713118227535,
+          0.0
+        ],
+        "stewart_6_head": [
+          4.3390159134573745,
+          5.883469768860719e-14
+        ]
+      },
+      "service": {
+        "pose": 13,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.999999999217,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.30000000000021,
+              12.299999999999976,
+              12.299999999999935
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 56,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999869925,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000022,
+              12.300000000000798,
+              12.300000000000006
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 34,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.273219918111,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 155,
+        "bend_mm": {
+          "L": 52.72178811029632,
+          "R": 51.05638185687544
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 15.983088466085489,
+      "max_error_mm": 1.165376734978219e-13,
+      "checked": 441,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 14,
+      "command": {
+        "hip_pitch_L": 0.22984220444904344,
+        "knee_pitch_L": -0.6082374873326966,
+        "wheel_L": -2.6388379710336256,
+        "shoulder_pitch_L": 1.4527328428688049,
+        "shoulder_roll_L": -0.016396625494247696,
+        "elbow_pitch_L": 1.038728379572045,
+        "gripper_L": 0.006226961416528037,
+        "gripper_L__opposed": 0.006226961416528037,
+        "antenna_L": 0.6974342855594615,
+        "hip_pitch_R": 0.28716792596986374,
+        "knee_pitch_R": -0.480354706922863,
+        "wheel_R": -1.2724948434825984,
+        "shoulder_pitch_R": 1.7553860947621167,
+        "shoulder_roll_R": -0.20502845921739885,
+        "elbow_pitch_R": 1.2079567831668494,
+        "gripper_R": 0.02118903433036569,
+        "gripper_R__opposed": 0.02118903433036569,
+        "antenna_R": 0.627921630978683,
+        "kickstand_pitch": -1.4036843579564997,
+        "stewart_1": 0.17540864735910278,
+        "stewart_2": 0.09274603809369641,
+        "stewart_3": 0.09093746643403211,
+        "stewart_4": 0.11084685635277514,
+        "stewart_5": 0.14331726813191037,
+        "stewart_6": 0.16960737167508277
+      },
+      "head_mm_deg": [
+        0.18012514801044377,
+        -0.8306263692733693,
+        2.6515386127257123,
+        -1.159237278943582,
+        -1.4672601674270682,
+        -5.3618618500105555
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          9.828607544431062,
+          0.0
+        ],
+        "stewart_1_head": [
+          12.86261694260532,
+          6.073478075051767e-14
+        ],
+        "stewart_2_base": [
+          14.47777754504137,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.385652143440598,
+          5.811293776132086e-14
+        ],
+        "stewart_3_base": [
+          8.135313554319035,
+          0.0
+        ],
+        "stewart_3_head": [
+          14.841099118919573,
+          5.684341886080802e-14
+        ],
+        "stewart_4_base": [
+          11.676856373760955,
+          0.0
+        ],
+        "stewart_4_head": [
+          9.46018454495366,
+          1.191086668529821e-13
+        ],
+        "stewart_5_base": [
+          10.343061137535814,
+          0.0
+        ],
+        "stewart_5_head": [
+          9.108863906463636,
+          5.90221124448794e-14
+        ],
+        "stewart_6_base": [
+          11.25586354798071,
+          0.0
+        ],
+        "stewart_6_head": [
+          8.983903209628648,
+          6.094224431197561e-14
+        ]
+      },
+      "service": {
+        "pose": 14,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999993315,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000042,
+              12.300000000000077,
+              12.300000000000072
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000129694,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000024,
+              12.300000000000356,
+              12.300000000000104
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 34,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 135,
+        "bend_mm": {
+          "L": 49.87078209299961,
+          "R": 52.30122722026211
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 15.385652143440598,
+      "max_error_mm": 1.191086668529821e-13,
+      "checked": 428,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 15,
+      "command": {
+        "hip_pitch_L": 0.36651939257928384,
+        "knee_pitch_L": -0.6438644161282194,
+        "wheel_L": -1.5916743702309004,
+        "shoulder_pitch_L": 1.580673782413416,
+        "shoulder_roll_L": 0.06716872199779356,
+        "elbow_pitch_L": 1.0055037082520688,
+        "gripper_L": 0.016777276883193862,
+        "gripper_L__opposed": 0.016777276883193862,
+        "antenna_L": 0.06733852253229142,
+        "hip_pitch_R": 0.23599880849208552,
+        "knee_pitch_R": -0.5935698881670127,
+        "wheel_R": -1.3532046116672114,
+        "shoulder_pitch_R": 0.9936484073954457,
+        "shoulder_roll_R": 0.0063138678098867695,
+        "elbow_pitch_R": 0.63824420605778,
+        "gripper_R": 0.0003530485500426589,
+        "gripper_R__opposed": 0.0003530485500426589,
+        "antenna_R": 0.7246765504439272,
+        "kickstand_pitch": -1.5824319599918064,
+        "stewart_1": -0.18992458677685575,
+        "stewart_2": -0.39654749932541367,
+        "stewart_3": -0.45107388418985894,
+        "stewart_4": -0.4096952771561586,
+        "stewart_5": -0.36448620532639575,
+        "stewart_6": -0.1616152142565559
+      },
+      "head_mm_deg": [
+        1.64444984304758,
+        1.7607326828876197,
+        -7.050738169789129,
+        0.20343200802250827,
+        -5.55250945102188,
+        3.0951941153535554
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          6.812807105389706,
+          0.0
+        ],
+        "stewart_1_head": [
+          1.6219655985895771,
+          5.955433342649105e-14
+        ],
+        "stewart_2_base": [
+          12.041273180256924,
+          0.0
+        ],
+        "stewart_2_head": [
+          13.138971789840701,
+          5.947480390056799e-14
+        ],
+        "stewart_3_base": [
+          2.540647242252382,
+          0.0
+        ],
+        "stewart_3_head": [
+          14.02880055222225,
+          1.464821375527116e-14
+        ],
+        "stewart_4_base": [
+          10.348327191377374,
+          0.0
+        ],
+        "stewart_4_head": [
+          10.757357961699771,
+          1.1462664279023953e-13
+        ],
+        "stewart_5_base": [
+          2.3543924499110362,
+          0.0
+        ],
+        "stewart_5_head": [
+          3.241023081619508,
+          6.444038954788686e-14
+        ],
+        "stewart_6_base": [
+          7.119974725282172,
+          0.0
+        ],
+        "stewart_6_head": [
+          10.662079554347311,
+          6.112319729142702e-14
+        ]
+      },
+      "service": {
+        "pose": 15,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000119473,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.29999999999997,
+              12.299999999999894,
+              12.29999999999995
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000005754,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000145,
+              12.300000000000066,
+              12.29999999999992
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 43,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.273219918111,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 146,
+        "bend_mm": {
+          "L": 49.22674019003882,
+          "R": 50.140009378640734
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 2.842170943040401e-14
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 14.02880055222225,
+      "max_error_mm": 1.1462664279023953e-13,
+      "checked": 436,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 16,
+      "command": {
+        "hip_pitch_L": 0.23642151051494997,
+        "knee_pitch_L": -0.5189343621375386,
+        "wheel_L": -3.086659787872696,
+        "shoulder_pitch_L": 1.524780471138677,
+        "shoulder_roll_L": -0.05976593536055794,
+        "elbow_pitch_L": 1.0784101070874323,
+        "gripper_L": 0.0098003440908992,
+        "gripper_L__opposed": 0.0098003440908992,
+        "antenna_L": 0.2501523511525674,
+        "hip_pitch_R": 0.24698144575250788,
+        "knee_pitch_R": -0.5012652280228765,
+        "wheel_R": -1.1833121411652952,
+        "shoulder_pitch_R": 2.3065184525502747,
+        "shoulder_roll_R": 0.005482930721160517,
+        "elbow_pitch_R": 1.6832180992040666,
+        "gripper_R": 0.01945205500298042,
+        "gripper_R__opposed": 0.01945205500298042,
+        "antenna_R": 0.5408317615112778,
+        "kickstand_pitch": -1.65683707876836,
+        "stewart_1": -0.02138231317887196,
+        "stewart_2": -0.31355004905791994,
+        "stewart_3": -0.35370208125355096,
+        "stewart_4": -0.1490247824770483,
+        "stewart_5": -0.057727759091130926,
+        "stewart_6": 0.053570733760581524
+      },
+      "head_mm_deg": [
+        -0.005650089940638647,
+        1.6007532085649503,
+        -3.1111789205208105,
+        -3.827565505692244,
+        -5.356668937625158,
+        2.9835702011762084
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          7.041004458305083,
+          0.0
+        ],
+        "stewart_1_head": [
+          3.3796309796795927,
+          5.955433342649105e-14
+        ],
+        "stewart_2_base": [
+          11.638710902764013,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.724084954083455,
+          5.955433342649105e-14
+        ],
+        "stewart_3_base": [
+          1.1014225577010142,
+          0.0
+        ],
+        "stewart_3_head": [
+          14.03860376536473,
+          5.706503147070311e-14
+        ],
+        "stewart_4_base": [
+          7.653815643185032,
+          0.0
+        ],
+        "stewart_4_head": [
+          7.82495411120477,
+          6.122635887924618e-14
+        ],
+        "stewart_5_base": [
+          4.489878734347195,
+          0.0
+        ],
+        "stewart_5_head": [
+          8.004457074494168,
+          1.9131948672901813e-14
+        ],
+        "stewart_6_base": [
+          5.98202024750606,
+          0.0
+        ],
+        "stewart_6_head": [
+          9.251219546529946,
+          6.094224431197561e-14
+        ]
+      },
+      "service": {
+        "pose": 16,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999909704,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000098,
+              12.29999999999987,
+              12.300000000000082
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000000125,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000026,
+              12.300000000035697,
+              12.299999999999967
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 20,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 120,
+        "bend_mm": {
+          "L": 51.54788326857539,
+          "R": 51.89069561184017
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 15.724084954083455,
+      "max_error_mm": 6.122635887924618e-14,
+      "checked": 408,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 17,
+      "command": {
+        "hip_pitch_L": 0.23538247970399084,
+        "knee_pitch_L": -0.6624807450453636,
+        "wheel_L": -0.0009032789487219972,
+        "shoulder_pitch_L": 0.6410831068452155,
+        "shoulder_roll_L": -0.2166067259165203,
+        "elbow_pitch_L": 0.49187765497033725,
+        "gripper_L": 0.007237913742689029,
+        "gripper_L__opposed": 0.007237913742689029,
+        "antenna_L": 0.2401090958058328,
+        "hip_pitch_R": 0.31578006041031836,
+        "knee_pitch_R": -0.7477187751292582,
+        "wheel_R": 0.2937229355115569,
+        "shoulder_pitch_R": 0.3558741933737829,
+        "shoulder_roll_R": 0.034384029274371175,
+        "elbow_pitch_R": 0.19773744819453642,
+        "gripper_R": 0.008035320607034716,
+        "gripper_R__opposed": 0.008035320607034716,
+        "antenna_R": -0.0346356020472505,
+        "kickstand_pitch": -1.5771641203357243,
+        "stewart_1": -0.3900531729619263,
+        "stewart_2": -0.11910980720838871,
+        "stewart_3": -0.11616257007767228,
+        "stewart_4": -0.2955181825496893,
+        "stewart_5": -0.41327785676748996,
+        "stewart_6": -0.4194073607403408
+      },
+      "head_mm_deg": [
+        1.0919330731464725,
+        -0.017152690653986724,
+        -6.375466363371611,
+        4.55576972796705,
+        3.455385802037746,
+        6.0026261138352925
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          2.9443240651705143,
+          0.0
+        ],
+        "stewart_1_head": [
+          5.413841602803496,
+          5.989774116730248e-14
+        ],
+        "stewart_2_base": [
+          9.303759421321898,
+          0.0
+        ],
+        "stewart_2_head": [
+          10.365493048192576,
+          5.955433342649105e-14
+        ],
+        "stewart_3_base": [
+          4.209109309609726,
+          0.0
+        ],
+        "stewart_3_head": [
+          1.5340094516013907,
+          1.9131948672901813e-14
+        ],
+        "stewart_4_base": [
+          5.819575290817285,
+          0.0
+        ],
+        "stewart_4_head": [
+          6.046673253819221,
+          6.365209823104904e-14
+        ],
+        "stewart_5_base": [
+          3.2838074632327054,
+          0.0
+        ],
+        "stewart_5_head": [
+          3.230029728112657,
+          1.831026719408895e-14
+        ],
+        "stewart_6_base": [
+          6.262401165715803,
+          0.0
+        ],
+        "stewart_6_head": [
+          6.378498360892395,
+          1.1761575079025625e-13
+        ]
+      },
+      "service": {
+        "pose": 17,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999998397,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000146,
+              12.299999999999976,
+              12.300000000000033
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 55,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999975313,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000003612,
+              12.29999999999994,
+              12.30000000000001
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 52,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.273219918111,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 175,
+        "bend_mm": {
+          "L": 48.89569403606614,
+          "R": 47.42649244588453
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 10.365493048192576,
+      "max_error_mm": 1.1761575079025625e-13,
+      "checked": 467,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 18,
+      "command": {
+        "hip_pitch_L": 0.3426561397587041,
+        "knee_pitch_L": -0.6709501379376103,
+        "wheel_L": -0.014351392598521695,
+        "shoulder_pitch_L": 1.6241321764083234,
+        "shoulder_roll_L": -0.23083858625081102,
+        "elbow_pitch_L": 1.1059556123910768,
+        "gripper_L": 0.006958642941913288,
+        "gripper_L__opposed": 0.006958642941913288,
+        "antenna_L": 0.04661566491056021,
+        "hip_pitch_R": 0.39144485064601675,
+        "knee_pitch_R": -0.7088900862330221,
+        "wheel_R": 2.781485483984561,
+        "shoulder_pitch_R": 2.3140099851082434,
+        "shoulder_roll_R": 0.05654105334238202,
+        "elbow_pitch_R": 1.5152218133029232,
+        "gripper_R": 0.001560803998942234,
+        "gripper_R__opposed": 0.001560803998942234,
+        "antenna_R": 0.10482271014539477,
+        "kickstand_pitch": -1.5030609335287892,
+        "stewart_1": -0.21482574431553214,
+        "stewart_2": -0.024637861411782147,
+        "stewart_3": -0.02035997449578475,
+        "stewart_4": -0.18345746242620242,
+        "stewart_5": -0.23959476622487386,
+        "stewart_6": -0.2686480247034353
+      },
+      "head_mm_deg": [
+        -1.0040529568463965,
+        -0.24176231284376026,
+        -3.442928750319372,
+        3.7048919359132118,
+        3.2780339083850034,
+        0.12894314049581723
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          1.6912665113860432,
+          0.0
+        ],
+        "stewart_1_head": [
+          10.009747070554287,
+          5.92622033849902e-14
+        ],
+        "stewart_2_base": [
+          12.195423655193018,
+          0.0
+        ],
+        "stewart_2_head": [
+          11.984459349752386,
+          1.154495294690031e-13
+        ],
+        "stewart_3_base": [
+          7.270855131849297,
+          0.0
+        ],
+        "stewart_3_head": [
+          3.509050891379764,
+          1.0658141036401503e-14
+        ],
+        "stewart_4_base": [
+          8.616184404208967,
+          0.0
+        ],
+        "stewart_4_head": [
+          9.25023805225397,
+          6.295424678153463e-14
+        ],
+        "stewart_5_base": [
+          1.9817142640203456,
+          0.0
+        ],
+        "stewart_5_head": [
+          1.283592966584745,
+          6.277857184170547e-14
+        ],
+        "stewart_6_base": [
+          7.807234301404391,
+          0.0
+        ],
+        "stewart_6_head": [
+          8.54543740594794,
+          7.944109290391274e-15
+        ]
+      },
+      "service": {
+        "pose": 18,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.000000001025,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999969,
+              12.300000000000372,
+              12.300000000000022
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000013894,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999992,
+              12.300000000001166,
+              12.299999999999988
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 23,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 127,
+        "bend_mm": {
+          "L": 48.74631486749733,
+          "R": 48.08643193908807
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 12.195423655193018,
+      "max_error_mm": 1.154495294690031e-13,
+      "checked": 418,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 19,
+      "command": {
+        "hip_pitch_L": 0.3690557262789219,
+        "knee_pitch_L": -0.6007562796754419,
+        "wheel_L": 1.5534965409432804,
+        "shoulder_pitch_L": 1.4139939208882402,
+        "shoulder_roll_L": -0.08678925386713124,
+        "elbow_pitch_L": 0.9111693387576577,
+        "gripper_L": 0.010818464384133825,
+        "gripper_L__opposed": 0.010818464384133825,
+        "antenna_L": 0.3538355308503144,
+        "hip_pitch_R": 0.5174967434565962,
+        "knee_pitch_R": -0.8899699046985259,
+        "wheel_R": -0.37129351111172904,
+        "shoulder_pitch_R": 0.8808039175628193,
+        "shoulder_roll_R": -0.23359871750903516,
+        "elbow_pitch_R": 0.594111151386797,
+        "gripper_R": 0.012846876627278138,
+        "gripper_R__opposed": 0.012846876627278138,
+        "antenna_R": 0.3694432947741185,
+        "kickstand_pitch": -1.5999771997236427,
+        "stewart_1": 0.1153327077508568,
+        "stewart_2": -0.1303870055956271,
+        "stewart_3": -0.18845665621896202,
+        "stewart_4": -0.04095208099142411,
+        "stewart_5": 0.0319777985252625,
+        "stewart_6": 0.17140566643006916
+      },
+      "head_mm_deg": [
+        -0.5739641105714512,
+        0.25014160782456374,
+        -0.3782343264091619,
+        -3.019227059998112,
+        -5.138591840477309,
+        5.443509643986822
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          7.8330439675756285,
+          0.0
+        ],
+        "stewart_1_head": [
+          3.5453981895672655,
+          6.163727865135184e-14
+        ],
+        "stewart_2_base": [
+          8.786610270322356,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.161884256161224,
+          5.997670987815032e-14
+        ],
+        "stewart_3_base": [
+          3.3385662779805,
+          0.0
+        ],
+        "stewart_3_head": [
+          12.33321027955964,
+          6.365209823104904e-14
+        ],
+        "stewart_4_base": [
+          6.057310700603813,
+          0.0
+        ],
+        "stewart_4_head": [
+          5.313353376225745,
+          1.1506624801925828e-13
+        ],
+        "stewart_5_base": [
+          7.158133378981134,
+          0.0
+        ],
+        "stewart_5_head": [
+          9.509919677894851,
+          1.865174681370263e-14
+        ],
+        "stewart_6_base": [
+          5.6805547134208965,
+          0.0
+        ],
+        "stewart_6_head": [
+          7.857419001485782,
+          5.859285502108464e-14
+        ]
+      },
+      "service": {
+        "pose": 19,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.0000000006128,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000054,
+              12.30000000000003,
+              12.30000000000012
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 37,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.000000001527,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000042,
+              12.300000000000049,
+              12.300000000000031
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 50,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.273219918111,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 154,
+        "bend_mm": {
+          "L": 50.00780140973073,
+          "R": 45.135082982408036
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 15.161884256161224,
+      "max_error_mm": 1.1506624801925828e-13,
+      "checked": 451,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 20,
+      "command": {
+        "hip_pitch_L": 0.38844205002661514,
+        "knee_pitch_L": -0.6919886356431096,
+        "wheel_L": -1.3873276598268145,
+        "shoulder_pitch_L": 1.688164345513324,
+        "shoulder_roll_L": 0.0121025437134884,
+        "elbow_pitch_L": 1.1460915572818848,
+        "gripper_L": 0.02321115690866858,
+        "gripper_L__opposed": 0.02321115690866858,
+        "antenna_L": 0.4768072905348466,
+        "hip_pitch_R": 0.378191003512252,
+        "knee_pitch_R": -0.6301830115764061,
+        "wheel_R": 2.5637239432284833,
+        "shoulder_pitch_R": 2.3325185252650242,
+        "shoulder_roll_R": -0.19818073365866787,
+        "elbow_pitch_R": 1.5798914684496879,
+        "gripper_R": 0.010420802173824465,
+        "gripper_R__opposed": 0.010420802173824465,
+        "antenna_R": 0.5297215720857337,
+        "kickstand_pitch": -1.5841545684112028,
+        "stewart_1": 0.36137316101418626,
+        "stewart_2": 0.07152039775169072,
+        "stewart_3": 0.0037799703206737867,
+        "stewart_4": 0.14335368637065238,
+        "stewart_5": 0.23833199668014715,
+        "stewart_6": 0.42516412098199663
+      },
+      "head_mm_deg": [
+        -1.9813290989514711,
+        0.6041131192716529,
+        4.332102532439958,
+        -3.0868378632437654,
+        -5.8091368323912,
+        4.318929712369425
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          9.90620907857327,
+          0.0
+        ],
+        "stewart_1_head": [
+          6.175695307019254,
+          6.163727865135184e-14
+        ],
+        "stewart_2_base": [
+          8.77544668370041,
+          0.0
+        ],
+        "stewart_2_head": [
+          13.828863863274401,
+          5.955433342649105e-14
+        ],
+        "stewart_3_base": [
+          7.206026322612451,
+          0.0
+        ],
+        "stewart_3_head": [
+          11.64822804898188,
+          1.464821375527116e-14
+        ],
+        "stewart_4_base": [
+          7.930532657516037,
+          0.0
+        ],
+        "stewart_4_head": [
+          3.990891350326192,
+          6.444038954788686e-14
+        ],
+        "stewart_5_base": [
+          10.047617763164332,
+          0.0
+        ],
+        "stewart_5_head": [
+          9.73512063872706,
+          5.997670987815032e-14
+        ],
+        "stewart_6_base": [
+          6.07709888312833,
+          0.0
+        ],
+        "stewart_6_head": [
+          7.38546379711768,
+          6.444038954788686e-14
+        ]
+      },
+      "service": {
+        "pose": 20,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000127267,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000015,
+              12.300000000000061,
+              12.30000000000005
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 35,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000084464,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.30000000000002,
+              12.299999999997901,
+              12.299999999999946
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 18,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 120,
+        "bend_mm": {
+          "L": 48.378534207970404,
+          "R": 49.47241989993593
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 13.828863863274401,
+      "max_error_mm": 6.444038954788686e-14,
+      "checked": 411,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 21,
+      "command": {
+        "hip_pitch_L": 0.47554172413815027,
+        "knee_pitch_L": -0.7836656411158849,
+        "wheel_L": 0.10670345798674852,
+        "shoulder_pitch_L": 0.5689045531569712,
+        "shoulder_roll_L": 0.0711348848849731,
+        "elbow_pitch_L": 0.36234428225003745,
+        "gripper_L": 0.020394295671304408,
+        "gripper_L__opposed": 0.020394295671304408,
+        "antenna_L": 0.5712238711184676,
+        "hip_pitch_R": 0.39276682073356284,
+        "knee_pitch_R": -0.9595309121298848,
+        "wheel_R": -2.8368843953516807,
+        "shoulder_pitch_R": 0.8854330054851848,
+        "shoulder_roll_R": 0.06955970934996591,
+        "elbow_pitch_R": 0.6049565694136596,
+        "gripper_R": 0.022245520794981932,
+        "gripper_R__opposed": 0.022245520794981932,
+        "antenna_R": 0.49976907230573464,
+        "kickstand_pitch": -1.3842675337748096,
+        "stewart_1": -0.2270042545208415,
+        "stewart_2": -0.29103859174976465,
+        "stewart_3": -0.35768459557225785,
+        "stewart_4": -0.6542033785757011,
+        "stewart_5": -0.5513413495076408,
+        "stewart_6": -0.32224251131559534
+      },
+      "head_mm_deg": [
+        -1.9377321251606157,
+        0.20833012633955095,
+        -8.499290420955544,
+        5.117720437182825,
+        -3.3043898329990986,
+        -6.222882704833939
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          4.743545142352265,
+          0.0
+        ],
+        "stewart_1_head": [
+          7.263461274063515,
+          5.90221124448794e-14
+        ],
+        "stewart_2_base": [
+          16.185421375786373,
+          0.0
+        ],
+        "stewart_2_head": [
+          15.874211630021897,
+          1.1418534512577734e-13
+        ],
+        "stewart_3_base": [
+          3.740639134673073,
+          0.0
+        ],
+        "stewart_3_head": [
+          9.269430114727122,
+          1.5888218580782548e-14
+        ],
+        "stewart_4_base": [
+          14.378379807529319,
+          0.0
+        ],
+        "stewart_4_head": [
+          14.047269188891969,
+          6.394884621840902e-14
+        ],
+        "stewart_5_base": [
+          5.307542206315206,
+          0.0
+        ],
+        "stewart_5_head": [
+          4.242470875894226,
+          6.434238129413513e-14
+        ],
+        "stewart_6_base": [
+          11.681320481554545,
+          0.0
+        ],
+        "stewart_6_head": [
+          12.063205314828236,
+          8.881784197001252e-15
+        ]
+      },
+      "service": {
+        "pose": 21,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999990838,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000301,
+              12.299999999999976,
+              12.299999999999999
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 55,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999987671,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999997,
+              12.300000000000024,
+              12.300000000000026
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 55,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 178,
+        "bend_mm": {
+          "L": 46.82905105777128,
+          "R": 44.082602549939494
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 16.185421375786373,
+      "max_error_mm": 1.1418534512577734e-13,
+      "checked": 464,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 22,
+      "command": {
+        "hip_pitch_L": 0.38400030826174636,
+        "knee_pitch_L": -0.9628123089182883,
+        "wheel_L": -1.9813173572517329,
+        "shoulder_pitch_L": 1.7422653569612176,
+        "shoulder_roll_L": -0.09334009293491971,
+        "elbow_pitch_L": 1.244535013121259,
+        "gripper_L": 0.020650749210446205,
+        "gripper_L__opposed": 0.020650749210446205,
+        "antenna_L": -0.1091048131561925,
+        "hip_pitch_R": 0.28385693100672577,
+        "knee_pitch_R": -0.7528443179827131,
+        "wheel_R": 0.35808049750335824,
+        "shoulder_pitch_R": 1.8278095021975411,
+        "shoulder_roll_R": -0.22661491485216043,
+        "elbow_pitch_R": 1.3527639564007468,
+        "gripper_R": 0.01795941071817522,
+        "gripper_R__opposed": 0.01795941071817522,
+        "antenna_R": 0.023091880961706085,
+        "kickstand_pitch": -0.4144697531870387,
+        "stewart_1": -0.32289824913726806,
+        "stewart_2": -0.21543068465282622,
+        "stewart_3": -0.13349463056927502,
+        "stewart_4": -0.10303157602955171,
+        "stewart_5": -0.12106996316305874,
+        "stewart_6": -0.33993971552408775
+      },
+      "head_mm_deg": [
+        -0.6279755705674548,
+        0.2400313850678839,
+        -4.789865775116899,
+        -0.8587163485704572,
+        4.465842928173409,
+        -7.659532823337031
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          5.718722028280882,
+          0.0
+        ],
+        "stewart_1_head": [
+          16.54994898289071,
+          1.0048591735576161e-14
+        ],
+        "stewart_2_base": [
+          17.45289137082387,
+          0.0
+        ],
+        "stewart_2_head": [
+          18.131681372042436,
+          1.1396405548925828e-13
+        ],
+        "stewart_3_base": [
+          7.136803148256959,
+          0.0
+        ],
+        "stewart_3_head": [
+          8.370155324337064,
+          1.5888218580782548e-14
+        ],
+        "stewart_4_base": [
+          12.126024628080605,
+          0.0
+        ],
+        "stewart_4_head": [
+          14.942369286889015,
+          6.703246762680666e-14
+        ],
+        "stewart_5_base": [
+          5.55603006425099,
+          0.0
+        ],
+        "stewart_5_head": [
+          5.488570960274263,
+          1.216772019286602e-13
+        ],
+        "stewart_6_base": [
+          11.431621223510382,
+          0.0
+        ],
+        "stewart_6_head": [
+          11.419086922891623,
+          1.191616393558691e-13
+        ]
+      },
+      "service": {
+        "pose": 22,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000036823,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000002,
+              12.2999999999996,
+              12.300000000000056
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 36,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000072833,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000026,
+              12.299999999999788,
+              12.300000000000011
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 34,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 140,
+        "bend_mm": {
+          "L": 44.03400106021648,
+          "R": 47.34051916670354
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 18.131681372042436,
+      "max_error_mm": 1.216772019286602e-13,
+      "checked": 431,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 23,
+      "command": {
+        "hip_pitch_L": 0.4235733626433416,
+        "knee_pitch_L": -1.0439636145467286,
+        "wheel_L": 0.3453025931106315,
+        "shoulder_pitch_L": 0.7919696000683693,
+        "shoulder_roll_L": -0.23988548454206537,
+        "elbow_pitch_L": 0.49750646874812254,
+        "gripper_L": 0.024173909239784828,
+        "gripper_L__opposed": 0.024173909239784828,
+        "antenna_L": 0.4865998957167591,
+        "hip_pitch_R": 0.4581988449280234,
+        "knee_pitch_R": -0.8976257200216873,
+        "wheel_R": 1.8196765423342844,
+        "shoulder_pitch_R": 1.329150517231918,
+        "shoulder_roll_R": 0.10679985182404317,
+        "elbow_pitch_R": 1.013579331997941,
+        "gripper_R": 0.0007406273640415406,
+        "gripper_R__opposed": 0.0007406273640415406,
+        "antenna_R": 0.08228463602858313,
+        "kickstand_pitch": -0.1395728462119079,
+        "stewart_1": -0.16800916032548185,
+        "stewart_2": 0.04261832538597887,
+        "stewart_3": 0.05775999347142746,
+        "stewart_4": -0.04548212088410053,
+        "stewart_5": -0.11040990905768888,
+        "stewart_6": -0.17753546653600982
+      },
+      "head_mm_deg": [
+        -1.5339366579316227,
+        1.9729359989872783,
+        -1.772617377619758,
+        3.1896530713455142,
+        4.73485749666354,
+        5.015794068253772
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          2.458165591666927,
+          0.0
+        ],
+        "stewart_1_head": [
+          8.458684220233511,
+          6.23498720201505e-14
+        ],
+        "stewart_2_base": [
+          10.587115716576019,
+          0.0
+        ],
+        "stewart_2_head": [
+          8.707849062538049,
+          6.01080938469374e-14
+        ],
+        "stewart_3_base": [
+          10.867713060399364,
+          0.0
+        ],
+        "stewart_3_head": [
+          3.398235038768358,
+          1.4210854715202004e-14
+        ],
+        "stewart_4_base": [
+          5.823846170300428,
+          0.0
+        ],
+        "stewart_4_head": [
+          6.216494926937187,
+          6.365209823104904e-14
+        ],
+        "stewart_5_base": [
+          1.637801235117994,
+          0.0
+        ],
+        "stewart_5_head": [
+          1.5277636091429516,
+          1.5987211554602254e-14
+        ],
+        "stewart_6_base": [
+          5.003828586322812,
+          0.0
+        ],
+        "stewart_6_head": [
+          8.77288856999359,
+          7.944109290391274e-15
+        ]
+      },
+      "service": {
+        "pose": 23,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000051733,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.299999999999915,
+              12.300000000000038,
+              12.30000000000001
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 56,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.9999999998866,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000018,
+              12.299999999999931,
+              12.300000000000052
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 39,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811104,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811093,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 13,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 166,
+        "bend_mm": {
+          "L": 42.86096829551696,
+          "R": 45.017138839395614
+        },
+        "split_gap_mm": {
+          "L": 2.842170943040401e-14,
+          "R": 0.0
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 10.867713060399364,
+      "max_error_mm": 6.365209823104904e-14,
+      "checked": 462,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "index": 24,
+      "command": {
+        "hip_pitch_L": 0.48544135381510245,
+        "knee_pitch_L": -1.0416683006764849,
+        "wheel_L": -0.6080415030943631,
+        "shoulder_pitch_L": 0.5258401187880272,
+        "shoulder_roll_L": 0.1160433122605759,
+        "elbow_pitch_L": 0.32813077339435753,
+        "gripper_L": 0.009238228198278268,
+        "gripper_L__opposed": 0.009238228198278268,
+        "antenna_L": 0.6620509729913708,
+        "hip_pitch_R": 0.498704365598428,
+        "knee_pitch_R": -0.8714861155130781,
+        "wheel_R": 2.2722241841876203,
+        "shoulder_pitch_R": 0.9694475226287649,
+        "shoulder_roll_R": -0.08235702488048177,
+        "elbow_pitch_R": 0.7118183609388318,
+        "gripper_R": 0.02466426370080662,
+        "gripper_R__opposed": 0.02466426370080662,
+        "antenna_R": -0.00418889222343824,
+        "kickstand_pitch": -1.0696446896268608,
+        "stewart_1": -0.5618655359650631,
+        "stewart_2": -0.3452161167969079,
+        "stewart_3": -0.264033982376608,
+        "stewart_4": -0.3560224915885801,
+        "stewart_5": -0.380248454368066,
+        "stewart_6": -0.6443476710334308
+      },
+      "head_mm_deg": [
+        -1.4470896452815052,
+        0.3787678227698885,
+        -9.066222307858053,
+        1.7745159547713838,
+        5.70314100980907,
+        -6.8502508698921485
+      ],
+      "swivels_deg_error_mm": {
+        "stewart_1_base": [
+          7.165740449441281,
+          0.0
+        ],
+        "stewart_1_head": [
+          15.360743982505523,
+          5.861977570020827e-14
+        ],
+        "stewart_2_base": [
+          17.63494065492747,
+          0.0
+        ],
+        "stewart_2_head": [
+          17.837754633494836,
+          1.1425441024134387e-13
+        ],
+        "stewart_3_base": [
+          5.51202404824726,
+          0.0
+        ],
+        "stewart_3_head": [
+          4.994410174759599,
+          2.2469334198890888e-14
+        ],
+        "stewart_4_base": [
+          11.91358023060892,
+          0.0
+        ],
+        "stewart_4_head": [
+          16.04321219889319,
+          1.185244067699804e-13
+        ],
+        "stewart_5_base": [
+          3.5231601898984635,
+          0.0
+        ],
+        "stewart_5_head": [
+          3.322015394368306,
+          2.2748467065386707e-14
+        ],
+        "stewart_6_base": [
+          14.803867507908388,
+          0.0
+        ],
+        "stewart_6_head": [
+          13.580805677702475,
+          1.192278218876896e-13
+        ]
+      },
+      "service": {
+        "pose": 24,
+        "limbs": {
+          "loom_arm_L": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 437.99999999830436,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000104,
+              12.299999999999885,
+              12.300000000000011
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_L"
+            ],
+            "boolean_tests": 57,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_arm_R": {
+            "lead_mm": 3.8,
+            "protected_od_mm": 4.4,
+            "centerline_mm": 438.00000000139335,
+            "radii_mm": [
+              12.299999999999947,
+              12.300000000000006,
+              12.300000000000095,
+              12.300000000000082,
+              12.300000000000065
+            ],
+            "terminals": [
+              "torso_pcb_board2",
+              "torso",
+              "forearm_R"
+            ],
+            "boolean_tests": 46,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_L": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811098,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_L"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          },
+          "loom_hip_R": {
+            "lead_mm": 5.5,
+            "protected_od_mm": 6.0,
+            "centerline_mm": 248.27321991811084,
+            "radii_mm": [
+              15.25,
+              15.25,
+              15.25,
+              15.25,
+              15.25
+            ],
+            "terminals": [
+              "pelvis_pcb_board1",
+              "pelvis",
+              "thigh_R"
+            ],
+            "boolean_tests": 12,
+            "intersections_mm3": [],
+            "passed": true
+          }
+        },
+        "checked": 172,
+        "bend_mm": {
+          "L": 42.89339797671009,
+          "R": 45.42203742835967
+        },
+        "split_gap_mm": {
+          "L": 0.0,
+          "R": 2.842170943040401e-14
+        },
+        "peak_overlap_mm3": 0.0,
+        "collisions": [],
+        "total_overlap_mm3": 0.0,
+        "passed": true
+      },
+      "max_angle_deg": 17.837754633494836,
+      "max_error_mm": 1.192278218876896e-13,
+      "checked": 462,
+      "reused": 334,
+      "limits": [],
+      "max_overlap_mm3": 0.0009939495788314212,
+      "collisions": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

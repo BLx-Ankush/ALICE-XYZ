@@ -1,0 +1,1481 @@
+{
+  "parts": {
+    "pelvis": {
+      "triangles": 50456,
+      "max_vertex_error_mm": 4.349752836468333e-06,
+      "sha256": "1390ecfc47c7372d7210f3a5f0e5cfccf3091c0f24b83ce56265c86f74124ec5",
+      "passed": true
+    },
+    "pelvis_charge_port": {
+      "triangles": 576,
+      "max_vertex_error_mm": 3.4832355370441924e-07,
+      "sha256": "d068e347043ee8b82ac1780a4c644322433a2bf70e3aebd9f527c9fe1730255c",
+      "passed": true
+    },
+    "pelvis_pcb1_standoffs": {
+      "triangles": 4016,
+      "max_vertex_error_mm": 2.309614277631338e-06,
+      "sha256": "140f817f5a69e6428fe5b444a90f97f7c1dbfdc470d107a52f23f0eccd58c8ca",
+      "passed": true
+    },
+    "pelvis_battery_door": {
+      "triangles": 12436,
+      "max_vertex_error_mm": 3.5816177264761815e-06,
+      "sha256": "49cb74502af991ea5a05dd434c67ca6e8cb26b9bbe2817c389fb7705be5c872c",
+      "passed": true
+    },
+    "battery_4s1p_lifepo4": {
+      "triangles": 140,
+      "max_vertex_error_mm": 3.0920098423963023e-06,
+      "sha256": "6890faac36aeb398e6b5777b1c0369226fb334cbd11cf9a7af4912e1c76a145f",
+      "passed": true
+    },
+    "pelvis_pcb_board1": {
+      "triangles": 3596,
+      "max_vertex_error_mm": 2.595075251909346e-06,
+      "sha256": "60196e585738672ff2583b899e3b4c4556fb32245d7955552d18ea7d702be237",
+      "passed": true
+    },
+    "cliff_tof_FL": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.4994786954399144e-07,
+      "sha256": "bf3139aef8dd374732bd7068dc0bf8276a4dfd32831972f66cb2e0fa2553ec57",
+      "passed": true
+    },
+    "cliff_tof_FR": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.4994786954399144e-07,
+      "sha256": "e111f5bf44316411c3fb838757a606ad62b5a7d2c3d31bc8434b7bdd5b67845b",
+      "passed": true
+    },
+    "cliff_tof_RL": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.3327730108500678e-07,
+      "sha256": "f9822d29cbd882d8b2c07b305db9948afde4c18e330f3415df6e4ac4656b7a15",
+      "passed": true
+    },
+    "cliff_tof_RR": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.3327730108500678e-07,
+      "sha256": "95a9caf710a8ccfc5aa2bf61cfd0efdb69954161f1299b4abebe194d8d1971e7",
+      "passed": true
+    },
+    "drive_kickstand_pitch": {
+      "triangles": 1180,
+      "max_vertex_error_mm": 1.1903918762001707e-06,
+      "sha256": "37c43ba03818102e588e8500107cee42ba06c0a81dc28ccf8107260c7e27d60f",
+      "passed": true
+    },
+    "drive_hip_pitch_L": {
+      "triangles": 1212,
+      "max_vertex_error_mm": 1.1893670886604852e-06,
+      "sha256": "70ad412335694ed959376994f386610c25a4113b87b2a45d98c55c155d7d9dbf",
+      "passed": true
+    },
+    "drive_hip_pitch_R": {
+      "triangles": 1212,
+      "max_vertex_error_mm": 1.1893670886604852e-06,
+      "sha256": "20db0cbe46f9f08943f7ec9b5481b939aeb9ddb61de59e1a075934848ad3e6c9",
+      "passed": true
+    },
+    "loom_hip_L": {
+      "triangles": 44096,
+      "max_vertex_error_mm": 3.0336227461884858e-06,
+      "sha256": "1778c9e361a18014eb024c7318622585dec65aab3cf841e9894f9363b45b699b",
+      "passed": true
+    },
+    "loom_hip_R": {
+      "triangles": 44096,
+      "max_vertex_error_mm": 3.0336227461884858e-06,
+      "sha256": "ec8b663944d03560a8b187c68ede0bf74ab53e0ac3fe2f5f5c4b6c6062ce8aeb",
+      "passed": true
+    },
+    "torso_waist_aero_ribs": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 9.350990769904671e-07,
+      "sha256": "5db0ce7bf936e6f03ec6debb1582a6cd011961d946f09cb2a0cc627ac2058642",
+      "passed": true
+    },
+    "torso_optical_band": {
+      "triangles": 512,
+      "max_vertex_error_mm": 3.945029577281399e-06,
+      "sha256": "3fc9a9f5fbb5ce607d5b9a0b9f6c752675ee75410e19ca36c6e117ff691e73e4",
+      "passed": true
+    },
+    "waist_lidar_ld19": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 1.0800286165663136e-06,
+      "sha256": "3824b826fa0f6fd4a315e3bd063904b19f2d271749bb2048c6d7e33538730210",
+      "passed": true
+    },
+    "torso_collar_dish": {
+      "triangles": 2224,
+      "max_vertex_error_mm": 2.376222721202774e-06,
+      "sha256": "6a487de6e3ec9dc01ac0f8a2bd6e70f293ab173ec1c80d06e68b5681351dd865",
+      "passed": true
+    },
+    "torso_tummy_led": {
+      "triangles": 788,
+      "max_vertex_error_mm": 9.42384595392605e-07,
+      "sha256": "48459fa96180d8282cdb9beedc062bd85399610592c9a9b2bed6d485d5e40928",
+      "passed": true
+    },
+    "torso_speaker": {
+      "triangles": 500,
+      "max_vertex_error_mm": 4.906650251723103e-07,
+      "sha256": "7354ecc9188da07f46c3637177f42fbaeb0f26670c54992471621abcb011bd10",
+      "passed": true
+    },
+    "mic_inmp441_F": {
+      "triangles": 140,
+      "max_vertex_error_mm": 2.0349330164493034e-07,
+      "sha256": "792b3253b83faf0a2f3e2c2c9c7fe4b7bc69ee0eef0a260855e2f3a7110541a4",
+      "passed": true
+    },
+    "mic_inmp441_L": {
+      "triangles": 140,
+      "max_vertex_error_mm": 2.034933082788527e-07,
+      "sha256": "dc85bb5198c1d8d7869a506bf89fb02104dd9aede858285fc5c14d950c12ca27",
+      "passed": true
+    },
+    "mic_inmp441_R": {
+      "triangles": 140,
+      "max_vertex_error_mm": 2.034933082788527e-07,
+      "sha256": "dc85bb5198c1d8d7869a506bf89fb02104dd9aede858285fc5c14d950c12ca27",
+      "passed": true
+    },
+    "mic_inmp441_B": {
+      "triangles": 140,
+      "max_vertex_error_mm": 2.0349330164493034e-07,
+      "sha256": "792b3253b83faf0a2f3e2c2c9c7fe4b7bc69ee0eef0a260855e2f3a7110541a4",
+      "passed": true
+    },
+    "torso_pcb2_standoffs": {
+      "triangles": 4016,
+      "max_vertex_error_mm": 2.4691981591525928e-06,
+      "sha256": "f69caceb1cc935fa2817f9cb2486ccc7dd68e442d578486d451907382c000073",
+      "passed": true
+    },
+    "torso_pcb_board2": {
+      "triangles": 3596,
+      "max_vertex_error_mm": 2.5618372631805725e-06,
+      "sha256": "f5d6c2d927328251ec0d148a398fcf4a3efb8f9905f651a9388e5d0f97ce93ef",
+      "passed": true
+    },
+    "torso_waist_skirt": {
+      "triangles": 4472,
+      "max_vertex_error_mm": 5.198942495261986e-06,
+      "sha256": "e6506c0fc63bb2557b9342dfe68c3f46e829ccd28569bd1731e3cc7ad584668b",
+      "passed": true
+    },
+    "torso": {
+      "triangles": 40872,
+      "max_vertex_error_mm": 4.472343488643226e-06,
+      "sha256": "8d80538c0b66b1afcf208d37a5ea20ef5fd7e9fcfd9d9898f68a3b7a49ee0e02",
+      "passed": true
+    },
+    "torso_rear_service_shell": {
+      "triangles": 12902,
+      "max_vertex_error_mm": 4.030801819547381e-06,
+      "sha256": "1894611eeb8ed098d60b42682ae684b06975af1a9f1cf9ee761b2e465a2f4f15",
+      "passed": true
+    },
+    "drive_stewart_1": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.772422105922487e-07,
+      "sha256": "fe8f49859e7e818c518040b6367b615d6a8151dd281b153337e112e27344060f",
+      "passed": true
+    },
+    "drive_stewart_2": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.672430887846476e-07,
+      "sha256": "240de6c14d7e987d3306ac34c633e5ed9699682b54f78a8a0e1d6db65c81301c",
+      "passed": true
+    },
+    "drive_stewart_3": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.6575288857448595e-07,
+      "sha256": "7bf1d8cf2c017044a5a7d600d9395f42e58d50ae2ad74182d0010a3b17510646",
+      "passed": true
+    },
+    "drive_stewart_4": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.6575288857448595e-07,
+      "sha256": "258212facb9afe6785407c1857ef402d3af373688850384d1a6eb4b3a3310bd1",
+      "passed": true
+    },
+    "drive_stewart_5": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.672430887846476e-07,
+      "sha256": "b0ed30bc0aa765eb2a07d4b13e6eaa06b397557ef523514b7c108004950f4c3a",
+      "passed": true
+    },
+    "drive_stewart_6": {
+      "triangles": 1020,
+      "max_vertex_error_mm": 4.772422105922487e-07,
+      "sha256": "a9513b60a5a0d1bdded288e8421b5b88a17164bd1ae57b61f0ae976c1fdc9f23",
+      "passed": true
+    },
+    "stewart_grommet": {
+      "triangles": 1064,
+      "max_vertex_error_mm": 2.3738103438028359e-07,
+      "sha256": "a128864d5c58482f9ea796b744580ba28eb5e2209b138e8db3ab3b6652a4cd10",
+      "passed": true
+    },
+    "stewart_umbilical": {
+      "triangles": 27076,
+      "max_vertex_error_mm": 1.0316729726058109e-06,
+      "sha256": "00536ca8cba18988516711647dbd81c6782d9e973fdbbfd5709e575bfd176edc",
+      "passed": true
+    },
+    "carry_arch": {
+      "triangles": 524,
+      "max_vertex_error_mm": 1.512481373860747e-06,
+      "sha256": "c8e6c37678df3416695829c0c7455dab1d6376336ddfddeb1547beccaa740cff",
+      "passed": true
+    },
+    "drive_shoulder_pitch_L": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.3498712575220902e-06,
+      "sha256": "70c5c7f8f66fedc5c32a31a65122d683c70061ea85b9ed50863c76d325edb195",
+      "passed": true
+    },
+    "shoulder_pitch_L_cowl": {
+      "triangles": 8280,
+      "max_vertex_error_mm": 1.349800096073446e-06,
+      "sha256": "cb42adb2cebfbce45d4853167f1ad85865b8c957c7404877b0fb010c05d2b067",
+      "passed": true
+    },
+    "shoulder_mount_L": {
+      "triangles": 18050,
+      "max_vertex_error_mm": 1.0371799699200388e-06,
+      "sha256": "6bbee4941d4092a70d227b580074596f07f8a9684e2a36943b86a54969703844",
+      "passed": true
+    },
+    "drive_shoulder_pitch_R": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.3498712575220902e-06,
+      "sha256": "b6133389f50917325cf9627022f47a353e1a7bbdcb0ebbba30f70202dc81cdd1",
+      "passed": true
+    },
+    "shoulder_pitch_R_cowl": {
+      "triangles": 8280,
+      "max_vertex_error_mm": 1.349800096073446e-06,
+      "sha256": "919f138341bcb1ef4de077ce1da68bf965e6418f6c95dfdd42317250aa8bec16",
+      "passed": true
+    },
+    "shoulder_mount_R": {
+      "triangles": 18050,
+      "max_vertex_error_mm": 1.0371799699200388e-06,
+      "sha256": "d67637a3dc30f90ca24d3e681c38d9c3d2dbd489b88cb7ddf990afab58546a84",
+      "passed": true
+    },
+    "hip_pitch_L_output_horn": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.916831053963292e-07,
+      "sha256": "6b16b7b8d8d20a3e7fce5df8c7bb89d4e36207f2721e022777f8332a0da30580",
+      "passed": true
+    },
+    "hip_pitch_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.926006544224513e-07,
+      "sha256": "7cee7da9c1ffbcc7f5be45ce29c1c07928e9044800d193ecf08707bb336270ae",
+      "passed": true
+    },
+    "hip_pitch_L_inner_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.4371891127234696e-07,
+      "sha256": "5ea29d27cb044447de487b0032ea68214b97b4dcf714f4b743e78672303dd90b",
+      "passed": true
+    },
+    "thigh_L": {
+      "triangles": 18148,
+      "max_vertex_error_mm": 2.58065243921025e-06,
+      "sha256": "81b9becfe8e2ea525c0bfee98de7b72ee8e3d19973ce7e1e38da7c032ecc9144",
+      "passed": true
+    },
+    "knee_pitch_L_servo_cowl": {
+      "triangles": 3840,
+      "max_vertex_error_mm": 1.966798337662439e-06,
+      "sha256": "fedb46bc6cf3adcf681d79f867dc376bf5f60a3bdbe26ec7335a43aebaf385c1",
+      "passed": true
+    },
+    "drive_knee_pitch_L": {
+      "triangles": 1212,
+      "max_vertex_error_mm": 9.845514405039595e-07,
+      "sha256": "0d9e1d3f8b1cc8bd1072756547d91b2d4957012a3236c2a3ff20b57136cdb278",
+      "passed": true
+    },
+    "knee_pitch_L_idler_bearing": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 3.113284668803724e-07,
+      "sha256": "6a75b8004d218fc69516d213ea0aa5db4c3c170bccded4597b26f9e658851b8f",
+      "passed": true
+    },
+    "thigh_L_collector": {
+      "triangles": 2716,
+      "max_vertex_error_mm": 3.093451046532649e-07,
+      "sha256": "2a76da0a258ad9ad73c1941d0b008729fbd629cc5f9397a759dad62383c84c6e",
+      "passed": true
+    },
+    "thigh_L_wire": {
+      "triangles": 6548,
+      "max_vertex_error_mm": 4.120286249872227e-06,
+      "sha256": "1afabd513c4f5bde649295d05dfe762ee69d1db34c9807c28112801aa648e924",
+      "passed": true
+    },
+    "thigh_L_clip": {
+      "triangles": 316,
+      "max_vertex_error_mm": 4.65740431174224e-07,
+      "sha256": "a5cdf12723c9cf51e99a299e2d53150f5d88ecb29f58a9a4db26d11bd4f8e611",
+      "passed": true
+    },
+    "knee_pitch_L_shield": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.847725458855482e-07,
+      "sha256": "e9ed721071aa13f1cda8b912d41b9168d255e10b3504bb19ee30852a24fac264",
+      "passed": true
+    },
+    "knee_pitch_L_output_horn": {
+      "triangles": 5152,
+      "max_vertex_error_mm": 9.658759735894478e-07,
+      "sha256": "5d4f0e70f860e8a6b16828c143792610c2a438fab4dbcb54c56435a416a30d91",
+      "passed": true
+    },
+    "knee_pitch_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.736425997354677e-07,
+      "sha256": "6dddecc2e281cf17b48cef4edce2e4515877f255c878cd2227275fad1a8aa52b",
+      "passed": true
+    },
+    "knee_pitch_L_inner_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.342462536801155e-07,
+      "sha256": "da2dd5144583d46032192ff0b308301ee58ff3434f817e3caaa250edd7d52687",
+      "passed": true
+    },
+    "shank_L": {
+      "triangles": 15998,
+      "max_vertex_error_mm": 4.0088795514646025e-06,
+      "sha256": "18fe8af0db981f978d03c54fac32f24d9513b9e94ab27048ba4990042ae7829f",
+      "passed": true
+    },
+    "wheel_L_fender": {
+      "triangles": 252,
+      "max_vertex_error_mm": 1.7342292333743146e-06,
+      "sha256": "02fcc4eccb26c78106ca4a4387936097a54e4f13e42f4ed0e9e58a8108667601",
+      "passed": true
+    },
+    "drive_wheel_L": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 1.186924896315719e-06,
+      "sha256": "b5a2ce596be766f21aaa7ab4876a206a56c0590e8f9cdcc2960e828c41aa3d97",
+      "passed": true
+    },
+    "shank_L_bearing": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.69328113937958e-07,
+      "sha256": "8337e55abc981027d9e1a0500ebf18306dd1ec03f0a2d766f572435ed061a5aa",
+      "passed": true
+    },
+    "shank_L_retainer": {
+      "triangles": 3544,
+      "max_vertex_error_mm": 9.607643544802432e-07,
+      "sha256": "7bce93a6e8223c6d57efb9873ba61b9060f7a469254d8ea247fd002560ecc633",
+      "passed": true
+    },
+    "shank_L_fasteners": {
+      "triangles": 8032,
+      "max_vertex_error_mm": 4.342116246594688e-06,
+      "sha256": "148695a4f368e6ea85abb1f0f5adb661a23e5afe2885a66c44bf5c3e582a4fd4",
+      "passed": true
+    },
+    "shank_L_collector": {
+      "triangles": 2716,
+      "max_vertex_error_mm": 3.093242274434835e-07,
+      "sha256": "6c339cc437f845ef5df202306be4a00c8a95f095c1f9cf398e16731048afbbff",
+      "passed": true
+    },
+    "shank_L_wire": {
+      "triangles": 6548,
+      "max_vertex_error_mm": 4.120284384306719e-06,
+      "sha256": "030a049c25bc8dbfc234192a2a619bbd8ff863295ebd391ba6e04708c821b0c4",
+      "passed": true
+    },
+    "shank_L_clip": {
+      "triangles": 518,
+      "max_vertex_error_mm": 5.962889851907911e-07,
+      "sha256": "385cb9e3217bc72b301d4c58361a97a1a9405eefefe6f28f5fcbeb39e561871c",
+      "passed": true
+    },
+    "shank_L_stator_adapter": {
+      "triangles": 500,
+      "max_vertex_error_mm": 5.929856601983988e-07,
+      "sha256": "20e71c450f9beec36170d50949a5cdda41fa84fe9aae70d2934787460bc29efa",
+      "passed": true
+    },
+    "wheel_L_hub": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 1.759594290264989e-06,
+      "sha256": "82d3f09b4ca8789b7d4838950c31bd032dd4673c9e9e911a700a5a98ffc12a9d",
+      "passed": true
+    },
+    "wheel_L_wheel": {
+      "triangles": 10164,
+      "max_vertex_error_mm": 2.644997356063979e-06,
+      "sha256": "a0cc2d6439eef4aa77916ae0b7988a7cfb034f1e90757c77f67e4d9fe83394e2",
+      "passed": true
+    },
+    "wheel_L_body": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 1.860902648390266e-06,
+      "sha256": "57151182eeee1449cb8af4983a29286bc4f3a1d3ab1e95526e32743677d431ce",
+      "passed": true
+    },
+    "wheel_L_axle": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.7219504018304686e-07,
+      "sha256": "b8e61f910e4087ddbaf9243448ae94a7b50bcdcd7892091eb0d1599d614c3e14",
+      "passed": true
+    },
+    "hip_pitch_R_output_horn": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.916831053963292e-07,
+      "sha256": "b05a85f6e3e13a151c9b4e762784d9ce6243c4b42f49904e1594ebf130703274",
+      "passed": true
+    },
+    "hip_pitch_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.926006544224513e-07,
+      "sha256": "3ee3a06e8e4cfd75a5abd90cf1722e53ca8f707c67831802d6804c3d6afdd214",
+      "passed": true
+    },
+    "hip_pitch_R_inner_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.4371891127234696e-07,
+      "sha256": "803ac741d68b49df58165b1c1931c0c36441810c7e2d7a4501f2050d279cdfc9",
+      "passed": true
+    },
+    "thigh_R": {
+      "triangles": 18148,
+      "max_vertex_error_mm": 2.58065243921025e-06,
+      "sha256": "74568c164b8689c68c90cd0d0048be66f57332ae03e3722e99a9fccc8fdb9dfb",
+      "passed": true
+    },
+    "knee_pitch_R_servo_cowl": {
+      "triangles": 3840,
+      "max_vertex_error_mm": 1.966798337662439e-06,
+      "sha256": "a03491a4e1f28f431f018f3f27271d5b39fa71dd34e86d8001b6c3378185ecc7",
+      "passed": true
+    },
+    "drive_knee_pitch_R": {
+      "triangles": 1212,
+      "max_vertex_error_mm": 9.845514405039595e-07,
+      "sha256": "88ddc1f26311b0ac4a7e0aa39f2bd471a330316da1446f4234aec53895558aa2",
+      "passed": true
+    },
+    "knee_pitch_R_idler_bearing": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 3.113284668803724e-07,
+      "sha256": "1fcb708a0574c1b657488d58537e18d23ac52ec5c787daa5189e0da89f6d610b",
+      "passed": true
+    },
+    "thigh_R_collector": {
+      "triangles": 2716,
+      "max_vertex_error_mm": 3.093451046532649e-07,
+      "sha256": "8f3c5b917c05b09d2ea68a8730718aa90f5fb920593a675e062df3fc62e821e0",
+      "passed": true
+    },
+    "thigh_R_wire": {
+      "triangles": 6548,
+      "max_vertex_error_mm": 4.120286249872227e-06,
+      "sha256": "90801498912ba80519b44c2ca16003c8fc9adeb2f0bc7174df2b5d99058b2467",
+      "passed": true
+    },
+    "thigh_R_clip": {
+      "triangles": 320,
+      "max_vertex_error_mm": 4.780703474153389e-07,
+      "sha256": "9486bd023ae332f2b0e53cf89d705f82253c94c6041dd0240cc704500c436350",
+      "passed": true
+    },
+    "knee_pitch_R_shield": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.847725458855482e-07,
+      "sha256": "3a87e7d5312dc960aae70bdac2382ab0e42b42b1ec6fd88b8fb1c9c54934b2aa",
+      "passed": true
+    },
+    "knee_pitch_R_output_horn": {
+      "triangles": 5152,
+      "max_vertex_error_mm": 9.658759735894478e-07,
+      "sha256": "1ca89f852d4901b5e312323a10f7b43014416a78ce80c59fa60908f9516f9195",
+      "passed": true
+    },
+    "knee_pitch_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.736425997354677e-07,
+      "sha256": "803ba3b34300b7db05f41b1da20cfc47170c4e4aeab008ba4c63b0a32dcabad7",
+      "passed": true
+    },
+    "knee_pitch_R_inner_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.342462536801155e-07,
+      "sha256": "d2f3e8dea7db627c82e58a5bb9c0457d2729e42c39e55bdc5065d59065bf495d",
+      "passed": true
+    },
+    "shank_R": {
+      "triangles": 15998,
+      "max_vertex_error_mm": 4.0088795514646025e-06,
+      "sha256": "4d5710cb178cd55f2bdb73cbe4881a723b55f3de8e6f1b1e95193cd419213b10",
+      "passed": true
+    },
+    "wheel_R_fender": {
+      "triangles": 252,
+      "max_vertex_error_mm": 1.7342292333743146e-06,
+      "sha256": "cedc77f84ee7a1284592e496b1421bc2a569c0ba0b99a6b8840e8efbc46fdcd7",
+      "passed": true
+    },
+    "drive_wheel_R": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 1.186924896315719e-06,
+      "sha256": "2e1ea22cc45a0593867c9ae983dec786b8e84231f3363245aad912d369b690ab",
+      "passed": true
+    },
+    "shank_R_bearing": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.69328113937958e-07,
+      "sha256": "9f735de949e36c996e9fb960f8ffec85b7cb8142544f92a2d13234dc2e0e74b9",
+      "passed": true
+    },
+    "shank_R_retainer": {
+      "triangles": 3544,
+      "max_vertex_error_mm": 9.607643544802432e-07,
+      "sha256": "0ef9204da092ee7cb88fff48c6f60c0d2725a49e41313bd0fbe850172fc2a264",
+      "passed": true
+    },
+    "shank_R_fasteners": {
+      "triangles": 8032,
+      "max_vertex_error_mm": 4.342116246594688e-06,
+      "sha256": "7740d007a0b9ebbb79df3db52a08927f3b50b2b8d43fae3b6ae4e46ab0c2b084",
+      "passed": true
+    },
+    "shank_R_collector": {
+      "triangles": 2716,
+      "max_vertex_error_mm": 3.093242274434835e-07,
+      "sha256": "339ef3db5cea65c3217ad22a0e0bd55a8b3725853816e7abec194df47f0373e2",
+      "passed": true
+    },
+    "shank_R_wire": {
+      "triangles": 6548,
+      "max_vertex_error_mm": 4.120284384306719e-06,
+      "sha256": "b71939299c9f1f3a1084e894827110edd618afeeda60cf8599d5c39d51fb7e4a",
+      "passed": true
+    },
+    "shank_R_clip": {
+      "triangles": 520,
+      "max_vertex_error_mm": 5.928228805451634e-07,
+      "sha256": "60a0dc57e6e1e20b0d4abd0734bda3673e8abc8b9574ce7b8a650b4ff810b25f",
+      "passed": true
+    },
+    "shank_R_stator_adapter": {
+      "triangles": 500,
+      "max_vertex_error_mm": 5.929856601983988e-07,
+      "sha256": "27675e4bafc15748141034bf2c736a3ab3b40139cf6b34feb3a64eb643500ab3",
+      "passed": true
+    },
+    "wheel_R_hub": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 1.759594290264989e-06,
+      "sha256": "fd328336fb9295319b5b94747e33a519be818bc1b21fa2dc7143ced013a9e785",
+      "passed": true
+    },
+    "wheel_R_wheel": {
+      "triangles": 10164,
+      "max_vertex_error_mm": 2.644997356063979e-06,
+      "sha256": "ec9d0875168af20488d23cd952a1acdaec498af8b2d1933faaa68ed6d458ac2b",
+      "passed": true
+    },
+    "wheel_R_body": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 1.860902648390266e-06,
+      "sha256": "75c566fc5a043485acb7ca21b276c74478c4d679ad1d9d8fa2a446aaf4fe5aee",
+      "passed": true
+    },
+    "wheel_R_axle": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.7219504018304686e-07,
+      "sha256": "3823cd4a876eeb432449e26e4eedbbdcc6b1c74cf9129abe36bdadb81bbb9c75",
+      "passed": true
+    },
+    "kickstand_pitch_horn": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 4.7420986532320553e-07,
+      "sha256": "d680ee20d62ef1900b3526a811b038ada8922bcc2b50c0bb6484420e8871fd36",
+      "passed": true
+    },
+    "kickstand_pitch_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.836281420490947e-07,
+      "sha256": "3098b277e7bd3173313e815c5af913487deace752f6b15c281e3159a1b7e27af",
+      "passed": true
+    },
+    "kickstand_inner_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.7282192925715104e-07,
+      "sha256": "e994c17bc42637519a8ff22fadc439944d980d75e8751bd471167b6365337986",
+      "passed": true
+    },
+    "kickstand_pitch_kickstand": {
+      "triangles": 2308,
+      "max_vertex_error_mm": 3.787115387047316e-06,
+      "sha256": "b63dba284a8b4b35256808619e1922c5157c5c6ef1985606d5f04bdd927d9f22",
+      "passed": true
+    },
+    "parking_stand": {
+      "triangles": 340,
+      "max_vertex_error_mm": 1.7136522669511738e-06,
+      "sha256": "4b5c301a140773f050feaf699e126efaf1d228474c89cd3f7c4d693734c40281",
+      "passed": true
+    },
+    "shoulder_pitch_L_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.6800111077166423e-07,
+      "sha256": "1256ef9c3fe2682ed06c4a512d002642c623a1ed1ad762754448bd7519b993c3",
+      "passed": true
+    },
+    "shoulder_pitch_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.3073011321303028e-07,
+      "sha256": "b57595e82bd4947ada2d06be8f1d9c5e590232675fa0f34041aff7f60301c8f3",
+      "passed": true
+    },
+    "shoulder_pitch_L_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.5632044211719153e-07,
+      "sha256": "557b84350b58c249add108f4794dee3207c5e246e3ded7b121bf727874cfe53a",
+      "passed": true
+    },
+    "shoulder_pitch_L_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 6.279134624841751e-07,
+      "sha256": "17b2cb2c30addfd7c245e379c14b6eaa0976cf84735341daeec7b4ce39e4d90c",
+      "passed": true
+    },
+    "drive_shoulder_roll_L": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.0282834483439238e-06,
+      "sha256": "702acc674bc698d3a3ed41ee2404d0a02f3ebb8305778e2cd8f9ace6e16b6f0c",
+      "passed": true
+    },
+    "shoulder_roll_L_cowl": {
+      "triangles": 8280,
+      "max_vertex_error_mm": 1.07403273383058e-06,
+      "sha256": "db169d366cf34a05bcd8d0280a21596c383f63075058cfa64aa626f4d4161a50",
+      "passed": true
+    },
+    "shoulder_L": {
+      "triangles": 10224,
+      "max_vertex_error_mm": 2.0424190604239703e-06,
+      "sha256": "b23fca02ac16b5d3ee251447bd43074607832a07dbf95132dfdd99d9892fb388",
+      "passed": true
+    },
+    "shoulder_roll_L_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.097227367401292e-07,
+      "sha256": "2116ae53460aa7b4fa11dd2aafd426cc873fe93f3d2d72d2a686f7c10df5db2a",
+      "passed": true
+    },
+    "shoulder_roll_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.0898636593592827e-07,
+      "sha256": "340c54c2c5891f3707f41782159e57948f51acad4356945f6b42ac16dc38fdc1",
+      "passed": true
+    },
+    "shoulder_roll_L_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.5746252787991713e-07,
+      "sha256": "75db5dee7b6b0a7006b9e84d99fe84eef98b063118463a695e8c7ad5dd3d0ee4",
+      "passed": true
+    },
+    "shoulder_roll_L_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 6.446302809220307e-07,
+      "sha256": "a0d632a4370801db9caae508b2a3a4a2f0c856cee254cae2d7524feb53bd39ee",
+      "passed": true
+    },
+    "drive_elbow_pitch_L": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.3013873945483164e-06,
+      "sha256": "f53bf081f4e044fdfcf3437c913b17cbd19d92c2813c669e29c37c723c6c8129",
+      "passed": true
+    },
+    "elbow_pitch_L_cowl": {
+      "triangles": 8300,
+      "max_vertex_error_mm": 1.2608478897660596e-06,
+      "sha256": "560d3dd1890f09da87a6e1678ebccc70280cda8389380354dd8f5ce1e104c6e1",
+      "passed": true
+    },
+    "upper_arm_L": {
+      "triangles": 21086,
+      "max_vertex_error_mm": 2.0869521440699168e-06,
+      "sha256": "ac9b4431d0ab665a08f92aa027d7b4955055497f2355ff7b9ec820a0a5cb2f8d",
+      "passed": true
+    },
+    "loom_arm_L": {
+      "triangles": 37166,
+      "max_vertex_error_mm": 5.7225180962609686e-06,
+      "sha256": "29f3a75b8792a89c5caa0763340404c01297b51f2555cf99c9dcb673bea3d1b4",
+      "passed": true
+    },
+    "elbow_pitch_L_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.783226729661972e-07,
+      "sha256": "6f0c118f935e39701ef2b3bd807f702fa393bca2e4053ea335a8b648abe30eee",
+      "passed": true
+    },
+    "elbow_pitch_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.2545391011301703e-07,
+      "sha256": "34ef82b1c43ed6a1bf445da7a04cba7f536a8bc19569d0d3cc72d015c72e5a98",
+      "passed": true
+    },
+    "elbow_pitch_L_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.541076533236689e-07,
+      "sha256": "23ab997274728e59301cc4bafb52415409e31d68a3169fafcd96ea023e57b016",
+      "passed": true
+    },
+    "elbow_pitch_L_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 5.910281480114052e-07,
+      "sha256": "9811faff32aa87ccde71882778300d7de949b5e7cdd1ab4c1a79ae73f54de846",
+      "passed": true
+    },
+    "forearm_L": {
+      "triangles": 23158,
+      "max_vertex_error_mm": 2.6060649066640182e-06,
+      "sha256": "85b1861b6a93b15eacee68a72a4d37434f7ae0e0cdc617227cdd12fe177d9160",
+      "passed": true
+    },
+    "drive_gripper_L": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 5.106118427076664e-07,
+      "sha256": "234281ab0abb61e05af5073c1a258b240d628d151385759b2f026443cfcf45a1",
+      "passed": true
+    },
+    "gripper_L_horn": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 2.3713932313180245e-07,
+      "sha256": "04c137a74aebcb60e66833ceeaebb3d8e78c8eb570cf7a16ce255bc3efbed8c7",
+      "passed": true
+    },
+    "gripper_L_linkage_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 3.051442653377726e-07,
+      "sha256": "124d3b525e07107be4da5eb336a42469d142bb4918092517faaf87edacc7b0b9",
+      "passed": true
+    },
+    "gripper_L_coupler": {
+      "triangles": 984,
+      "max_vertex_error_mm": 4.252700290184945e-07,
+      "sha256": "8ee9e670efc2c29e6d9d7c6b6759b26ff03d31030ffab9213beebc7b1b57ff7c",
+      "passed": true
+    },
+    "grasp_L": {
+      "triangles": 23907,
+      "max_vertex_error_mm": 2.0936379183611573e-06,
+      "sha256": "0bd4d783ec9534ae12ab370432a972911ff848fe8e096e7396ccc1704314633f",
+      "passed": true
+    },
+    "gripper_L_pivot_pin": {
+      "triangles": 500,
+      "max_vertex_error_mm": 1.3328360603909797e-07,
+      "sha256": "df469eaf29b6e9507e3b162365c121b5894d8c1f2498c1a054c816c7c6424c45",
+      "passed": true
+    },
+    "knuckle_L": {
+      "triangles": 10868,
+      "max_vertex_error_mm": 7.68883927411679e-07,
+      "sha256": "93b4e18fa99575429294610fb425759791b59aa0717ba8c64a7643e219a68752",
+      "passed": true
+    },
+    "finger_L_1_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 8.261521897519953e-07,
+      "sha256": "c44d1805135281a96a69d0f2b0480c5b31cc719676e2872bfd849745ad32d98d",
+      "passed": true
+    },
+    "finger_L_2_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 8.261521897519953e-07,
+      "sha256": "8ba1a462834e37af694add1cc7abdb9c4967dce1710cf8c359d3133aadb6bae4",
+      "passed": true
+    },
+    "finger_L_1_rack": {
+      "triangles": 260,
+      "max_vertex_error_mm": 9.381937484735864e-07,
+      "sha256": "07cfdb9473677403b6608b1e5dd447d8c0f980936d73a0346c3d573815002c17",
+      "passed": true
+    },
+    "finger_L_1": {
+      "triangles": 16743,
+      "max_vertex_error_mm": 1.3033950324337805e-06,
+      "sha256": "ba1d4674b61dc37dcdb463d142fe17e4d7dcc207f34849839279836a90a78755",
+      "passed": true
+    },
+    "finger_L_1_pad": {
+      "triangles": 10960,
+      "max_vertex_error_mm": 5.099539765466926e-07,
+      "sha256": "d13e7bae2704266431974d0b2f9135be5d1431df1556d244b7239f4de1011588",
+      "passed": true
+    },
+    "finger_L_2_rack": {
+      "triangles": 260,
+      "max_vertex_error_mm": 9.369321858944222e-07,
+      "sha256": "d20a3f03a996109b302eea7a46a7d7d17b3aca973e781dc9b0252c13f9b7f8a8",
+      "passed": true
+    },
+    "finger_L_2": {
+      "triangles": 16743,
+      "max_vertex_error_mm": 1.316001272576183e-06,
+      "sha256": "2b98ba999778029103b5cd9caf9d93f49405b54b35dd9ce4c07b6b56c5b48695",
+      "passed": true
+    },
+    "finger_L_2_pad": {
+      "triangles": 10960,
+      "max_vertex_error_mm": 5.099539760851334e-07,
+      "sha256": "b1ce6a41c6abe69b4d06ceaa6f54abe6fe87f19d87da313353e9a5650200b27e",
+      "passed": true
+    },
+    "shoulder_pitch_R_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.6800111077166423e-07,
+      "sha256": "37a1bb395c46b45e459cca03c379faef0f4a4e59b865825c11b0d9c9a88983a6",
+      "passed": true
+    },
+    "shoulder_pitch_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.3073011321303028e-07,
+      "sha256": "c118e85426a21310491e9d6c5b1c60b746cdfdbbf2f727d306c715f5fae68ea7",
+      "passed": true
+    },
+    "shoulder_pitch_R_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.5632044211719153e-07,
+      "sha256": "16d7a47489b987b769f9a98dca69ae07e209aa9c84796f15c98bc72e3a1c0eba",
+      "passed": true
+    },
+    "shoulder_pitch_R_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 6.279134624841751e-07,
+      "sha256": "3aad054f47db1a74ce75976ebfc978641c1e724f664eefeb411d4db61fbb8989",
+      "passed": true
+    },
+    "drive_shoulder_roll_R": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.0282834483439238e-06,
+      "sha256": "e852a57af248ca6d92b44448d408ce902eb022248d97193eb0350abd6387052e",
+      "passed": true
+    },
+    "shoulder_roll_R_cowl": {
+      "triangles": 8280,
+      "max_vertex_error_mm": 1.07403273383058e-06,
+      "sha256": "1fdb5a771ea73dc72a593bd1a9ec7c1e73bc0e6c1dc01a74392e2aecf118ef4d",
+      "passed": true
+    },
+    "shoulder_R": {
+      "triangles": 10224,
+      "max_vertex_error_mm": 2.0424190604239703e-06,
+      "sha256": "8b95d37bf29c3a697813b0dd1d343fd1684dff35e65f37ba97e5b29b21a56759",
+      "passed": true
+    },
+    "shoulder_roll_R_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.097227367401292e-07,
+      "sha256": "efcfb0acb4e6630518c347cdde057954938aff3085d03af451a49919961859fa",
+      "passed": true
+    },
+    "shoulder_roll_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 3.0898636593592827e-07,
+      "sha256": "2ce436a9ebcb17c4260b7b7e84693388913719e1eda5beea91a864f7dd2e2b34",
+      "passed": true
+    },
+    "shoulder_roll_R_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.5746252787991713e-07,
+      "sha256": "f7f02362bf4a14a3b268f0b430bd90b676e50eb996d634071166f3a4b1acd562",
+      "passed": true
+    },
+    "shoulder_roll_R_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 6.446302809220307e-07,
+      "sha256": "2848ec6b76057f6ff46fa843930cbdaae2366e55612812727459a0206cbb4fa5",
+      "passed": true
+    },
+    "drive_elbow_pitch_R": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 1.3013873945483164e-06,
+      "sha256": "a222704e2a8b7aebc7742e44c82c1986a870878b4d314dfb5b867a818efe93c5",
+      "passed": true
+    },
+    "elbow_pitch_R_cowl": {
+      "triangles": 8300,
+      "max_vertex_error_mm": 1.2608478897660596e-06,
+      "sha256": "0bd8570a00a67117f2b05bcd2f38e7e9e8369f33f42d4b3472f3c403f5bb5656",
+      "passed": true
+    },
+    "upper_arm_R": {
+      "triangles": 21080,
+      "max_vertex_error_mm": 2.0869521440699168e-06,
+      "sha256": "674f90bebd36a37452f036a44d70d0f363b90372f36eccd0df197952e7144f66",
+      "passed": true
+    },
+    "loom_arm_R": {
+      "triangles": 37166,
+      "max_vertex_error_mm": 5.7225180962609686e-06,
+      "sha256": "b960657aa1deb2ea814980efdc33643481e16bdb98094fdc2d7ea63b235df43a",
+      "passed": true
+    },
+    "elbow_pitch_R_horn": {
+      "triangles": 1408,
+      "max_vertex_error_mm": 4.783226729661972e-07,
+      "sha256": "f2e12498cd6e05e4243476ba3d9a8410b26031e6084759af656574653ae5cc3c",
+      "passed": true
+    },
+    "elbow_pitch_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.2545391011301703e-07,
+      "sha256": "5176fa14a87c0b5bc9ede7edda1eefe28da2a7b96076590df7f9969d26f9a3ae",
+      "passed": true
+    },
+    "elbow_pitch_R_pivot_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.541076533236689e-07,
+      "sha256": "479bf57fabe12dbb00fa25bf0805dfb807ca27bbf2663312c550ee282563861e",
+      "passed": true
+    },
+    "elbow_pitch_R_cap": {
+      "triangles": 3829,
+      "max_vertex_error_mm": 5.910281480114052e-07,
+      "sha256": "1b9feb7352d226ae98c87a6f3dbf3698e441239034c74101739ae3879cbaabdf",
+      "passed": true
+    },
+    "forearm_R": {
+      "triangles": 23168,
+      "max_vertex_error_mm": 2.6060649066640182e-06,
+      "sha256": "91db44c507d29d1b5eada178a3302593a2e170aac8e5d6f47603eb6c74a3d417",
+      "passed": true
+    },
+    "drive_gripper_R": {
+      "triangles": 9460,
+      "max_vertex_error_mm": 5.106118427076664e-07,
+      "sha256": "12c52e9682ea869394b29ed97b6d4cc2c8b7f892eebc07bc6429a06a531efabd",
+      "passed": true
+    },
+    "gripper_R_horn": {
+      "triangles": 1008,
+      "max_vertex_error_mm": 2.3713932313180245e-07,
+      "sha256": "55e79a9287a2035179069ae27806453a990916de586391509ad9f4e7caaaa0e8",
+      "passed": true
+    },
+    "gripper_R_linkage_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 3.051442653377726e-07,
+      "sha256": "209c1a68e2499d0abc869b1a24e930a1a7d941b1542312815545fda40ae59240",
+      "passed": true
+    },
+    "gripper_R_coupler": {
+      "triangles": 984,
+      "max_vertex_error_mm": 4.252700290184945e-07,
+      "sha256": "5e63cc3b66979d8e6deab91dd496d5d23d269d25b6e6ad607c5e4061d556d853",
+      "passed": true
+    },
+    "grasp_R": {
+      "triangles": 23907,
+      "max_vertex_error_mm": 2.0936379183611573e-06,
+      "sha256": "b76c7dfc8a8751a5ad1ad18d5f1dc7204206ab7f5126e3be7dca0aaf9947f703",
+      "passed": true
+    },
+    "gripper_R_pivot_pin": {
+      "triangles": 500,
+      "max_vertex_error_mm": 1.3328360603909797e-07,
+      "sha256": "566328230ba4fb7a90eebe189ad800385250d0d02d6641814499b03ffd1278a6",
+      "passed": true
+    },
+    "knuckle_R": {
+      "triangles": 10868,
+      "max_vertex_error_mm": 7.68883927411679e-07,
+      "sha256": "03b7b728afb7467a132a6a477aee80d4496bc9edd0bf23de28eddf40adaa16da",
+      "passed": true
+    },
+    "finger_R_1_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 8.261521897519953e-07,
+      "sha256": "fc557d3e535c80d59f770a0e50dbb9894665848634724ff26a0ec07c79d5a459",
+      "passed": true
+    },
+    "finger_R_2_pin": {
+      "triangles": 1256,
+      "max_vertex_error_mm": 8.261521897519953e-07,
+      "sha256": "ec1daf6b84e4ac150496bf09f8a5faaa5d4c32eb9865500264c13ced507d3444",
+      "passed": true
+    },
+    "finger_R_1_rack": {
+      "triangles": 260,
+      "max_vertex_error_mm": 9.381937484735864e-07,
+      "sha256": "cf85515becc97a4cd534d2014c0e3696cd62feeb7e62d67cbd0c743f64a8a7b7",
+      "passed": true
+    },
+    "finger_R_1": {
+      "triangles": 16743,
+      "max_vertex_error_mm": 1.3033950324337805e-06,
+      "sha256": "e19612fc05a7ad893b2b69be388aa94e51e4755af48ec74ad27216f3e4158ad9",
+      "passed": true
+    },
+    "finger_R_1_pad": {
+      "triangles": 10960,
+      "max_vertex_error_mm": 5.099539765466926e-07,
+      "sha256": "4f63d0fcd9d9900f323aa270e1aa46220ef3d7a34d94b68679619844f539e1de",
+      "passed": true
+    },
+    "finger_R_2_rack": {
+      "triangles": 260,
+      "max_vertex_error_mm": 9.369321858944222e-07,
+      "sha256": "4b94c9546bb61f4b62a983f27fdafc0bf97de588bef67203bbeb928dea4af7a3",
+      "passed": true
+    },
+    "finger_R_2": {
+      "triangles": 16743,
+      "max_vertex_error_mm": 1.316001272576183e-06,
+      "sha256": "65f61bbcdc40e165629d5f29906c333b196ec85b4affa843b520edadcf518f4c",
+      "passed": true
+    },
+    "finger_R_2_pad": {
+      "triangles": 10960,
+      "max_vertex_error_mm": 5.099539760851334e-07,
+      "sha256": "339c337513cdd7b3717de0f2ffdd00c535e3103172adb8f15d566780ac472cfc",
+      "passed": true
+    },
+    "stewart_1_horn": {
+      "triangles": 7956,
+      "max_vertex_error_mm": 6.552429665071116e-07,
+      "sha256": "96a26ec20828b1bc274001cae2e02d4dc59d394a75b350486df2daf8317605d8",
+      "passed": true
+    },
+    "stewart_1_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.3443343772777255e-07,
+      "sha256": "3565ba7ca891f8a114314c0eab9c1df5efe0fe07ceb2c1b255a87c860389589f",
+      "passed": true
+    },
+    "stewart_1_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.2864314535216111e-07,
+      "sha256": "d53e4d0b637ca96ce9c2ae385006c6aa2b4958898919b47331fff499f0058241",
+      "passed": true
+    },
+    "stewart_1_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.3668115970063002e-07,
+      "sha256": "8aaf3e0b3a821f869173af2d1fdf9fc53420f21d77e3fff3666b7f0fffd01276",
+      "passed": true
+    },
+    "stewart_1_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 1.0010220978716408e-06,
+      "sha256": "0f35fc3b3f21db2fbe9fba8b622b5d923b7a0a5caf90eb4bbecae6d4ec79e2d6",
+      "passed": true
+    },
+    "stewart_2_horn": {
+      "triangles": 7962,
+      "max_vertex_error_mm": 5.168374838329942e-07,
+      "sha256": "2b9601722fb9b618c4842d594e837d2acee8832c68b3a11929ea474f00f89b59",
+      "passed": true
+    },
+    "stewart_2_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.6060267479836477e-07,
+      "sha256": "edc7a2c630ec15260e431a0f3f03b9c473bde30b11b5a84b53bf3b942add0c26",
+      "passed": true
+    },
+    "stewart_2_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.297973159237903e-07,
+      "sha256": "861da385172cc71fc74fb073f7e78c796332dc80ab5247e65508f104a249944e",
+      "passed": true
+    },
+    "stewart_2_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.4299266960000493e-07,
+      "sha256": "ebee118c793c3322d63531717482e5a99a70c8e990d45d95253f40d5f1707cd9",
+      "passed": true
+    },
+    "stewart_2_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 1.0265874136740877e-06,
+      "sha256": "d99698772ebe4695aefae99838d796b31228cda60c49e9156a26f6daf62ca85d",
+      "passed": true
+    },
+    "stewart_3_horn": {
+      "triangles": 7956,
+      "max_vertex_error_mm": 5.363622230763443e-07,
+      "sha256": "2cc54e9870e07503f2be6d427dd2602168f6ccdedd0c9d65a4f6ca0367365461",
+      "passed": true
+    },
+    "stewart_3_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.2744995021965805e-07,
+      "sha256": "b20f38c393bf7f9fa57a4a5494420aa2d3520869b796da102658703b8e9f2e1e",
+      "passed": true
+    },
+    "stewart_3_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.283979800115201e-07,
+      "sha256": "cb27144ae44eb4f043c26eeb319706c2194b6b93f46593661bff90675ee06815",
+      "passed": true
+    },
+    "stewart_3_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.354550910081897e-07,
+      "sha256": "93ba6e983deba31c79e0a64826d360106f9096a154efa81de7b605e6048bbd81",
+      "passed": true
+    },
+    "stewart_3_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 9.846973329038214e-07,
+      "sha256": "f163441d5dcf8f6bad29acaec11685df7023d37a284f10748dafe62d6c53bc9d",
+      "passed": true
+    },
+    "stewart_4_horn": {
+      "triangles": 7962,
+      "max_vertex_error_mm": 5.409328225212124e-07,
+      "sha256": "87568de66f86b144b8b885d6e0879db8d2d9b03f4216583423c02b6c9a90bbc6",
+      "passed": true
+    },
+    "stewart_4_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.274419044735328e-07,
+      "sha256": "6243bfb050e1e96615d3772fdbcadfa88772e90051b3c10b335dcb6c2040f9e5",
+      "passed": true
+    },
+    "stewart_4_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.2572395345935942e-07,
+      "sha256": "70fa291645e2d6c9ca985b87647ebdb290bb4930186a61e262b1c821efbf55c2",
+      "passed": true
+    },
+    "stewart_4_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.2959340056248645e-07,
+      "sha256": "9bf01fbbeef3b6d9916f06961f7861a473bc21b782b0606239dc6d858c34d0a7",
+      "passed": true
+    },
+    "stewart_4_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 1.011526720851632e-06,
+      "sha256": "36b820458c8274ee7703f3ff4256a5a1bbb3d5536a6c6053e40a9e44a8b75fc5",
+      "passed": true
+    },
+    "stewart_5_horn": {
+      "triangles": 7960,
+      "max_vertex_error_mm": 5.461268051326475e-07,
+      "sha256": "7868f66760c81303cfac33cf2e977fd82d6768d2d900a557f6bb25055ce1cddf",
+      "passed": true
+    },
+    "stewart_5_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.4645001828116544e-07,
+      "sha256": "ffab305ca5474199e188194ea1aa2d755fef1ef9065b013f0268bdb0fc593837",
+      "passed": true
+    },
+    "stewart_5_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.2979584573499963e-07,
+      "sha256": "6aa4b7aeeee2b5c768343ea5eb2bbb86dd68b0a05dc47f2d6175b114ea1128df",
+      "passed": true
+    },
+    "stewart_5_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.511108993696247e-07,
+      "sha256": "c45fb7dcd78f76cb9ecfabcf946e50e35fecff5e0ac832dea78c6d84dd27507e",
+      "passed": true
+    },
+    "stewart_5_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 1.0201801013901147e-06,
+      "sha256": "309f2a5c199043335c8e85ca157477869a067fd2d4693f02109a02425c4e9102",
+      "passed": true
+    },
+    "stewart_6_horn": {
+      "triangles": 7962,
+      "max_vertex_error_mm": 6.455345224191934e-07,
+      "sha256": "9f2c1d98e7e67bd629e49604c7126688196c16f3c4cd2819c369a8bc218f5936",
+      "passed": true
+    },
+    "stewart_6_linkage_pin": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.3444979997246947e-07,
+      "sha256": "f38f789bce899ff53cb2d2b35d3abf3ee258a0aa3eda798905989ede69dbc5ef",
+      "passed": true
+    },
+    "stewart_6_ball_base": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.282101506060642e-07,
+      "sha256": "66a0f6ca3f5c86f6a62f732a325ec33c12943b05af50860ed5e138a78276959e",
+      "passed": true
+    },
+    "stewart_6_nut_base": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.5128276150986942e-07,
+      "sha256": "af51184963cb19dfb6692f7b2c97ddbc513ca2bba4a7c517b0a431799177a484",
+      "passed": true
+    },
+    "stewart_6_tie_rod": {
+      "triangles": 23126,
+      "max_vertex_error_mm": 1.0196220175578691e-06,
+      "sha256": "40c277c4c8159c79a062481f6e380d3c26293d9f6156f81d37a745978576561a",
+      "passed": true
+    },
+    "stewart_1_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.1434781233135596e-07,
+      "sha256": "fc1e73b733f886daa16209d154659ea795a1e6ad2918dbf891f5da84f17c3ce1",
+      "passed": true
+    },
+    "stewart_1_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.2997702049639632e-07,
+      "sha256": "bf691338bf4c3a8bd99ea72a9fb563e9119197a45e10b936b964c09377355c9f",
+      "passed": true
+    },
+    "stewart_1_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.2312198377512774e-07,
+      "sha256": "193bda3685cd4f333548a786871988324b550189acabc11bc3d5bcc8df41f785",
+      "passed": true
+    },
+    "stewart_2_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.364203780087112e-07,
+      "sha256": "c031c92317a4e7b4ae03c08c148b3adc1c1adb02026e760a1bf7b5f816648587",
+      "passed": true
+    },
+    "stewart_2_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.284779288272888e-07,
+      "sha256": "28dbc65505b19c44ba694d526f2d66af5cf1b1f8c7260aad6d3ca3bff6aefe8f",
+      "passed": true
+    },
+    "stewart_2_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.5041198163178506e-07,
+      "sha256": "13d10eaf6d6485dc647ea49e2eec7e4be47372cbac3a270335bb24c4dae0e563",
+      "passed": true
+    },
+    "stewart_3_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.538643189279601e-07,
+      "sha256": "a7f66fb1d50c3b7429235969c7b50821b8c87d240250e274403405530a9c8e53",
+      "passed": true
+    },
+    "stewart_3_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.3025375118003047e-07,
+      "sha256": "0861685aff3f34a4da4b3ea68f552953a94d4e7ca32c0b10f98834b59fa74c60",
+      "passed": true
+    },
+    "stewart_3_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.3546309030666358e-07,
+      "sha256": "5726c79dfa4e9bb68764eee0113f249df51ede420f526457fe45684786f5200e",
+      "passed": true
+    },
+    "stewart_4_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 3.2844732010758883e-07,
+      "sha256": "d9f229dfdf4aa9da22b7d8587f65bcd56b1e4cdeae41fe9da2c602c95f112003",
+      "passed": true
+    },
+    "stewart_4_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.272389707070106e-07,
+      "sha256": "a2afa0b95da58dc4ec2e5f508594e3e2f8dfd65e95cc3d94da40f74881d03dbe",
+      "passed": true
+    },
+    "stewart_4_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.415816720315332e-07,
+      "sha256": "6c59433c0127b4eaed008c8ee119a24d2f151247b7672ac5cb40ced1cd8bf7e9",
+      "passed": true
+    },
+    "stewart_5_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.491408975846574e-07,
+      "sha256": "5adcba3d8bd3c596326bd1bfd768da93006604379bb5e51599584d13dc4139a5",
+      "passed": true
+    },
+    "stewart_5_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.284981035789061e-07,
+      "sha256": "25f3dec7c104c23143369582a633b53917b2fbd17eb5c76ab8c34ea6756ba283",
+      "passed": true
+    },
+    "stewart_5_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.4261657194220103e-07,
+      "sha256": "a9e9b4b7323d2b0a1baf7f459c9777b7fc05bf80b7b146c5fc9546f631c1b080",
+      "passed": true
+    },
+    "stewart_6_upper_stud": {
+      "triangles": 2124,
+      "max_vertex_error_mm": 2.808815567124606e-07,
+      "sha256": "c9ea8ff9650f5d0ae7576917f181f08ac401d02d7ae8fd3f60439f1e35e0c468",
+      "passed": true
+    },
+    "stewart_6_ball_head": {
+      "triangles": 6436,
+      "max_vertex_error_mm": 1.2807780269869912e-07,
+      "sha256": "914dfa18d8c8c96537998bf648e530c4222cb3e31b8831063e82f3f93b89af6c",
+      "passed": true
+    },
+    "stewart_6_nut_head": {
+      "triangles": 1620,
+      "max_vertex_error_mm": 1.3316472564579065e-07,
+      "sha256": "5b48a84159fe3c223bc1196469a28d5d35af3271c76d2134743788d43033c149",
+      "passed": true
+    },
+    "head_visor": {
+      "triangles": 2240,
+      "max_vertex_error_mm": 2.015181646050292e-06,
+      "sha256": "3367d3a80a999c5d5d67f33764708ae1c89812c9b804edf851eea4d232e6bfe9",
+      "passed": true
+    },
+    "head_eye_L": {
+      "triangles": 684,
+      "max_vertex_error_mm": 9.086073304573026e-07,
+      "sha256": "5680170b1d749692268a63b993d141a9bbfe1206783131d6fc501e2921cab24e",
+      "passed": true
+    },
+    "head_eye_R": {
+      "triangles": 704,
+      "max_vertex_error_mm": 8.943331772232202e-07,
+      "sha256": "9eff8ce3c6076c421a6505f553f2eba1b59c946050f7d49242947540a7547133",
+      "passed": true
+    },
+    "brow_rgb_L": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.1862004061694978e-07,
+      "sha256": "f5c280c75f949a5da1cb08dbf48b356c027d4cf59b86c727690c57460d9a7a49",
+      "passed": true
+    },
+    "brow_rgb_R": {
+      "triangles": 500,
+      "max_vertex_error_mm": 2.1862004061694978e-07,
+      "sha256": "559ef6d741e93b45e026f2564014e23f42b334206827d3a55679747fe6e32078",
+      "passed": true
+    },
+    "head_touch_crown": {
+      "triangles": 188,
+      "max_vertex_error_mm": 8.788286749320809e-07,
+      "sha256": "4b01a85a3fe859c356ef6b1c36b2e635c4df96eeea2abbd9283446c7203041bd",
+      "passed": true
+    },
+    "head_imu": {
+      "triangles": 140,
+      "max_vertex_error_mm": 4.4308726255880436e-07,
+      "sha256": "b4dbede27807089cdfd8d8cef4c52b32d16b75680281da75cd92e08682cff2f5",
+      "passed": true
+    },
+    "head_plate": {
+      "triangles": 8538,
+      "max_vertex_error_mm": 1.8957853873336935e-06,
+      "sha256": "696107cc7edf421a00f04c21565cb1c4dc44e12e1b1f6f8bf6f03a1b5020e552",
+      "passed": true
+    },
+    "head": {
+      "triangles": 12982,
+      "max_vertex_error_mm": 3.89107352030654e-06,
+      "sha256": "72455e8acc0f9380489d6e669fb0e9b0ee2ceae45c427d549b563e58dd355075",
+      "passed": true
+    },
+    "head_rear_cap": {
+      "triangles": 8768,
+      "max_vertex_error_mm": 3.891454652004707e-06,
+      "sha256": "21f2015a8e861e5d9e699be0ad8ffdbb9e68b082d5e87d03d5a99ebcbddb2ec8",
+      "passed": true
+    },
+    "drive_antenna_L": {
+      "triangles": 1148,
+      "max_vertex_error_mm": 4.723203898480209e-07,
+      "sha256": "fcfcf0c9c71b948f95965f6f00334ae77c12a24c73168398208a0922f2d38b02",
+      "passed": true
+    },
+    "antenna_L_horn": {
+      "triangles": 2060,
+      "max_vertex_error_mm": 2.2614479413644437e-07,
+      "sha256": "49c32de57d3b1aae1cab1b2a75b53ba3013b8d579a8c9da04b2f763deef1bde2",
+      "passed": true
+    },
+    "antenna_L_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.354277704943302e-07,
+      "sha256": "1d1429cd2d8512647e027efb03bebde824fb60e7c7244bfecfe4221555d0ece6",
+      "passed": true
+    },
+    "drive_antenna_R": {
+      "triangles": 1148,
+      "max_vertex_error_mm": 4.723203898480209e-07,
+      "sha256": "f4c5df2d6dcda9ac4207b9cf191e51763c3bf328a0d5e936aceee9f91bb88686",
+      "passed": true
+    },
+    "antenna_R_horn": {
+      "triangles": 2060,
+      "max_vertex_error_mm": 2.2614479413644437e-07,
+      "sha256": "0d9385da33be83895a055d69fcf420b174e6d24f1c25a49fd31af155ab1d5cf7",
+      "passed": true
+    },
+    "antenna_R_linkage_pin": {
+      "triangles": 1004,
+      "max_vertex_error_mm": 2.354277788899224e-07,
+      "sha256": "ccbde139326a9a7f3d47f3a2eb3b4c1348718ec75621f728a047e6177977f457",
+      "passed": true
+    },
+    "head_camera_seat_L": {
+      "triangles": 13016,
+      "max_vertex_error_mm": 1.8955058124847798e-06,
+      "sha256": "ca8ae251a08b0bed2f843a097d2e074849b2f461619d4ece91956cc546aa63c0",
+      "passed": true
+    },
+    "head_camera_seat_R": {
+      "triangles": 13016,
+      "max_vertex_error_mm": 1.8955058124847798e-06,
+      "sha256": "68af2e3536c1e6881455c2e5b07655c2d870eac0b4e5735ff96fd0727595cb75",
+      "passed": true
+    },
+    "antenna_L_spring": {
+      "triangles": 6664,
+      "max_vertex_error_mm": 5.104411425242782e-07,
+      "sha256": "018efcdeeea2da4d8b61369422a4ab82d3a33db7e965b320aa30c3bb946fd853",
+      "passed": true
+    },
+    "spring_L": {
+      "triangles": 11318,
+      "max_vertex_error_mm": 2.86431884129132e-07,
+      "sha256": "4a5969c601fb1449c37936c9cfc35c70e02625d31bcb42c11f96b6442717e9bf",
+      "passed": true
+    },
+    "antenna_R_spring": {
+      "triangles": 6664,
+      "max_vertex_error_mm": 5.104411425242782e-07,
+      "sha256": "01bf14b4ff29822c78c10b4bf9f2ac59e4d37f7ae49b3fc96fef232a7c3eccab",
+      "passed": true
+    },
+    "spring_R": {
+      "triangles": 11318,
+      "max_vertex_error_mm": 2.86431884129132e-07,
+      "sha256": "858831a9bcd1c3e1551560b00e2e6152c9c7c31320cd4341a5ea3b9b6e50f9da",
+      "passed": true
+    }
+  },
+  "passed": true
+}

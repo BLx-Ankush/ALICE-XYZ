@@ -1,0 +1,1237 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "step_height_mm": 160,
+  "lead_side": "L",
+  "trailing_max_x_mm": {
+    "thigh_R_collector": -26.34857777613381,
+    "shank_R_collector": -89.3739252805575,
+    "shank_R_wire": -92.40436249972264,
+    "thigh_R_wire": -30.758678073797817
+  },
+  "stations": [
+    {
+      "advance_mm": 0,
+      "step_edge_x_mm": 60,
+      "protected_length_mm": 350.0000000000004,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        50.408610600316315,
+        50.40861060031628
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 146.20670339907034,
+        "thigh_L_wire": 135.64855918122964,
+        "shank_L_collector": 14.909788887173676,
+        "shank_L_wire": 8.940578711082905
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 1,
+      "step_edge_x_mm": 59,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        50.28726565833424,
+        22.000000000362167,
+        50.287265658334306
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 145.5482284229324,
+        "thigh_L_wire": 134.6540300076054,
+        "shank_L_collector": 14.957347848182877,
+        "shank_L_wire": 8.541283631788543
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 2,
+      "step_edge_x_mm": 58,
+      "protected_length_mm": 349.99999999999966,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        50.16330387078145,
+        22.000000000001005,
+        50.16330387078146
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 144.8936686246616,
+        "thigh_L_wire": 133.6553827009831,
+        "shank_L_collector": 15.005299615269507,
+        "shank_L_wire": 8.152624136259371
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 3,
+      "step_edge_x_mm": 57,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        50.036713999797854,
+        22.000000000003467,
+        50.03671399979787
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 144.24308264143284,
+        "thigh_L_wire": 132.65260662068496,
+        "shank_L_collector": 15.053642003983668,
+        "shank_L_wire": 7.774668919216048
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 4,
+      "step_edge_x_mm": 56,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        49.90748582225708,
+        22.000000000014413,
+        49.90748582225708
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 143.59652993994382,
+        "thigh_L_wire": 131.6456925058159,
+        "shank_L_collector": 15.102372812080688,
+        "shank_L_wire": 7.407485676964264
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 5,
+      "step_edge_x_mm": 55,
+      "protected_length_mm": 350.00000000000034,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        49.77561017144815,
+        22.000000000000487,
+        49.77561017144811
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 142.9540708170138,
+        "thigh_L_wire": 130.63463253199228,
+        "shank_L_collector": 15.151489819621332,
+        "shank_L_wire": 7.051141102010556
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 6,
+      "step_edge_x_mm": 54,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        49.64107897951434,
+        22.000000000004665,
+        49.64107897951438
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 142.3157663994394,
+        "thigh_L_wire": 129.6194203695735,
+        "shank_L_collector": 15.200990789073103,
+        "shank_L_wire": 6.705700877749185
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 7,
+      "step_edge_x_mm": 53,
+      "protected_length_mm": 350.0,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        49.50388532061342,
+        21.999999999999055,
+        49.5038853206134
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 141.6816786430653,
+        "thigh_L_wire": 128.6000512433686,
+        "shank_L_collector": 15.250873465411928,
+        "shank_L_wire": 6.371229673217464
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 8,
+      "step_edge_x_mm": 52,
+      "protected_length_mm": 349.99999999999994,
+      "split_gap_mm": 3.1776437161565096e-14,
+      "bend_radii_mm": [
+        49.36402345475414,
+        22.000000000000853,
+        49.364023454754104
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 141.0518703310256,
+        "thigh_L_wire": 127.57652199378794,
+        "shank_L_collector": 15.301135576225136,
+        "shank_L_wire": 6.047791137920324
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 9,
+      "step_edge_x_mm": 51,
+      "protected_length_mm": 350.00000000000057,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        49.2214888722616,
+        22.00000000000047,
+        49.22148887226158
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 140.4264050711118,
+        "thigh_L_wire": 126.548831139397,
+        "shank_L_collector": 15.351774831814765,
+        "shank_L_wire": 5.735447896724289
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 10,
+      "step_edge_x_mm": 50,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        49.07627833881435,
+        22.000000000000707,
+        49.07627833881439
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 139.80534729222148,
+        "thigh_L_wire": 125.51697894082437,
+        "shank_L_collector": 15.402788925302076,
+        "shank_L_wire": 5.434261544824561
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 11,
+      "step_edge_x_mm": 49,
+      "protected_length_mm": 350.00000000000045,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        48.92838994099148,
+        22.000000000002675,
+        48.928389940991465
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 139.18876223984114,
+        "thigh_L_wire": 124.4809674659613,
+        "shank_L_collector": 15.454175532732393,
+        "shank_L_wire": 5.144292642779012
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 12,
+      "step_edge_x_mm": 48,
+      "protected_length_mm": 349.99999999999966,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        48.77782313225672,
+        22.000000000000693,
+        48.77782313225666
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 138.57671597051478,
+        "thigh_L_wire": 123.44080065638182,
+        "shank_L_collector": 15.505932313181262,
+        "shank_L_wire": 4.865600711618306
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 13,
+      "step_edge_x_mm": 47,
+      "protected_length_mm": 350.0000000000006,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        48.62457877930258,
+        21.99999999999923,
+        48.62457877930256
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 137.96927534525074,
+        "thigh_L_wire": 122.39648439489852,
+        "shank_L_collector": 15.558056908860806,
+        "shank_L_wire": 4.598244228022547
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 14,
+      "step_edge_x_mm": 46,
+      "protected_length_mm": 350.00000000000034,
+      "split_gap_mm": 3.1776437161565096e-14,
+      "bend_radii_mm": [
+        48.46865920866462,
+        22.000000000000185,
+        48.468659208664555
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 137.3665080218167,
+        "thigh_L_wire": 121.34802657415555,
+        "shank_L_collector": 15.610546945227384,
+        "shank_L_wire": 4.342280619574264
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 15,
+      "step_edge_x_mm": 45,
+      "protected_length_mm": 350.0000000000003,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        48.31006825350555,
+        22.000000000000764,
+        48.31006825350552
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 136.7684824458732,
+        "thigh_L_wire": 120.2954371661445,
+        "shank_L_collector": 15.663400031089594,
+        "shank_L_wire": 4.0977662600754865
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 16,
+      "step_edge_x_mm": 44,
+      "protected_length_mm": 349.9999999999995,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        48.14881130046256,
+        21.999999999999492,
+        48.14881130046249
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 136.17526784089515,
+        "thigh_L_wire": 119.23872829251232,
+        "shank_L_collector": 15.716613758717244,
+        "shank_L_wire": 3.864756464951256
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 17,
+      "step_edge_x_mm": 43,
+      "protected_length_mm": 350.00000000000045,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        47.98489533643215,
+        21.999999999999943,
+        47.984895336432196
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 135.58693419682982,
+        "thigh_L_wire": 118.17791429551124,
+        "shank_L_collector": 15.770185703951114,
+        "shank_L_wire": 3.6433054867094525
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 18,
+      "step_edge_x_mm": 42,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        47.818328995160606,
+        21.99999999999936,
+        47.818328995160606
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 135.00355225744056,
+        "thigh_L_wire": 117.1130118094187,
+        "shank_L_collector": 15.82411342631326,
+        "shank_L_wire": 3.4334665104855695
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 19,
+      "step_edge_x_mm": 41,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        47.64912260348604,
+        21.99999999999987,
+        47.64912260348612
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 134.42519350628385,
+        "thigh_L_wire": 116.04403983223334,
+        "shank_L_collector": 15.878394469118291,
+        "shank_L_wire": 3.2352916496558373
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 20,
+      "step_edge_x_mm": 40,
+      "protected_length_mm": 350.00000000000057,
+      "split_gap_mm": 3.1776437161565096e-14,
+      "bend_radii_mm": [
+        47.47728822706928,
+        22.00000000000064,
+        47.477288227069316
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 133.85193015126876,
+        "thigh_L_wire": 114.97101979742465,
+        "shank_L_collector": 15.933026359585256,
+        "shank_L_wire": 3.048831941522171
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 21,
+      "step_edge_x_mm": 39,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        47.30283971542553,
+        22.000000000000654,
+        47.302839715425534
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 133.28383510774623,
+        "thigh_L_wire": 113.89397564548526,
+        "shank_L_collector": 15.988006608950258,
+        "shank_L_wire": 2.8741373430774177
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 22,
+      "step_edge_x_mm": 38,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        47.12579274605289,
+        22.000000000000096,
+        47.125792746052895
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 132.72098198007745,
+        "thigh_L_wire": 112.81293389499959,
+        "shank_L_collector": 16.04333271257991,
+        "shank_L_wire": 2.7112567268402077
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 23,
+      "step_edge_x_mm": 37,
+      "protected_length_mm": 350.00000000000057,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        46.94616486742779,
+        22.000000000000053,
+        46.94616486742779
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 132.16344504162947,
+        "thigh_L_wire": 111.72792371290487,
+        "shank_L_collector": 16.09900215008537,
+        "shank_L_wire": 2.5602378767603247
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 24,
+      "step_edge_x_mm": 36,
+      "protected_length_mm": 350.00000000000045,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        46.763975540612314,
+        22.000000000000366,
+        46.763975540612286
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 131.61129921314762,
+        "thigh_L_wire": 110.6389769835762,
+        "shank_L_collector": 16.15501238543709,
+        "shank_L_wire": 2.421127484207169
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 25,
+      "step_edge_x_mm": 35,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        46.579246179185866,
+        21.999999999999815,
+        46.57924617918588
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 131.06462003945472,
+        "thigh_L_wire": 109.5461283763137,
+        "shank_L_collector": 16.211360867080543,
+        "shank_L_wire": 2.2939711440289305
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 26,
+      "step_edge_x_mm": 34,
+      "protected_length_mm": 349.99999999999994,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        46.39200018718011,
+        21.999999999999943,
+        46.39200018718012
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 130.523483664427,
+        "thigh_L_wire": 108.44941541075363,
+        "shank_L_collector": 16.268045028052256,
+        "shank_L_wire": 2.1788133506850618
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 27,
+      "step_edge_x_mm": 33,
+      "protected_length_mm": 350.0000000000007,
+      "split_gap_mm": 2.842170943040401e-14,
+      "bend_radii_mm": [
+        46.20226299465288,
+        22.00000000000004,
+        46.20226299465288
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 129.98796680419883,
+        "thigh_L_wire": 107.34887851965196,
+        "shank_L_collector": 16.32506228609691,
+        "shank_L_wire": 2.0756974944580215
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 28,
+      "step_edge_x_mm": 32,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        46.010062090488496,
+        22.00000000000001,
+        46.01006209048844
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 129.45814671854734,
+        "thigh_L_wire": 106.2445611084091,
+        "shank_L_collector": 16.382410043784773,
+        "shank_L_wire": 1.9846658577379481
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 29,
+      "step_edge_x_mm": 31,
+      "protected_length_mm": 350.0,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        45.815427051953314,
+        21.999999999999456,
+        45.815427051953314
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 128.93410118041166,
+        "thigh_L_wire": 105.13650961060506,
+        "shank_L_collector": 16.44008568863032,
+        "shank_L_wire": 1.9057596113864763
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 30,
+      "step_edge_x_mm": 30,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        45.61838957046871,
+        21.999999999999734,
+        45.61838957046862
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 128.4159084434985,
+        "thigh_L_wire": 104.02477353869986,
+        "shank_L_collector": 16.498086593210928,
+        "shank_L_wire": 1.8390188111693522
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 31,
+      "step_edge_x_mm": 29,
+      "protected_length_mm": 350.0,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        45.418983472973835,
+        22.00000000000018,
+        45.418983472973856
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 127.90364720793073,
+        "thigh_L_wire": 102.90940552891172,
+        "shank_L_collector": 16.556410115286837,
+        "shank_L_wire": 1.7844823942768253
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 32,
+      "step_edge_x_mm": 28,
+      "protected_length_mm": 349.9999999999998,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        45.21724473815953,
+        22.000000000000124,
+        45.217244738159515
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 127.397396583893,
+        "thigh_L_wire": 101.79046137911925,
+        "shank_L_collector": 16.61505359792133,
+        "shank_L_wire": 1.7421881759105835
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 33,
+      "step_edge_x_mm": 27,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        45.013211506722946,
+        21.99999999999993,
+        45.01321150672293
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 126.89723605323057,
+        "thigh_L_wire": 100.66800007843067,
+        "shank_L_collector": 16.67401436960182,
+        "shank_L_wire": 1.7121728459548327
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 34,
+      "step_edge_x_mm": 26,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        44.806924084653446,
+        21.9999999999997,
+        44.80692408465346
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 126.40324542895648,
+        "thigh_L_wire": 99.54208382681324,
+        "shank_L_collector": 16.733289744361628,
+        "shank_L_wire": 1.694471965717856
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 35,
+      "step_edge_x_mm": 25,
+      "protected_length_mm": 350.0,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        44.59842493837226,
+        21.999999999999915,
+        44.59842493837228
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 125.91550481262279,
+        "thigh_L_wire": 98.41277804287935,
+        "shank_L_collector": 16.792877021902285,
+        "shank_L_wire": 1.6891199647545339
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 36,
+      "step_edge_x_mm": 24,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        44.38775868033676,
+        21.99999999999992,
+        44.387758680336766
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 125.43409454950871,
+        "thigh_L_wire": 97.28015135756158,
+        "shank_L_collector": 16.85277348771649,
+        "shank_L_wire": 1.6961501377686747
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 37,
+      "step_edge_x_mm": 23,
+      "protected_length_mm": 350.0000000000006,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        44.17497204344932,
+        22.000000000000096,
+        44.17497204344934
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 124.95909518157964,
+        "thigh_L_wire": 96.14427559096802,
+        "shank_L_collector": 16.91297641321188,
+        "shank_L_wire": 1.715594641590927
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 38,
+      "step_edge_x_mm": 22,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        43.960113842297645,
+        21.999999999999986,
+        43.960113842297666
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 124.49058739816431,
+        "thigh_L_wire": 95.0052257091833,
+        "shank_L_collector": 16.97348305583523,
+        "shank_L_wire": 1.7474844922290034
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 39,
+      "step_edge_x_mm": 21,
+      "protected_length_mm": 350.0000000000007,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        43.74323491887066,
+        22.000000000000078,
+        43.74323491887069
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 124.02865198429875,
+        "thigh_L_wire": 93.86307975715276,
+        "shank_L_collector": 17.034290659197467,
+        "shank_L_wire": 1.791849562008572
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 40,
+      "step_edge_x_mm": 20,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        43.52438806995472,
+        21.999999999999964,
+        43.524388069954746
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 123.57336976667963,
+        "thigh_L_wire": 92.7179187630539,
+        "shank_L_collector": 17.095396453199186,
+        "shank_L_wire": 1.8487185767817569
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 41,
+      "step_edge_x_mm": 19,
+      "protected_length_mm": 350.0,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        43.30362795290719,
+        22.00000000000015,
+        43.303627952907185
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 123.1248215571667,
+        "thigh_L_wire": 91.56982660872079,
+        "shank_L_collector": 17.156797654156918,
+        "shank_L_wire": 1.918119113215463
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 42,
+      "step_edge_x_mm": 18,
+      "protected_length_mm": 350.00000000000034,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        43.08101096595191,
+        22.00000000000007,
+        43.08101096595191
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 122.68308809377507,
+        "thigh_L_wire": 90.4188898597662,
+        "shank_L_collector": 17.218491464929798,
+        "shank_L_wire": 2.000077596166636
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 43,
+      "step_edge_x_mm": 17,
+      "protected_length_mm": 349.99999999999994,
+      "split_gap_mm": 3.1776437161565096e-14,
+      "bend_radii_mm": [
+        42.85659509856849,
+        22.000000000000117,
+        42.856595098568526
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 122.24824997909813,
+        "thigh_L_wire": 89.26519754809134,
+        "shank_L_collector": 17.28047507504712,
+        "shank_L_wire": 2.094619296125328
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 44,
+      "step_edge_x_mm": 16,
+      "protected_length_mm": 350.00000000000017,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        42.6304397470155,
+        21.999999999999986,
+        42.630439747015494
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 121.82038761611548,
+        "thigh_L_wire": 88.1088408985745,
+        "shank_L_collector": 17.342745660836385,
+        "shank_L_wire": 2.201768326744929
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 45,
+      "step_edge_x_mm": 15,
+      "protected_length_mm": 349.9999999999998,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        42.4026054896436,
+        21.99999999999994,
+        42.40260548964362
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 121.39958114136006,
+        "thigh_L_wire": 86.94991299106789,
+        "shank_L_collector": 17.405300385551755,
+        "shank_L_wire": 2.3215476424514656
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 46,
+      "step_edge_x_mm": 14,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        42.173153816575365,
+        21.999999999999922,
+        42.17315381657538
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 120.98591035546511,
+        "thigh_L_wire": 85.78850834864532,
+        "shank_L_collector": 17.468136399503493,
+        "shank_L_wire": 2.453979036121836
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 47,
+      "step_edge_x_mm": 13,
+      "protected_length_mm": 350.00000000000034,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        41.942146808781594,
+        22.0,
+        41.94214680878155
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 120.57945465118048,
+        "thigh_L_wire": 84.6247224437202,
+        "shank_L_collector": 17.531250840187653,
+        "shank_L_wire": 2.599083136856939
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 48,
+      "step_edge_x_mm": 12,
+      "protected_length_mm": 349.99999999999994,
+      "split_gap_mm": 3.1776437161565096e-14,
+      "bend_radii_mm": [
+        41.709646762872865,
+        21.99999999999999,
+        41.70964676287293
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 120.18029293906142,
+        "thigh_L_wire": 83.45865111566528,
+        "shank_L_collector": 17.59464083241653,
+        "shank_L_wire": 2.756879407828776
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 49,
+      "step_edge_x_mm": 11,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        41.47571576038949,
+        22.000000000000064,
+        41.475715760389434
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 119.78850357119173,
+        "thigh_L_wire": 82.2903898974774,
+        "shank_L_collector": 17.658303488449633,
+        "shank_L_wire": 2.922241259888207
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 50,
+      "step_edge_x_mm": 10,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        41.24041518430841,
+        21.99999999999982,
+        41.24041518430832
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 119.40416426351543,
+        "thigh_L_wire": 81.12003325533576,
+        "shank_L_collector": 17.722235908125214,
+        "shank_L_wire": 3.055066221464139
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 51,
+      "step_edge_x_mm": 9,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        41.003805191060025,
+        22.00000000000011,
+        41.00380519106003
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 119.02735201761084,
+        "thigh_L_wire": 79.94767375385867,
+        "shank_L_collector": 17.786435178992377,
+        "shank_L_wire": 3.1456256520001418
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 52,
+      "step_edge_x_mm": 8,
+      "protected_length_mm": 349.9999999999999,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        40.76594415331483,
+        22.00000000000001,
+        40.7659441533148
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 118.6581430430171,
+        "thigh_L_wire": 78.77340117113116,
+        "shank_L_collector": 17.850898376443865,
+        "shank_L_wire": 3.1926723465907774
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 53,
+      "step_edge_x_mm": 7,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        40.52688809642136,
+        22.000000000000068,
+        40.526888096421345
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 118.29661268147315,
+        "thigh_L_wire": 77.59730159994848,
+        "shank_L_collector": 17.915622563849126,
+        "shank_L_wire": 3.195294504624233
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 54,
+      "step_edge_x_mm": 6,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        40.28669015824479,
+        21.99999999999988,
+        40.2866901582448
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 117.94283533457886,
+        "thigh_L_wire": 76.4194565829559,
+        "shank_L_collector": 17.980604792688183,
+        "shank_L_wire": 3.1529459494510914
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 55,
+      "step_edge_x_mm": 5,
+      "protected_length_mm": 349.99999999999966,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        40.04540010638636,
+        22.000000000000036,
+        40.04540010638635
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 117.59688439635795,
+        "thigh_L_wire": 75.23994233642465,
+        "shank_L_collector": 18.04584210268601,
+        "shank_L_wire": 3.0654617261652395
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 56,
+      "step_edge_x_mm": 4,
+      "protected_length_mm": 350.0000000000002,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        39.80306394652263,
+        21.999999999999957,
+        39.803063946522656
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 117.25883219194225,
+        "thigh_L_wire": 74.0588291173017,
+        "shank_L_collector": 18.11133152194722,
+        "shank_L_wire": 2.9330577222644187
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 57,
+      "step_edge_x_mm": 3,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 2.0097183471152322e-14,
+      "bend_radii_mm": [
+        39.55972364979993,
+        22.000000000000018,
+        39.55972364979987
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 116.92874992309218,
+        "thigh_L_wire": 72.87618077910194,
+        "shank_L_collector": 18.17707006709162,
+        "shank_L_wire": 2.7563144914565383
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 58,
+      "step_edge_x_mm": 2,
+      "protected_length_mm": 350.0000000000001,
+      "split_gap_mm": 1.4210854715202004e-14,
+      "bend_radii_mm": [
+        39.31541701622755,
+        22.000000000000014,
+        39.31541701622757
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 116.60670762059786,
+        "thigh_L_wire": 71.69205454474067,
+        "shank_L_collector": 18.243054743390076,
+        "shank_L_wire": 2.5361469552773075
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 59,
+      "step_edge_x_mm": 1,
+      "protected_length_mm": 350.00000000000017,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        39.070177676825864,
+        22.00000000000002,
+        39.07017767682587
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 116.29277410288731,
+        "thigh_L_wire": 70.50650100166818,
+        "shank_L_collector": 18.309282544900782,
+        "shank_L_wire": 2.273762862946678
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    },
+    {
+      "advance_mm": 60,
+      "step_edge_x_mm": 0,
+      "protected_length_mm": 350.0000000000003,
+      "split_gap_mm": 0.0,
+      "bend_radii_mm": [
+        38.82403522295169,
+        21.99999999999995,
+        38.8240352229517
+      ],
+      "terrain_gaps_mm": {
+        "thigh_L_collector": 115.98701693956833,
+        "thigh_L_wire": 69.31956430159177,
+        "shank_L_collector": 18.375750454606475,
+        "shank_L_wire": 1.9706136340736107
+      },
+      "boolean_tests": 19,
+      "intersections_mm3": [],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "min_radius_mm": 21.999999999999055,
+  "max_length_error_mm": 6.821210263296962e-13,
+  "min_step_gap_mm": 1.6891199647545339,
+  "method": "61 prescribed approach configurations at 1 mm spacing. Fixed final stair articulation, axle at height 215 mm, step translated in the robot frame. OCCT lead and boot intersections against the entire robot and step. Length recovered from swept volume. No claim about unsampled terrain positions, passive shaping, force balance or the earlier wheel lift."
+}

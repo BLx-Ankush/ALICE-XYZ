@@ -1,0 +1,275 @@
+{
+  "joints": {
+    "shoulder_pitch_L": {
+      "origin_mm": [
+        4.0,
+        129.0,
+        319.05
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "torso",
+      "child": "shoulder_L",
+      "type": "revolute",
+      "range": [
+        -0.5,
+        3.8
+      ]
+    },
+    "shoulder_roll_L": {
+      "origin_mm": [
+        -37.72170841964178,
+        129.0,
+        359.34018548662186
+      ],
+      "axis": [
+        -0.7193398003386513,
+        0.0,
+        0.6946583704589971
+      ],
+      "parent": "shoulder_L",
+      "child": "upper_arm_L",
+      "type": "revolute",
+      "range": [
+        -0.7,
+        0.7
+      ]
+    },
+    "elbow_pitch_L": {
+      "origin_mm": [
+        -98.14625164808848,
+        129.0,
+        417.6914886051776
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "upper_arm_L",
+      "child": "forearm_L",
+      "type": "revolute",
+      "range": [
+        -0.28,
+        2.5
+      ]
+    },
+    "gripper_L": {
+      "origin_mm": [
+        -150.82756768372445,
+        129.0,
+        330.38926102332584
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "forearm_L",
+      "child": "jaw_L_1",
+      "type": "prismatic",
+      "range": [
+        0.0,
+        0.025
+      ]
+    },
+    "gripper_L__opposed": {
+      "origin_mm": [
+        -150.82756768372445,
+        129.0,
+        330.38926102332584
+      ],
+      "axis": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "parent": "forearm_L",
+      "child": "jaw_L_2",
+      "type": "prismatic",
+      "range": [
+        0.0,
+        0.025
+      ],
+      "mimic": "gripper_L",
+      "multiplier": 1
+    },
+    "shoulder_pitch_R": {
+      "origin_mm": [
+        4.0,
+        -129.0,
+        319.05
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "torso",
+      "child": "shoulder_R",
+      "type": "revolute",
+      "range": [
+        -0.5,
+        3.8
+      ]
+    },
+    "shoulder_roll_R": {
+      "origin_mm": [
+        -37.72170841964178,
+        -129.0,
+        359.34018548662186
+      ],
+      "axis": [
+        0.7193398003386513,
+        -0.0,
+        -0.6946583704589971
+      ],
+      "parent": "shoulder_R",
+      "child": "upper_arm_R",
+      "type": "revolute",
+      "range": [
+        -0.7,
+        0.7
+      ]
+    },
+    "elbow_pitch_R": {
+      "origin_mm": [
+        -98.14625164808848,
+        -129.0,
+        417.6914886051776
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "upper_arm_R",
+      "child": "forearm_R",
+      "type": "revolute",
+      "range": [
+        -0.28,
+        2.5
+      ]
+    },
+    "gripper_R": {
+      "origin_mm": [
+        -150.82756768372445,
+        -129.0,
+        330.38926102332584
+      ],
+      "axis": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "parent": "forearm_R",
+      "child": "jaw_R_1",
+      "type": "prismatic",
+      "range": [
+        0.0,
+        0.025
+      ]
+    },
+    "gripper_R__opposed": {
+      "origin_mm": [
+        -150.82756768372445,
+        -129.0,
+        330.38926102332584
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "parent": "forearm_R",
+      "child": "jaw_R_2",
+      "type": "prismatic",
+      "range": [
+        0.0,
+        0.025
+      ],
+      "mimic": "gripper_R",
+      "multiplier": 1
+    }
+  },
+  "part_links": {
+    "carry_arch": "torso",
+    "shoulder_pitch_L_horn": "shoulder_L",
+    "shoulder_pitch_L_linkage_pin": "shoulder_L",
+    "shoulder_pitch_L_pivot_pin": "shoulder_L",
+    "shoulder_pitch_L_cap": "shoulder_L",
+    "drive_shoulder_pitch_L": "torso",
+    "shoulder_pitch_L_cowl": "torso",
+    "shoulder_L": "shoulder_L",
+    "shoulder_roll_L_horn": "upper_arm_L",
+    "shoulder_roll_L_linkage_pin": "upper_arm_L",
+    "shoulder_roll_L_pivot_pin": "upper_arm_L",
+    "shoulder_roll_L_cap": "upper_arm_L",
+    "drive_shoulder_roll_L": "shoulder_L",
+    "shoulder_roll_L_cowl": "shoulder_L",
+    "upper_arm_L": "upper_arm_L",
+    "elbow_pitch_L_horn": "forearm_L",
+    "elbow_pitch_L_linkage_pin": "forearm_L",
+    "elbow_pitch_L_pivot_pin": "forearm_L",
+    "elbow_pitch_L_cap": "forearm_L",
+    "drive_elbow_pitch_L": "upper_arm_L",
+    "elbow_pitch_L_cowl": "upper_arm_L",
+    "forearm_L": "forearm_L",
+    "shoulder_mount_L": "torso",
+    "drive_gripper_L": "forearm_L",
+    "grasp_L": "forearm_L",
+    "gripper_L_horn": "forearm_L",
+    "gripper_L_coupler": "forearm_L",
+    "gripper_L_linkage_pin": "forearm_L",
+    "gripper_L_pivot_pin": "forearm_L",
+    "knuckle_L": "forearm_L",
+    "finger_L_1_pin": "forearm_L",
+    "finger_L_1": "jaw_L_1",
+    "finger_L_1_pad": "jaw_L_1",
+    "finger_L_1_rack": "jaw_L_1",
+    "finger_L_2_pin": "forearm_L",
+    "finger_L_2": "jaw_L_2",
+    "finger_L_2_pad": "jaw_L_2",
+    "finger_L_2_rack": "jaw_L_2",
+    "shoulder_pitch_R_horn": "shoulder_R",
+    "shoulder_pitch_R_linkage_pin": "shoulder_R",
+    "shoulder_pitch_R_pivot_pin": "shoulder_R",
+    "shoulder_pitch_R_cap": "shoulder_R",
+    "drive_shoulder_pitch_R": "torso",
+    "shoulder_pitch_R_cowl": "torso",
+    "shoulder_R": "shoulder_R",
+    "shoulder_roll_R_horn": "upper_arm_R",
+    "shoulder_roll_R_linkage_pin": "upper_arm_R",
+    "shoulder_roll_R_pivot_pin": "upper_arm_R",
+    "shoulder_roll_R_cap": "upper_arm_R",
+    "drive_shoulder_roll_R": "shoulder_R",
+    "shoulder_roll_R_cowl": "shoulder_R",
+    "upper_arm_R": "upper_arm_R",
+    "elbow_pitch_R_horn": "forearm_R",
+    "elbow_pitch_R_linkage_pin": "forearm_R",
+    "elbow_pitch_R_pivot_pin": "forearm_R",
+    "elbow_pitch_R_cap": "forearm_R",
+    "drive_elbow_pitch_R": "upper_arm_R",
+    "elbow_pitch_R_cowl": "upper_arm_R",
+    "forearm_R": "forearm_R",
+    "shoulder_mount_R": "torso",
+    "drive_gripper_R": "forearm_R",
+    "grasp_R": "forearm_R",
+    "gripper_R_horn": "forearm_R",
+    "gripper_R_coupler": "forearm_R",
+    "gripper_R_linkage_pin": "forearm_R",
+    "gripper_R_pivot_pin": "forearm_R",
+    "knuckle_R": "forearm_R",
+    "finger_R_1_pin": "forearm_R",
+    "finger_R_1": "jaw_R_1",
+    "finger_R_1_pad": "jaw_R_1",
+    "finger_R_1_rack": "jaw_R_1",
+    "finger_R_2_pin": "forearm_R",
+    "finger_R_2": "jaw_R_2",
+    "finger_R_2_pad": "jaw_R_2",
+    "finger_R_2_rack": "jaw_R_2"
+  }
+}

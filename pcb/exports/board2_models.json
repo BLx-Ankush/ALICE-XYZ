@@ -1,0 +1,4757 @@
+{
+  "models": {
+    "SW_Push_1P1T_NO_CK_KMR2": "stock",
+    "C_0603_1608Metric": "stock",
+    "C_0805_2012Metric": "stock",
+    "C_1206_3216Metric": "stock",
+    "CP_EIA-7343-31_Kemet-D": "stock",
+    "JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical": "stock",
+    "JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical": "stock",
+    "JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical": "stock",
+    "JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical": "stock",
+    "JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal": "stock",
+    "JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical": "stock",
+    "JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical": "stock",
+    "Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical": "envelope",
+    "D_SMC": "stock",
+    "D_SOD-123F": "stock",
+    "D_SOD-323": "stock",
+    "L_6.3x6.3_H3": "envelope",
+    "L_Coilcraft_XAL1060-XXX": "stock",
+    "Mounting_Wuerth_WP-SMRA-M3_L7mm_7466303_Horizontal": "stock",
+    "TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm": "envelope",
+    "HTSSOP-38-1EP_4.4x9.7mm_P0.5mm_EP2.74x4.75mm": "envelope",
+    "PowerPAK_SO-8_Single": "envelope",
+    "SOIC-8_3.9x4.9mm_P1.27mm": "stock",
+    "TSSOP-10_3x3mm_P0.5mm": "stock",
+    "SOT-223": "stock",
+    "SOT-23-5": "stock",
+    "SOT-23-6": "stock",
+    "ESP32-S3-WROOM-1": "stock",
+    "R_0603_1608Metric": "stock",
+    "R_2512_6332Metric": "stock"
+  },
+  "pcb_sha256": "c416829a6195c1f61c504e47766f2f734283035c3e3e7fd7dd3042c0e860260f",
+  "placement": {
+    "U8": {
+      "value": "ESP32-S3-WROOM-1-N8",
+      "lid": "RF_Module:ESP32-S3-WROOM-1",
+      "fp": "RF_Module:ESP32-S3-WROOM-1",
+      "at": [
+        13.05,
+        30,
+        90
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3_TORSO",
+        "3": "EN",
+        "4": "CAN_TX",
+        "5": "CAN_RX",
+        "6": null,
+        "7": "LIDAR_PWM",
+        "8": "LIDAR_RX",
+        "9": "STS_TXEN",
+        "10": "STS_TX",
+        "11": "STS_RX",
+        "12": "SDA",
+        "13": "USB_DM_SOC",
+        "14": "USB_DP_SOC",
+        "15": null,
+        "16": "IBAT_ALERT_N",
+        "17": "SCL",
+        "18": null,
+        "19": "MIC_WS",
+        "20": "MIC_SCK",
+        "21": "MIC_SD_FR",
+        "22": "MIC_SD_LR",
+        "23": null,
+        "24": null,
+        "25": null,
+        "26": null,
+        "27": "BOOT0",
+        "28": "SPI_MOSI",
+        "29": "SPI_SCK",
+        "30": null,
+        "31": null,
+        "32": null,
+        "33": "SPK_BCLK",
+        "34": "SPK_LRCK",
+        "35": "SPK_DIN",
+        "36": "U0RXD",
+        "37": "U0TXD",
+        "38": "SPK_SD_EN",
+        "39": "LED_IN",
+        "40": "GND",
+        "41": "GND"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/051d3de4-38d3-526e-a5ab-30cf9d97ec72",
+      "ds": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "pininfo": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "3V3",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "IO4",
+          "bidirectional"
+        ],
+        "5": [
+          "IO5",
+          "bidirectional"
+        ],
+        "6": [
+          "IO6",
+          "bidirectional"
+        ],
+        "7": [
+          "IO7",
+          "bidirectional"
+        ],
+        "8": [
+          "IO15",
+          "bidirectional"
+        ],
+        "9": [
+          "IO16",
+          "bidirectional"
+        ],
+        "10": [
+          "IO17",
+          "bidirectional"
+        ],
+        "11": [
+          "IO18",
+          "bidirectional"
+        ],
+        "12": [
+          "IO8",
+          "bidirectional"
+        ],
+        "13": [
+          "USB_D-",
+          "bidirectional"
+        ],
+        "14": [
+          "USB_D+",
+          "bidirectional"
+        ],
+        "15": [
+          "IO3",
+          "bidirectional"
+        ],
+        "16": [
+          "IO46",
+          "bidirectional"
+        ],
+        "17": [
+          "IO9",
+          "bidirectional"
+        ],
+        "18": [
+          "IO10",
+          "bidirectional"
+        ],
+        "19": [
+          "IO11",
+          "bidirectional"
+        ],
+        "20": [
+          "IO12",
+          "bidirectional"
+        ],
+        "21": [
+          "IO13",
+          "bidirectional"
+        ],
+        "22": [
+          "IO14",
+          "bidirectional"
+        ],
+        "23": [
+          "IO21",
+          "bidirectional"
+        ],
+        "24": [
+          "IO47",
+          "bidirectional"
+        ],
+        "25": [
+          "IO48",
+          "bidirectional"
+        ],
+        "26": [
+          "IO45",
+          "bidirectional"
+        ],
+        "27": [
+          "IO0",
+          "bidirectional"
+        ],
+        "28": [
+          "IO35",
+          "bidirectional"
+        ],
+        "29": [
+          "IO36",
+          "bidirectional"
+        ],
+        "30": [
+          "IO37",
+          "bidirectional"
+        ],
+        "31": [
+          "IO38",
+          "bidirectional"
+        ],
+        "32": [
+          "IO39",
+          "bidirectional"
+        ],
+        "33": [
+          "IO40",
+          "bidirectional"
+        ],
+        "34": [
+          "IO41",
+          "bidirectional"
+        ],
+        "35": [
+          "IO42",
+          "bidirectional"
+        ],
+        "36": [
+          "RXD0",
+          "bidirectional"
+        ],
+        "37": [
+          "TXD0",
+          "bidirectional"
+        ],
+        "38": [
+          "IO2",
+          "bidirectional"
+        ],
+        "39": [
+          "IO1",
+          "bidirectional"
+        ],
+        "40": [
+          "GND",
+          "passive"
+        ],
+        "41": [
+          "GND",
+          "passive"
+        ]
+      }
+    },
+    "SW1": {
+      "value": "BOOT",
+      "lid": "Switch:SW_Push",
+      "fp": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+      "at": [
+        23,
+        42.5,
+        0
+      ],
+      "nets": {
+        "1": "BOOT0",
+        "2": "GND"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2a144a74-88d7-5fc6-aa7e-81e988bf9286",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      }
+    },
+    "SW2": {
+      "value": "RESET",
+      "lid": "Switch:SW_Push",
+      "fp": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+      "at": [
+        29,
+        42.5,
+        0
+      ],
+      "nets": {
+        "1": "EN",
+        "2": "GND"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c56743cd-387b-5a44-aaf2-b698f93b222a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      }
+    },
+    "R19": {
+      "value": "10k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        23,
+        46.2,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "BOOT0"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/5aa35e60-65ea-51a0-85d3-cc113baba0fa",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R20": {
+      "value": "10k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        29,
+        46.2,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "EN"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b409cec1-63c9-5022-9e46-decf2ed04d4a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C32": {
+      "value": "1u",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        30,
+        39,
+        0
+      ],
+      "nets": {
+        "1": "EN",
+        "2": "GND"
+      },
+      "group": "SPINE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/9040033f-3077-5fe3-8007-cb9297a1a9f6",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C27": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        8.2,
+        18,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "SPINE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ca67bb98-59ac-5c1f-b8fc-406174e2fd88",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C35": {
+      "value": "10u",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        10,
+        41,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "SPINE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2b11d750-cce5-5e75-b601-1f9ea298ae1d",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "J15": {
+      "value": "J_SERVICE",
+      "lid": "Connector_Generic:Conn_01x06",
+      "fp": "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical",
+      "at": [
+        14.0,
+        6,
+        0
+      ],
+      "nets": {
+        "1": null,
+        "2": "USB_DM",
+        "3": "USB_DP",
+        "4": "GND",
+        "5": "U0TXD",
+        "6": "U0RXD"
+      },
+      "group": "SERVICE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/cbf6a2a9-574e-5842-916e-6e991c8bcf6d",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ],
+        "6": [
+          "Pin_6",
+          "passive"
+        ]
+      }
+    },
+    "R21": {
+      "value": "22R",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        27.4,
+        36,
+        90
+      ],
+      "nets": {
+        "1": "USB_DM_SOC",
+        "2": "USB_DM"
+      },
+      "group": "SERVICE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d25920ee-a668-5a00-933d-4e209d70c2dd",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R22": {
+      "value": "22R",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        29.5,
+        36,
+        90
+      ],
+      "nets": {
+        "1": "USB_DP_SOC",
+        "2": "USB_DP"
+      },
+      "group": "SERVICE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/5aa1c2d6-11d3-5e6e-96d2-fc4a9f728442",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "D5": {
+      "value": "PESD5V0U1BA",
+      "lid": "Device:D_TVS",
+      "fp": "Diode_SMD:D_SOD-323",
+      "at": [
+        14.5,
+        11.5,
+        90
+      ],
+      "nets": {
+        "1": "USB_DM",
+        "2": "GND"
+      },
+      "group": "SERVICE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/12dc4104-fb20-5803-b4fe-4ef29415b54e",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "A1",
+          "passive"
+        ],
+        "2": [
+          "A2",
+          "passive"
+        ]
+      }
+    },
+    "D6": {
+      "value": "PESD5V0U1BA",
+      "lid": "Device:D_TVS",
+      "fp": "Diode_SMD:D_SOD-323",
+      "at": [
+        17,
+        11.5,
+        90
+      ],
+      "nets": {
+        "1": "USB_DP",
+        "2": "GND"
+      },
+      "group": "SERVICE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/98e1ceb0-ed5d-5d5a-b221-d901b7549e11",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "A1",
+          "passive"
+        ],
+        "2": [
+          "A2",
+          "passive"
+        ]
+      }
+    },
+    "U4": {
+      "value": "SN65HVD230",
+      "lid": "Interface_CAN_LIN:SN65HVD230",
+      "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "at": [
+        30.5,
+        11.5,
+        180
+      ],
+      "nets": {
+        "1": "CAN_TX",
+        "2": "GND",
+        "3": "+3V3_TORSO",
+        "4": "CAN_RX",
+        "5": null,
+        "6": "CAN_L",
+        "7": "CAN_H",
+        "8": "GND"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8b795905-f05e-59dd-96f1-b39f230e9fb9",
+      "ds": "http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf",
+      "pininfo": {
+        "1": [
+          "D",
+          "input"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "VCC",
+          "power_in"
+        ],
+        "4": [
+          "R",
+          "output"
+        ],
+        "5": [
+          "Vref",
+          "output"
+        ],
+        "6": [
+          "CANL",
+          "bidirectional"
+        ],
+        "7": [
+          "CANH",
+          "bidirectional"
+        ],
+        "8": [
+          "Rs",
+          "input"
+        ]
+      }
+    },
+    "R14": {
+      "value": "120R R_TERM2",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        36.2,
+        10.5,
+        0
+      ],
+      "nets": {
+        "1": "CAN_H",
+        "2": "CAN_L"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/6d4aa93f-9641-5eda-b3f8-6e6935c53f5c",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C8": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        24,
+        10,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0fb43819-16cf-5021-ab1a-9457824f0a6f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "U5": {
+      "value": "74AHCT1G126",
+      "lid": "74xGxx:74AHCT1G126",
+      "fp": "Package_TO_SOT_SMD:SOT-23-5",
+      "at": [
+        37.5,
+        36,
+        0
+      ],
+      "nets": {
+        "1": "STS_TXEN",
+        "2": "STS_TX",
+        "3": "GND",
+        "4": "STS_DATA",
+        "5": "+5V_TORSO"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/be6bd006-ebb3-5bfb-987b-757e9fc4d140",
+      "ds": "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf",
+      "pininfo": {
+        "1": [
+          "",
+          "input"
+        ],
+        "2": [
+          "",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "",
+          "tri_state"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      }
+    },
+    "U6": {
+      "value": "74LVC1G125",
+      "lid": "74xGxx:74LVC1G125",
+      "fp": "Package_TO_SOT_SMD:SOT-23-5",
+      "at": [
+        37.5,
+        42,
+        0
+      ],
+      "nets": {
+        "1": "STS_TXEN",
+        "2": "STS_DATA",
+        "3": "GND",
+        "4": "STS_RX",
+        "5": "+3V3_TORSO"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d8fcfbb3-5760-5f70-a6fe-611db387370e",
+      "ds": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+      "pininfo": {
+        "1": [
+          "",
+          "input"
+        ],
+        "2": [
+          "",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "",
+          "tri_state"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      }
+    },
+    "C15": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        41,
+        36,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d8ce30d8-70c6-5e50-8474-87594ad98bc0",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C16": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        41,
+        42,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b4e49498-5ba3-53c5-a285-6cd9d7b00c10",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R15": {
+      "value": "4k7",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        34,
+        39,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "STS_DATA"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f890049e-2ebe-5a1f-91d6-bad21f6c6705",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R16": {
+      "value": "47k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        34,
+        35,
+        90
+      ],
+      "nets": {
+        "1": "STS_TXEN",
+        "2": "GND"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/392747d5-c54d-5159-94de-d102b20a6aaa",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "D3": {
+      "value": "PESD5V0S1BA",
+      "lid": "Device:D_TVS",
+      "fp": "Diode_SMD:D_SOD-323",
+      "at": [
+        41,
+        46,
+        0
+      ],
+      "nets": {
+        "1": "STS_DATA",
+        "2": "GND"
+      },
+      "group": "SERVO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/fcffc0bc-7ee8-5711-9db6-04dfb01b2a6e",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "A1",
+          "passive"
+        ],
+        "2": [
+          "A2",
+          "passive"
+        ]
+      }
+    },
+    "J8": {
+      "value": "J_MIC_F",
+      "lid": "Connector_Generic:Conn_01x05",
+      "fp": "Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+      "at": [
+        42,
+        61,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND",
+        "3": "MIC_SCK",
+        "4": "MIC_WS",
+        "5": "MIC_SD_FR"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/a9e11157-27c2-5480-ba30-34a0e8e51108",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ]
+      }
+    },
+    "J9": {
+      "value": "J_MIC_B",
+      "lid": "Connector_Generic:Conn_01x05",
+      "fp": "Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+      "at": [
+        25.1,
+        4.5,
+        180
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND",
+        "3": "MIC_SCK",
+        "4": "MIC_WS",
+        "5": "MIC_SD_FR"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/94bb0f33-2ac4-5f30-92e4-03a34b3f7fef",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ]
+      }
+    },
+    "J10": {
+      "value": "J_MIC_L",
+      "lid": "Connector_Generic:Conn_01x05",
+      "fp": "Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+      "at": [
+        80,
+        36,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND",
+        "3": "MIC_SCK",
+        "4": "MIC_WS",
+        "5": "MIC_SD_LR"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/82276d40-e639-587e-bb27-6601cedb76a4",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ]
+      }
+    },
+    "J11": {
+      "value": "J_MIC_R",
+      "lid": "Connector_Generic:Conn_01x05",
+      "fp": "Connector_JST:JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+      "at": [
+        7,
+        59.5,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND",
+        "3": "MIC_SCK",
+        "4": "MIC_WS",
+        "5": "MIC_SD_LR"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/57c5ac26-61e3-5567-907f-d896dbd2877f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ]
+      }
+    },
+    "C73": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        42,
+        57,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b3c02fad-5d25-55ab-8f3f-b4a1e8abe270",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C74": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        22,
+        13.5,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/580462f9-d957-58f5-87f6-0d7013ad42bb",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C75": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        74.5,
+        29.6,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/64348832-f526-5098-9661-c2e9f49b9bb4",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C76": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        9,
+        52.1,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/3aaa798f-cb3f-565e-a1ad-4da56a6b3f3f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R33": {
+      "value": "100k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        28,
+        31.5,
+        90
+      ],
+      "nets": {
+        "1": "MIC_SD_FR",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/14a6431d-c8a9-504c-a7d3-8cca8f4b1e47",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R34": {
+      "value": "100k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        30.1,
+        31.5,
+        90
+      ],
+      "nets": {
+        "1": "MIC_SD_LR",
+        "2": "GND"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/e76dd882-5550-5f65-a8b6-1e78dd1cee75",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R35": {
+      "value": "0R sync",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        28,
+        26,
+        90
+      ],
+      "nets": {
+        "1": "MIC_SCK",
+        "2": "SPK_BCLK"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/380c5acc-0a78-5a17-9bf2-97a7ef582d51",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R36": {
+      "value": "0R sync",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        30.1,
+        26,
+        90
+      ],
+      "nets": {
+        "1": "MIC_WS",
+        "2": "SPK_LRCK"
+      },
+      "group": "MIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0d96d28b-128d-5417-840a-efb98386fd92",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "U12": {
+      "value": "MAX98357A",
+      "lid": "ALICE_B:MAX98357A",
+      "fp": "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm",
+      "at": [
+        51,
+        53,
+        0
+      ],
+      "nets": {
+        "1": "SPK_DIN",
+        "2": null,
+        "3": "GND",
+        "4": "SPK_SD_EN",
+        "5": null,
+        "6": null,
+        "7": "+5V_TORSO",
+        "8": "+5V_TORSO",
+        "9": "SPK_P",
+        "10": "SPK_N",
+        "11": "GND",
+        "12": null,
+        "13": null,
+        "14": "SPK_LRCK",
+        "15": "GND",
+        "16": "SPK_BCLK",
+        "17": "GND"
+      },
+      "group": "AUDIO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ff40fe45-b317-50dd-98b5-4f76de46037c",
+      "ds": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf",
+      "pininfo": {
+        "1": [
+          "DIN",
+          "input"
+        ],
+        "2": [
+          "GAIN_SLOT",
+          "passive"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "~{SD_MODE}",
+          "input"
+        ],
+        "5": [
+          "NC",
+          "no_connect"
+        ],
+        "6": [
+          "NC",
+          "no_connect"
+        ],
+        "7": [
+          "VDD",
+          "power_in"
+        ],
+        "8": [
+          "VDD",
+          "passive"
+        ],
+        "9": [
+          "OUTP",
+          "output"
+        ],
+        "10": [
+          "OUTN",
+          "output"
+        ],
+        "11": [
+          "GND",
+          "passive"
+        ],
+        "12": [
+          "NC",
+          "no_connect"
+        ],
+        "13": [
+          "NC",
+          "no_connect"
+        ],
+        "14": [
+          "LRCLK",
+          "input"
+        ],
+        "15": [
+          "GND",
+          "passive"
+        ],
+        "16": [
+          "BCLK",
+          "input"
+        ],
+        "17": [
+          "PAD",
+          "power_in"
+        ]
+      }
+    },
+    "C77": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        47.3,
+        54,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "AUDIO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ed840328-3804-57b1-9429-201e62de3815",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C78": {
+      "value": "10u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        47.3,
+        50.4,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "AUDIO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/270d5988-16e0-527d-9f55-e0107f4c62e8",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R37": {
+      "value": "100k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        51.1,
+        49,
+        0
+      ],
+      "nets": {
+        "1": "SPK_SD_EN",
+        "2": "GND"
+      },
+      "group": "AUDIO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/cc85eef4-c3ed-59cb-8c58-ceca874611dd",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "J12": {
+      "value": "J_SPEAKER",
+      "lid": "Connector_Generic:Conn_01x02",
+      "fp": "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical",
+      "at": [
+        51.5,
+        61,
+        0
+      ],
+      "nets": {
+        "1": "SPK_P",
+        "2": "SPK_N"
+      },
+      "group": "AUDIO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2c5c697c-6877-5ec9-bdde-1a3804a581e2",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ]
+      }
+    },
+    "U13": {
+      "value": "74AHCT1G125",
+      "lid": "74xGxx:74AHCT1G125",
+      "fp": "Package_TO_SOT_SMD:SOT-23-5",
+      "at": [
+        33,
+        52,
+        0
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_IN",
+        "3": "GND",
+        "4": "LED_DRIVE",
+        "5": "+5V_TORSO"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2daa6657-c393-53a1-80a7-f67582a43fbb",
+      "ds": "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf",
+      "pininfo": {
+        "1": [
+          "",
+          "input"
+        ],
+        "2": [
+          "",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "",
+          "tri_state"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      }
+    },
+    "C79": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        37,
+        51,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/16779a8a-4aed-59be-bad2-863d2475ce6f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R38": {
+      "value": "100R",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        33,
+        56,
+        0
+      ],
+      "nets": {
+        "1": "LED_DRIVE",
+        "2": "LED_DATA"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c7118063-951e-5e19-96be-aecaa3170d3d",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "J13": {
+      "value": "J_TUMMY_LED",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical",
+      "at": [
+        33,
+        61,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "LED_DATA",
+        "3": "GND"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/daaaf24b-f9bc-5814-b00d-573e946875c6",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J7": {
+      "value": "J_LIDAR",
+      "lid": "Connector_Generic:Conn_01x04",
+      "fp": "Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical",
+      "at": [
+        23.5,
+        61,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "LIDAR_RX",
+        "3": "LIDAR_PWM",
+        "4": "GND"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/74aa67e5-6420-5f4f-960e-b454e2439c4b",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ]
+      }
+    },
+    "C80": {
+      "value": "10u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        24,
+        56.6,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "LIGHT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/fce15d19-6f90-5310-b556-350fd659df98",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "H1": {
+      "value": "M3",
+      "lid": "Mechanical:MountingHole",
+      "fp": "MountingHole:MountingHole_3.2mm_M3",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {},
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/31ce58a3-f9b1-5d29-a61f-f283a2751bf4",
+      "ds": "",
+      "pininfo": {}
+    },
+    "H2": {
+      "value": "M3",
+      "lid": "Mechanical:MountingHole",
+      "fp": "MountingHole:MountingHole_3.2mm_M3",
+      "at": [
+        85,
+        0,
+        0
+      ],
+      "nets": {},
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/59a71d70-e07b-5291-b21d-afd8bef382eb",
+      "ds": "",
+      "pininfo": {}
+    },
+    "H3": {
+      "value": "M3",
+      "lid": "Mechanical:MountingHole",
+      "fp": "MountingHole:MountingHole_3.2mm_M3",
+      "at": [
+        85,
+        65,
+        0
+      ],
+      "nets": {},
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/1fe68a9f-c2e5-59eb-b649-6aaced863a81",
+      "ds": "",
+      "pininfo": {}
+    },
+    "H4": {
+      "value": "M3",
+      "lid": "Mechanical:MountingHole",
+      "fp": "MountingHole:MountingHole_3.2mm_M3",
+      "at": [
+        0,
+        65,
+        0
+      ],
+      "nets": {},
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/7d935e8b-4341-5ed4-9c0a-b5709947f47c",
+      "ds": "",
+      "pininfo": {}
+    },
+    "Q3": {
+      "value": "SiRA12DP",
+      "lid": "Transistor_FET:Q_NMOS_SSSGD_AvalancheRated",
+      "fp": "Package_SO:PowerPAK_SO-8_Single",
+      "at": [
+        54.56,
+        12.55,
+        90
+      ],
+      "nets": {
+        "1": "SW11",
+        "2": "SW11",
+        "3": "SW11",
+        "4": "TG",
+        "5": "+12V_TRUNK"
+      },
+      "group": "DRIVE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0eade901-352d-50b5-9d3d-0369bc175a15",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "S",
+          "passive"
+        ],
+        "2": [
+          "S",
+          "passive"
+        ],
+        "3": [
+          "S",
+          "passive"
+        ],
+        "4": [
+          "G",
+          "input"
+        ],
+        "5": [
+          "D",
+          "passive"
+        ]
+      }
+    },
+    "Q4": {
+      "value": "SiRA12DP",
+      "lid": "Transistor_FET:Q_NMOS_SSSGD_AvalancheRated",
+      "fp": "Package_SO:PowerPAK_SO-8_Single",
+      "at": [
+        54.56,
+        19.95,
+        90
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "BG",
+        "5": "SW11"
+      },
+      "group": "DRIVE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/69062ca2-6be6-54ab-a224-d39a73aa038c",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "S",
+          "passive"
+        ],
+        "2": [
+          "S",
+          "passive"
+        ],
+        "3": [
+          "S",
+          "passive"
+        ],
+        "4": [
+          "G",
+          "input"
+        ],
+        "5": [
+          "D",
+          "passive"
+        ]
+      }
+    },
+    "L2": {
+      "value": "XAL1060-222MEC",
+      "lid": "Device:L",
+      "fp": "Inductor_SMD:L_Coilcraft_XAL1060-XXX",
+      "at": [
+        67.65,
+        14.85,
+        0
+      ],
+      "nets": {
+        "1": "L_IN",
+        "2": "SW_B"
+      },
+      "group": "DRIVE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d3f175ae-e17e-5c78-a535-e16558b70f49",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      }
+    },
+    "R26": {
+      "value": "1m5 1W",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_2512_6332Metric",
+      "at": [
+        68.4,
+        31,
+        180
+      ],
+      "nets": {
+        "1": "LSENSE",
+        "2": "+11V6_SERVO_UPPER"
+      },
+      "group": "DRIVE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/70336f1a-c9eb-53c2-af38-c4382b36e9f5",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C42": {
+      "value": "10u 25V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_1206_3216Metric",
+      "at": [
+        50.38,
+        12.1,
+        -90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "DRIVE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/66ae2bb1-3c80-5977-9830-0320864df458",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C43": {
+      "value": "10u 25V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_1206_3216Metric",
+      "at": [
+        56.4,
+        15,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "DRIVE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c142a4c4-1c27-594e-99cc-38ea0e608648",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "U1": {
+      "value": "INA226",
+      "lid": "Sensor_Energy:INA226",
+      "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+      "at": [
+        60.5,
+        30.8,
+        90
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "IBAT_ALERT_N",
+        "4": "SDA",
+        "5": "SCL",
+        "6": "+3V3_TORSO",
+        "7": "GND",
+        "8": "+11V6_SERVO_UPPER",
+        "9": "+11V6_SERVO_UPPER",
+        "10": "LSENSE"
+      },
+      "group": "SENSE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/1858d3ff-0948-574f-a670-90746b04d216",
+      "ds": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+      "pininfo": {
+        "1": [
+          "A1",
+          "input"
+        ],
+        "2": [
+          "A0",
+          "input"
+        ],
+        "3": [
+          "~{Alert}",
+          "open_collector"
+        ],
+        "4": [
+          "SDA",
+          "bidirectional"
+        ],
+        "5": [
+          "SCL",
+          "input"
+        ],
+        "6": [
+          "VS",
+          "power_in"
+        ],
+        "7": [
+          "GND",
+          "power_in"
+        ],
+        "8": [
+          "Vbus",
+          "input"
+        ],
+        "9": [
+          "Vin-",
+          "input"
+        ],
+        "10": [
+          "Vin+",
+          "input"
+        ]
+      }
+    },
+    "C4": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        56,
+        31,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "SENSE",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/19cf3735-e5d6-54c8-a072-f78ef75e6592",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R5": {
+      "value": "10k DNP",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        53,
+        35,
+        0
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "IBAT_ALERT_N"
+      },
+      "group": "SENSE",
+      "dnp": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/868a5182-56c7-5ab7-911f-925c58431965",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R17": {
+      "value": "2k2",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        35.6,
+        43,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "SDA"
+      },
+      "group": "SENSE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/cea6fc01-cff4-5f02-89a2-0640f4b39ac7",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R18": {
+      "value": "2k2",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        37.6,
+        43,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "SCL"
+      },
+      "group": "SENSE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ef2105ab-f995-5e75-bbe5-8d225f5b0383",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "J2": {
+      "value": "J_ARM_L",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical",
+      "at": [
+        77.9,
+        54.55,
+        -90
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f9680db5-cffb-50e9-9a6a-d9bb1ce42744",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J3": {
+      "value": "J_ARM_R",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical",
+      "at": [
+        16,
+        54.55,
+        -90
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/e1a4e54f-4462-59b5-a63e-970db273f96f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J4": {
+      "value": "J_STEWART_A",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical",
+      "at": [
+        79.7,
+        7.7,
+        -90
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f0c7bde8-2730-5c90-94c1-c6d98325b6f3",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J5": {
+      "value": "J_STEWART_B",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical",
+      "at": [
+        79.7,
+        22.3,
+        -90
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/800d8633-4cb3-5451-a8ef-d50823d89c09",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J6": {
+      "value": "J_HEAD_UMBILICAL",
+      "lid": "Connector_Generic:Conn_01x08",
+      "fp": "Connector_JST:JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical",
+      "at": [
+        63,
+        3.65,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND",
+        "3": "SPI_SCK",
+        "4": "SPI_MOSI",
+        "5": "+3V3_TORSO",
+        "6": "SDA",
+        "7": "SCL",
+        "8": "STS_DATA"
+      },
+      "group": "SERVICE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/a637f6ad-7630-5470-bfb8-2622d2ca2bfe",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ],
+        "4": [
+          "Pin_4",
+          "passive"
+        ],
+        "5": [
+          "Pin_5",
+          "passive"
+        ],
+        "6": [
+          "Pin_6",
+          "passive"
+        ],
+        "7": [
+          "Pin_7",
+          "passive"
+        ],
+        "8": [
+          "Pin_8",
+          "passive"
+        ]
+      }
+    },
+    "J16": {
+      "value": "J_WRIST_L",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical",
+      "at": [
+        69.6,
+        60,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f97c598b-2645-557b-8a98-24247bbd289d",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "J17": {
+      "value": "J_WRIST_R",
+      "lid": "Connector_Generic:Conn_01x03",
+      "fp": "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical",
+      "at": [
+        60,
+        60,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND",
+        "3": "STS_DATA"
+      },
+      "group": "SERVO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0fa6ad33-91ea-5fab-9eb9-837564f4ac33",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ],
+        "3": [
+          "Pin_3",
+          "passive"
+        ]
+      }
+    },
+    "U11": {
+      "value": "TPS54302",
+      "lid": "Regulator_Switching:TPS54302",
+      "fp": "Package_TO_SOT_SMD:SOT-23-6",
+      "at": [
+        37,
+        17.3,
+        0
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "SW6",
+        "3": "+12V_TRUNK",
+        "4": "FB6",
+        "5": null,
+        "6": "BST6"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/aa6bcc0f-8386-523a-903a-e3cf7b9ee303",
+      "ds": "http://www.ti.com/lit/ds/symlink/tps54302.pdf",
+      "pininfo": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "SW",
+          "power_out"
+        ],
+        "3": [
+          "VIN",
+          "power_in"
+        ],
+        "4": [
+          "FB",
+          "input"
+        ],
+        "5": [
+          "EN",
+          "input"
+        ],
+        "6": [
+          "BOOT",
+          "passive"
+        ]
+      }
+    },
+    "L3": {
+      "value": "10uH Isat 5A",
+      "lid": "Device:L",
+      "fp": "Inductor_SMD:L_6.3x6.3_H3",
+      "at": [
+        30.85,
+        19,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "SW6"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ea97fe48-4128-53e0-a9ce-439d8cd59089",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      }
+    },
+    "R40": {
+      "value": "90k7 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        40.95,
+        18.2,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "FB6"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/4f6324b0-71e7-52a4-8af3-76bc209e9136",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R41": {
+      "value": "10k 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        40.95,
+        16.25,
+        0
+      ],
+      "nets": {
+        "1": "FB6",
+        "2": "GND"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/896e623a-ae9f-5de7-bb60-2a686114d6e0",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C81": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        37,
+        14.2,
+        0
+      ],
+      "nets": {
+        "1": "SW6",
+        "2": "BST6"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b402edc3-6bc5-5445-979a-c6e789b62725",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C82": {
+      "value": "10u 25V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_1206_3216Metric",
+      "at": [
+        33.2,
+        24.45,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/927b5e9f-4df2-5d8a-9cd4-3b0a660505ed",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C83": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        36.2,
+        27.9,
+        90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/df6364ad-53c6-5d3b-a50d-c087c50d3f0e",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C84": {
+      "value": "22u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        32,
+        28.3,
+        90
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/a6f01a43-c3b6-5bad-9ef1-1d1651597452",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C85": {
+      "value": "22u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        34,
+        28.3,
+        90
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND"
+      },
+      "group": "MICRO",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/dc96d1de-7a93-58f2-81a9-5503d8e7613a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "U7": {
+      "value": "TPS54302",
+      "lid": "Regulator_Switching:TPS54302",
+      "fp": "Package_TO_SOT_SMD:SOT-23-6",
+      "at": [
+        53,
+        40,
+        0
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "SW5",
+        "3": "VIN_ISO",
+        "4": "FB5",
+        "5": null,
+        "6": "BST5"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/bb86473e-a4d5-50f0-9b02-4810e4130073",
+      "ds": "http://www.ti.com/lit/ds/symlink/tps54302.pdf",
+      "pininfo": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "SW",
+          "power_out"
+        ],
+        "3": [
+          "VIN",
+          "power_in"
+        ],
+        "4": [
+          "FB",
+          "input"
+        ],
+        "5": [
+          "EN",
+          "input"
+        ],
+        "6": [
+          "BOOT",
+          "passive"
+        ]
+      }
+    },
+    "L1": {
+      "value": "10uH Isat 5A",
+      "lid": "Device:L",
+      "fp": "Inductor_SMD:L_6.3x6.3_H3",
+      "at": [
+        46.2,
+        40,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "SW5"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/9b1a6db3-2cba-55c2-848f-af7a305760c8",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      }
+    },
+    "R42": {
+      "value": "73k9 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        57.2,
+        42.4,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "FB5"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/ee0d24ea-c58c-568f-b497-173b18f22e1a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R43": {
+      "value": "10k 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        57.2,
+        40.4,
+        0
+      ],
+      "nets": {
+        "1": "FB5",
+        "2": "GND"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/49caad00-ff91-584c-aced-6f27e69ebc9f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C87": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        54,
+        36.85,
+        0
+      ],
+      "nets": {
+        "1": "SW5",
+        "2": "BST5"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/6723341d-0cb7-52b6-80c9-7ee7dd15cf2c",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C88": {
+      "value": "10u 25V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_1206_3216Metric",
+      "at": [
+        52.7,
+        45,
+        90
+      ],
+      "nets": {
+        "1": "VIN_ISO",
+        "2": "GND"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/408182c8-3045-55c4-b54d-1172135f1315",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C89": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        55.9,
+        45,
+        0
+      ],
+      "nets": {
+        "1": "VIN_ISO",
+        "2": "GND"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/50c5b950-4c7d-54e5-9573-f45c871e7b0d",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C90": {
+      "value": "22u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        44.5,
+        45,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8b098fc9-f19c-54d9-99ae-872c78e6da50",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C91": {
+      "value": "22u 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        48.0,
+        45,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/84b03d8f-4d08-5c9e-8b8c-4cb81dfbc44f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "D4": {
+      "value": "SS54",
+      "lid": "Device:D_Schottky",
+      "fp": "Diode_SMD:D_SMC",
+      "at": [
+        65,
+        38.3,
+        0
+      ],
+      "nets": {
+        "1": "VIN_ISO",
+        "2": "+12V_TRUNK"
+      },
+      "group": "LOGIC",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d05e241c-ee04-5a37-913a-a21b582fc076",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "K",
+          "passive"
+        ],
+        "2": [
+          "A",
+          "passive"
+        ]
+      }
+    },
+    "U9": {
+      "value": "AP7361C-33E",
+      "lid": "Regulator_Linear:AP7361C-33E",
+      "fp": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+      "at": [
+        12,
+        44.7,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND",
+        "3": "+3V3_TORSO"
+      },
+      "group": "LDO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/7557fe9c-3eb2-5c87-a875-6c0f6e4b1020",
+      "ds": "https://www.diodes.com/assets/Datasheets/AP7361C.pdf",
+      "pininfo": {
+        "1": [
+          "VI",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "VO",
+          "power_out"
+        ]
+      }
+    },
+    "C33": {
+      "value": "10u",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        18.2,
+        44.7,
+        90
+      ],
+      "nets": {
+        "1": "+3V3_TORSO",
+        "2": "GND"
+      },
+      "group": "LDO",
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/87bdb6c0-0585-5323-924f-b1e7dbade945",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C34": {
+      "value": "10u",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        14,
+        43,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "LDO",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/9ff17a05-3560-527a-bf5d-1ff75eb8e3eb",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C50": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        55,
+        5,
+        -90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c0f03f86-3554-5328-b33e-e1931aed26a3",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C51": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        60.1,
+        5,
+        -90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2bebb662-e0e6-556e-acda-82f043e05b85",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C52": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        65.2,
+        5,
+        -90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c8f49f0d-ee78-5001-9ce7-ce46c7c75319",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C53": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        70.3,
+        5,
+        -90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f0cbc592-6e3c-5516-b4e9-05c97fdb6a64",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C54": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        29.1,
+        10.8,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/67fc63f6-d3c5-5b77-bc2c-362d81d6f474",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C55": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        39,
+        10.8,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/79616cf8-472b-5c98-8f48-b18735e99377",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C60": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        64,
+        12.4,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0f6f21ad-403f-5270-a3c2-a4c7f580a784",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C61": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        65.4,
+        17.5,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/53b6014d-0007-5a83-b184-077a30b885a9",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C62": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        65.4,
+        22.6,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/31cde562-3090-508e-823a-922b52176030",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C63": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        65.4,
+        27.7,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c87b4941-dbfa-51ec-a325-2fe22244b023",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C64": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        65.4,
+        32.8,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/bba9d7e7-17c4-524c-b23d-5f72b14ebb6a",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C65": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        56.1,
+        26.7,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/02a221f3-630b-5981-80f7-0d73fd4a50f8",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C66": {
+      "value": "100u 25V polymer <=40mR",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        56.1,
+        31.8,
+        180
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER",
+        "2": "GND"
+      },
+      "group": "BANK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/819ad4f3-3cc8-547d-9ca9-7d0bb4319387",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C67": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        21.35,
+        46,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "BULK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/616119ff-2309-5d32-923a-045d9005dbc3",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C68": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        26.45,
+        46,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "BULK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/3353f0a3-78da-5089-9689-4e013c8edc63",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C69": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        31.55,
+        46,
+        90
+      ],
+      "nets": {
+        "1": "+5V_TORSO",
+        "2": "GND"
+      },
+      "group": "BULK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/87a315c0-1f6e-5574-8d8f-477fb3df3df4",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C70": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        21,
+        17,
+        90
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND"
+      },
+      "group": "BULK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/fa2bdafd-3775-5e2a-aff4-a9035df08fe6",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C71": {
+      "value": "100u 25V",
+      "lid": "Device:C_Polarized",
+      "fp": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+      "at": [
+        21,
+        26,
+        -90
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO",
+        "2": "GND"
+      },
+      "group": "BULK",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0f84c4f9-11fb-571c-8757-6913d2a7b2b7",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "#FLG000": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "GND"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/5996e087-7342-5f3a-90b5-54fd1b4e9bc2",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG001": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/dc7343ae-ad17-5e6d-8a17-cf81512a9c14",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG002": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "+6V0_MICRO_SERVO"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/787cfadf-884c-5066-89ae-81a62e0ea9c9",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG003": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "+5V_TORSO"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f2919813-0270-5922-b397-81a7e998e416",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG004": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "+11V6_SERVO_UPPER"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/4ce8d370-f7a8-543c-a57b-7659566b3bc8",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "#FLG005": {
+      "value": "PWR_FLAG",
+      "lid": "power:PWR_FLAG",
+      "fp": "",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "nets": {
+        "1": "VIN_ISO"
+      },
+      "group": "MOUNT",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/02074af3-46be-538c-b7d1-b88dc0167cd3",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "power_out"
+        ]
+      }
+    },
+    "J1": {
+      "value": "7466303 +12V_TRUNK",
+      "lid": "Connector_Generic:Conn_01x01",
+      "fp": "Mounting_Wuerth:Mounting_Wuerth_WP-SMRA-M3_L7mm_7466303_Horizontal",
+      "at": [
+        47,
+        5,
+        90
+      ],
+      "nets": {
+        "1": "+12V_TRUNK"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b998d784-748c-5d42-ad7d-777295dc7bd9",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ]
+      }
+    },
+    "J18": {
+      "value": "7466303 GND",
+      "lid": "Connector_Generic:Conn_01x01",
+      "fp": "Mounting_Wuerth:Mounting_Wuerth_WP-SMRA-M3_L7mm_7466303_Horizontal",
+      "at": [
+        40,
+        5,
+        90
+      ],
+      "nets": {
+        "1": "GND"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/34d0ebf0-c70d-5006-be59-d9dd6ad4eeb5",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ]
+      }
+    },
+    "J14": {
+      "value": "CAN trunk",
+      "lid": "Connector_Generic:Conn_01x02",
+      "fp": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+      "at": [
+        33.6,
+        3.3,
+        180
+      ],
+      "nets": {
+        "1": "CAN_H",
+        "2": "CAN_L"
+      },
+      "group": "CAN",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/6c551bb7-8915-589a-82f8-d67e068525d9",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "Pin_1",
+          "passive"
+        ],
+        "2": [
+          "Pin_2",
+          "passive"
+        ]
+      }
+    },
+    "U10": {
+      "value": "LT8210FE",
+      "lid": "ALICE_B:LT8210FE",
+      "fp": "Package_SO:HTSSOP-38-1EP_4.4x9.7mm_P0.5mm_EP2.74x4.75mm",
+      "at": [
+        46.7,
+        21.2,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "VDD_BB",
+        "3": "VDD_BB",
+        "4": "GND",
+        "5": null,
+        "6": "RT",
+        "7": "GND",
+        "8": "VDD_BB",
+        "9": "SOFT",
+        "10": "IMON",
+        "11": "VC1",
+        "12": "VC2",
+        "13": "FB_H",
+        "14": "FB_L",
+        "15": null,
+        "16": "LSENSE",
+        "17": null,
+        "18": "+11V6_SERVO_UPPER",
+        "19": "LSENSE",
+        "20": "TG2",
+        "21": "SW_B",
+        "22": "BST2",
+        "23": null,
+        "24": "BG2",
+        "25": "GND",
+        "26": "BG",
+        "27": "DRV10",
+        "28": "EXT",
+        "29": null,
+        "30": "BST1",
+        "31": "SW11",
+        "32": "TG",
+        "33": "L_IN",
+        "34": "SW11",
+        "35": null,
+        "36": "+12V_TRUNK",
+        "37": null,
+        "38": "+12V_TRUNK",
+        "39": "GND"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8bfeb1db-cf8f-5a1e-b3fe-560c0463bc9f",
+      "ds": "https://www.analog.com/media/en/technical-documentation/data-sheets/lt8210.pdf",
+      "pininfo": {
+        "1": [
+          "EN/UVLO",
+          "passive"
+        ],
+        "2": [
+          "MODE2",
+          "passive"
+        ],
+        "3": [
+          "MODE1",
+          "passive"
+        ],
+        "4": [
+          "SYNC/SPRD",
+          "passive"
+        ],
+        "5": [
+          "PWGD",
+          "output"
+        ],
+        "6": [
+          "RT",
+          "passive"
+        ],
+        "7": [
+          "GND",
+          "power_in"
+        ],
+        "8": [
+          "VDD",
+          "power_out"
+        ],
+        "9": [
+          "SS",
+          "passive"
+        ],
+        "10": [
+          "IMON",
+          "passive"
+        ],
+        "11": [
+          "VC1",
+          "passive"
+        ],
+        "12": [
+          "VC2",
+          "passive"
+        ],
+        "13": [
+          "FB2",
+          "passive"
+        ],
+        "14": [
+          "FB1",
+          "passive"
+        ],
+        "15": [
+          "NC",
+          "no_connect"
+        ],
+        "16": [
+          "VOUT",
+          "passive"
+        ],
+        "17": [
+          "NC",
+          "no_connect"
+        ],
+        "18": [
+          "SNSN2",
+          "passive"
+        ],
+        "19": [
+          "SNSP2",
+          "passive"
+        ],
+        "20": [
+          "TG2",
+          "output"
+        ],
+        "21": [
+          "SW2",
+          "passive"
+        ],
+        "22": [
+          "BST2",
+          "passive"
+        ],
+        "23": [
+          "NC",
+          "no_connect"
+        ],
+        "24": [
+          "BG2",
+          "output"
+        ],
+        "25": [
+          "PGND",
+          "power_in"
+        ],
+        "26": [
+          "BG1",
+          "output"
+        ],
+        "27": [
+          "GATEVCC",
+          "power_out"
+        ],
+        "28": [
+          "EXTVCC",
+          "passive"
+        ],
+        "29": [
+          "NC",
+          "no_connect"
+        ],
+        "30": [
+          "BST1",
+          "passive"
+        ],
+        "31": [
+          "SW1",
+          "passive"
+        ],
+        "32": [
+          "TG1",
+          "output"
+        ],
+        "33": [
+          "SNSN1",
+          "passive"
+        ],
+        "34": [
+          "SNSP1",
+          "passive"
+        ],
+        "35": [
+          "NC",
+          "no_connect"
+        ],
+        "36": [
+          "VINP",
+          "power_in"
+        ],
+        "37": [
+          "DG",
+          "output"
+        ],
+        "38": [
+          "VIN",
+          "power_in"
+        ],
+        "39": [
+          "GND",
+          "power_in"
+        ]
+      }
+    },
+    "Q6": {
+      "value": "SiRA12DP",
+      "lid": "Transistor_FET:Q_NMOS_SSSGD_AvalancheRated",
+      "fp": "Package_SO:PowerPAK_SO-8_Single",
+      "at": [
+        69,
+        24.5,
+        0
+      ],
+      "nets": {
+        "1": "SW_B",
+        "2": "SW_B",
+        "3": "SW_B",
+        "4": "TG2",
+        "5": "LSENSE"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/54260cb1-cdf0-516c-9680-53f042aca15e",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "S",
+          "passive"
+        ],
+        "2": [
+          "S",
+          "passive"
+        ],
+        "3": [
+          "S",
+          "passive"
+        ],
+        "4": [
+          "G",
+          "input"
+        ],
+        "5": [
+          "D",
+          "passive"
+        ]
+      }
+    },
+    "Q7": {
+      "value": "SiRA12DP",
+      "lid": "Transistor_FET:Q_NMOS_SSSGD_AvalancheRated",
+      "fp": "Package_SO:PowerPAK_SO-8_Single",
+      "at": [
+        61.7,
+        24.5,
+        0
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "BG2",
+        "5": "SW_B"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8ff31531-ff05-52f5-b61b-55713913dce5",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "S",
+          "passive"
+        ],
+        "2": [
+          "S",
+          "passive"
+        ],
+        "3": [
+          "S",
+          "passive"
+        ],
+        "4": [
+          "G",
+          "input"
+        ],
+        "5": [
+          "D",
+          "passive"
+        ]
+      }
+    },
+    "R45": {
+      "value": "2m 1W",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_2512_6332Metric",
+      "at": [
+        59.8,
+        16.4,
+        90
+      ],
+      "nets": {
+        "1": "SW11",
+        "2": "L_IN"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f70c1aa6-eb68-5a2b-8582-d3b2fa4defc2",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R46": {
+      "value": "88k7 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        39,
+        25,
+        0
+      ],
+      "nets": {
+        "1": "FB_L",
+        "2": "+11V6_SERVO_UPPER"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/6d35e261-f384-5c05-9fe7-736c5f077ced",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R47": {
+      "value": "10k 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        39,
+        27,
+        0
+      ],
+      "nets": {
+        "1": "FB_L",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/b7243f29-37da-559d-afcd-f0baf4abd793",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R48": {
+      "value": "104k 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        39.8,
+        21,
+        0
+      ],
+      "nets": {
+        "1": "FB_H",
+        "2": "+11V6_SERVO_UPPER"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d5bd3e8a-32de-5a5f-a486-0c0146552b88",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R49": {
+      "value": "10k 0.1%",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        39.8,
+        23,
+        0
+      ],
+      "nets": {
+        "1": "FB_H",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/f3cb3546-15cb-5cbc-b450-0406e42b4e22",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R50": {
+      "value": "23k2",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        39.8,
+        15,
+        0
+      ],
+      "nets": {
+        "1": "RT",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/9de56044-f249-5302-a679-6a04d09f86b6",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R51": {
+      "value": "68k1",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        41,
+        30,
+        0
+      ],
+      "nets": {
+        "1": "IMON",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8209bbf1-4ad4-5c9a-b41e-428061018a11",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R52": {
+      "value": "100k",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        53.35,
+        24.8,
+        0
+      ],
+      "nets": {
+        "1": "EXT",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/8949e1fc-9a37-54a8-bc5f-f796fb886a20",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R53": {
+      "value": "38k3",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        44,
+        28.4,
+        0
+      ],
+      "nets": {
+        "1": "VC1",
+        "2": "CP1"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/48a70564-dfa9-564c-aaea-fa5411d23957",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "R54": {
+      "value": "46k4",
+      "lid": "Device:R",
+      "fp": "Resistor_SMD:R_0603_1608Metric",
+      "at": [
+        48,
+        28.4,
+        0
+      ],
+      "nets": {
+        "1": "VC2",
+        "2": "CP2"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/0d496192-bb81-5156-b0bd-f553510ba29c",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C100": {
+      "value": "4u7 10V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        44,
+        19,
+        0
+      ],
+      "nets": {
+        "1": "VDD_BB",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/81635b1f-c852-59d6-99ac-a8228d8b1094",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C101": {
+      "value": "100n",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        39.8,
+        19,
+        0
+      ],
+      "nets": {
+        "1": "SOFT",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/cd1654e1-a9b9-53ef-bb09-b387a9264705",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C102": {
+      "value": "4n7",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        41,
+        32,
+        0
+      ],
+      "nets": {
+        "1": "IMON",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/44bc7aaa-50b3-565a-a261-c0e4bc5b846e",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C103": {
+      "value": "4n7",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        44,
+        30.4,
+        0
+      ],
+      "nets": {
+        "1": "CP1",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/2972196b-59ec-52d4-bd35-80c6999982cc",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C104": {
+      "value": "330p",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        44,
+        32.4,
+        0
+      ],
+      "nets": {
+        "1": "VC1",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/46680648-f42a-56c6-a988-5fa30ef41184",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C105": {
+      "value": "2n2",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        48,
+        30.4,
+        0
+      ],
+      "nets": {
+        "1": "CP2",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/3c148b60-c922-54a4-81ab-f1bc6326d144",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C106": {
+      "value": "100p",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        48,
+        32.4,
+        0
+      ],
+      "nets": {
+        "1": "VC2",
+        "2": "GND"
+      },
+      "group": "LOOP",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/88359f47-c5cf-53d2-ad76-4ddb76809425",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C107": {
+      "value": "22u 25V X7R",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_1206_3216Metric",
+      "at": [
+        48.5,
+        20,
+        0
+      ],
+      "nets": {
+        "1": "DRV10",
+        "2": "GND"
+      },
+      "group": "DRIVE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/c3cb32a8-a928-51c0-ac09-02b37c449703",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C108": {
+      "value": "2u2 25V X7R",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        49,
+        15.6,
+        0
+      ],
+      "nets": {
+        "1": "BST1",
+        "2": "SW11"
+      },
+      "group": "DRIVE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/e201048f-8940-5315-b5b0-ed466643dcb4",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C109": {
+      "value": "2u2 25V X7R",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        52,
+        27,
+        0
+      ],
+      "nets": {
+        "1": "BST2",
+        "2": "SW_B"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/54012644-a1c3-5d8c-9878-cfd699885ebe",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "C110": {
+      "value": "1u 25V",
+      "lid": "Device:C",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        46,
+        12,
+        0
+      ],
+      "nets": {
+        "1": "+12V_TRUNK",
+        "2": "GND"
+      },
+      "group": "DRIVE",
+      "back": false,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/3f18917f-78a8-561a-8068-96ad4ed4c8c9",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "",
+          "passive"
+        ],
+        "2": [
+          "",
+          "passive"
+        ]
+      }
+    },
+    "D8": {
+      "value": "ES1BFL 100V 1A",
+      "lid": "Device:D",
+      "fp": "Diode_SMD:D_SOD-123F",
+      "at": [
+        50.0,
+        17.65,
+        0
+      ],
+      "nets": {
+        "1": "BST1",
+        "2": "DRV10"
+      },
+      "group": "DRIVE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d03c7202-3f3b-56d0-958b-9aa81122865f",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "K",
+          "passive"
+        ],
+        "2": [
+          "A",
+          "passive"
+        ]
+      }
+    },
+    "D9": {
+      "value": "ES1BFL 100V 1A",
+      "lid": "Device:D",
+      "fp": "Diode_SMD:D_SOD-123F",
+      "at": [
+        48.8,
+        23.05,
+        180
+      ],
+      "nets": {
+        "1": "BST2",
+        "2": "DRV10"
+      },
+      "group": "DRIVE",
+      "back": true,
+      "path": "/04ae1a78-66b9-52b8-87bd-51baeb558fbc/d4ebbedb-8886-550f-85ce-1271eda4afd7",
+      "ds": "",
+      "pininfo": {
+        "1": [
+          "K",
+          "passive"
+        ],
+        "2": [
+          "A",
+          "passive"
+        ]
+      }
+    }
+  }
+}

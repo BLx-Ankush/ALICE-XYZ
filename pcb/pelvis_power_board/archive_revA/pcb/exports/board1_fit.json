@@ -1,0 +1,426 @@
+{
+  "source_sha256": "eeca4a1dee365fabeabf365e33e38f8b4ec222884309763d67f709ec462d97df",
+  "cad_sha256": "ceb5516c1661dc4b46be2ee8ecb83644d783675286a7851465cfd4001b82f8f1",
+  "mounting_errors_mm": [
+    0.0,
+    0.0,
+    0.0,
+    7.105427357601002e-15
+  ],
+  "origin_mm": [
+    -66.5,
+    30.0,
+    210.6
+  ],
+  "tail_min_mm": 2.194999999999993,
+  "lowest_z_mm": 207.695,
+  "poses": {
+    "standing_neutral": {
+      "shift_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physical": {
+        "pelvis": {
+          "mm3": 8580.005215,
+          "by_item_mm3": {
+            "STEP_000": 72.75424,
+            "STEP_006": 133.332287,
+            "STEP_013": 19.793268,
+            "STEP_014": 19.793268,
+            "S3_PCB": 1330.65266,
+            "S3_shield": 1121.796,
+            "S3_antenna": 101.0493,
+            "USB_B_0": 151.9596,
+            "USB_B_1": 151.9596,
+            "XT60_mate": 428.3796,
+            "mate_TRUNK": 705.6,
+            "mate_DUMP": 441.0,
+            "mate_HUB_L": 1106.805,
+            "mate_HUB_R": 1106.805,
+            "mate_STS_L": 118.335,
+            "mate_STS_R": 118.335,
+            "mate_STS_KICK": 118.335,
+            "cap_height_1": 773.739909,
+            "cap_height_2": 549.778714,
+            "cap_height_3": 9.801769
+          }
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "USB_access": {
+        "pelvis": {
+          "mm3": 6210.353274,
+          "by_item_mm3": {
+            "USB_access_25.25": 3066.827157,
+            "USB_access_38.6": 3143.526118
+          }
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "looms": {
+        "loom_hip_L": [
+          -35.686152,
+          8.0,
+          134.694163,
+          41.0,
+          96.35,
+          214.4
+        ],
+        "loom_hip_R": [
+          -35.686152,
+          -96.35,
+          134.694163,
+          41.0,
+          -8.0,
+          214.4
+        ]
+      }
+    },
+    "fold_to_carry_pod": {
+      "shift_mm": [
+        0.0,
+        0.0,
+        -147.0
+      ],
+      "physical": {
+        "pelvis": {
+          "mm3": 8580.005215,
+          "by_item_mm3": {
+            "STEP_000": 72.75424,
+            "STEP_006": 133.332287,
+            "STEP_013": 19.793268,
+            "STEP_014": 19.793268,
+            "S3_PCB": 1330.65266,
+            "S3_shield": 1121.796,
+            "S3_antenna": 101.0493,
+            "USB_B_0": 151.9596,
+            "USB_B_1": 151.9596,
+            "XT60_mate": 428.3796,
+            "mate_TRUNK": 705.6,
+            "mate_DUMP": 441.0,
+            "mate_HUB_L": 1106.805,
+            "mate_HUB_R": 1106.805,
+            "mate_STS_L": 118.335,
+            "mate_STS_R": 118.335,
+            "mate_STS_KICK": 118.335,
+            "cap_height_1": 773.739909,
+            "cap_height_2": 549.778714,
+            "cap_height_3": 9.801769
+          }
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "USB_access": {
+        "pelvis": {
+          "mm3": 6210.353274,
+          "by_item_mm3": {
+            "USB_access_25.25": 3066.827157,
+            "USB_access_38.6": 3143.526118
+          }
+        },
+        "pelvis_charge_port": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_pcb1_standoffs": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "pelvis_battery_door": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "battery_4s1p_lifepo4": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "drive_kickstand_pitch": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_horn": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_linkage_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_inner_pivot_pin": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "kickstand_pitch_kickstand": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_L": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        },
+        "loom_hip_R": {
+          "mm3": 0.0,
+          "by_item_mm3": {}
+        }
+      },
+      "looms": {
+        "loom_hip_L": [
+          -43.93147,
+          8.0,
+          4.599431,
+          41.0,
+          96.35,
+          67.4
+        ],
+        "loom_hip_R": [
+          -43.93147,
+          -96.35,
+          4.599431,
+          41.0,
+          -8.0,
+          67.4
+        ]
+      }
+    }
+  },
+  "internal_module": {
+    "S3_PCB": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "S3_shield": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "S3_antenna": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "S3_spacer_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "S3_spacer_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "USB_B_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "USB_B_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    }
+  },
+  "USB_internal": {
+    "mate_TRUNK": {
+      "mm3": 738.36,
+      "by_item_mm3": {
+        "USB_access_25.25": 541.8,
+        "USB_access_38.6": 196.56
+      }
+    },
+    "mate_DUMP": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_HUB_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_STS_L": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_STS_R": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_STS_KICK": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_ToF_0": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_ToF_1": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_ToF_2": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_ToF_3": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    },
+    "mate_CHG": {
+      "mm3": 0.0,
+      "by_item_mm3": {}
+    }
+  },
+  "devkit": {
+    "width_mm": 25.4,
+    "length_mm": 62.74,
+    "row_mm": 22.86,
+    "coordinate_origin_xy_mm": [
+      7.55,
+      19.23
+    ]
+  },
+  "integrity": {
+    "verified": 361,
+    "sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+  },
+  "fit_pass": false,
+  "notes": [
+    "Stock KiCad STEP components with proxy envelopes listed in board1_step_models.json.",
+    "Plug housings, capacitor height allowances and DevKit are review envelopes. No cables beyond frozen hip looms. USB access uses a 12 x 8 mm service sweep for each Micro-B socket.",
+    "The frozen hip model includes 6 mm protective sleeves on the 5.5 mm harness. No new pass-throughs cut."
+  ],
+  "socket_rows_y_mm": [
+    20.5,
+    43.36
+  ],
+  "zero_overlap": false,
+  "physical_interference_free": false,
+  "USB_path_clear": false
+}

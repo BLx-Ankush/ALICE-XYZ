@@ -1,0 +1,799 @@
+{
+  "status": "VIRTUAL_VERIFIED_READY_FOR_GATE3",
+  "hardware_release": false,
+  "fabrication_authorized": false,
+  "energization_authorized": false,
+  "scope": "Virtual design only. KiCad project rules, 20 C terminal rating, averaged converters and three static installed poses. No assembly-level current or thermal qualification.",
+  "integrity": {
+    "gate1": 361,
+    "head_crown": 34,
+    "revB1": 66,
+    "revA2": 120
+  },
+  "boards": {
+    "board1": {
+      "kicad": "10.0.9",
+      "exit": "fresh CLI, severity all and parity",
+      "counts": {
+        "erc": 0,
+        "drc": 0,
+        "unrouted": 0,
+        "parity": 0
+      },
+      "fabrication_files": 12,
+      "STEP_solids": 198,
+      "mated": null,
+      "ignored_rules_by_project": {
+        "erc": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "drc": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ]
+      }
+    },
+    "board2": {
+      "kicad": "10.0.9",
+      "exit": "fresh CLI, severity all and parity",
+      "counts": {
+        "erc": 0,
+        "drc": 0,
+        "unrouted": 0,
+        "parity": 0
+      },
+      "fabrication_files": 12,
+      "STEP_solids": 185,
+      "mated": 17,
+      "ignored_rules_by_project": {
+        "erc": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "drc": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ]
+      }
+    },
+    "board3": {
+      "kicad": "10.0.9",
+      "exit": "protected prior KiCad results",
+      "counts": {
+        "erc": 0,
+        "drc": 0,
+        "unrouted": 0,
+        "parity": 0
+      },
+      "fabrication_files": 12,
+      "STEP_solids": 27,
+      "mated": 7,
+      "ignored_rules_by_project": {
+        "erc": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "drc": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ]
+      }
+    },
+    "board3_crown": {
+      "kicad": "10.0.9",
+      "exit": "protected prior KiCad results",
+      "counts": {
+        "erc": 0,
+        "drc": 0,
+        "unrouted": 0,
+        "parity": 0
+      },
+      "fabrication_files": 12,
+      "STEP_solids": 5,
+      "mated": 1,
+      "ignored_rules_by_project": {
+        "erc": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "drc": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ]
+      }
+    }
+  },
+  "revision": [
+    "Board 1 Rev C",
+    "Board 2 Rev B",
+    "Board 3 unchanged",
+    "Crown unchanged"
+  ],
+  "U8_pad_maps_preserved": true,
+  "checked_GPIO_nets": {
+    "1": "LED_IN",
+    "2": "SPK_SD_EN",
+    "4": "CAN_TX",
+    "5": "CAN_RX",
+    "7": "LIDAR_PWM",
+    "8": "SDA",
+    "9": "SCL",
+    "11": "MIC_WS",
+    "12": "MIC_SCK",
+    "13": "MIC_SD_FR",
+    "14": "MIC_SD_LR",
+    "15": "LIDAR_RX",
+    "16": "STS_TXEN",
+    "17": "STS_TX",
+    "18": "STS_RX",
+    "19": "USB_DM_SOC",
+    "20": "USB_DP_SOC",
+    "35": "SPI_MOSI",
+    "36": "SPI_SCK",
+    "40": "SPK_BCLK",
+    "41": "SPK_LRCK",
+    "42": "SPK_DIN",
+    "43": "U0TXD",
+    "44": "U0RXD",
+    "46": "IBAT_ALERT_N"
+  },
+  "trace_screen": {
+    "USB_DP": {
+      "segment_mm": 44.86485386504598,
+      "vias": 4
+    },
+    "USB_DM": {
+      "segment_mm": 41.3863004744527,
+      "vias": 6
+    },
+    "CAN_H": {
+      "segment_mm": 14.821067811865476,
+      "vias": 0
+    },
+    "CAN_L": {
+      "segment_mm": 17.761931803688125,
+      "vias": 2
+    },
+    "TG": {
+      "segment_mm": 31.119164850721756,
+      "vias": 2
+    },
+    "BG": {
+      "segment_mm": 19.11396103067893,
+      "vias": 2
+    },
+    "FB_H": {
+      "segment_mm": 7.855077554195743,
+      "vias": 0
+    },
+    "FB_L": {
+      "segment_mm": 9.980077554195743,
+      "vias": 2
+    }
+  },
+  "fit_pass": true,
+  "mount_axis_error_mm": {
+    "2": 2.0097183471152322e-14,
+    "3": 0.0,
+    "1": 7.105427357601002e-15
+  },
+  "overlap_mm3": {
+    "standing_neutral": {
+      "board1": 0,
+      "board2": 0,
+      "board3": 0,
+      "service_open_rear": 0
+    },
+    "fold_to_carry_pod": {
+      "board1": 0,
+      "board2": 0,
+      "board3": 0,
+      "service_open_rear": 0
+    },
+    "excited_high_lift": {
+      "board1": 0,
+      "board2": 0,
+      "board3": 0,
+      "service_open_rear": 0
+    }
+  },
+  "proxies": [
+    "HTSSOP-38-1EP_4.4x9.7mm_P0.5mm_EP2.74x4.75mm",
+    "L_6.3x6.3_H3",
+    "Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical",
+    "PowerPAK_SO-8_Single",
+    "TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm",
+    "VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm"
+  ],
+  "assembly_limits": [
+    "All physical Board 1 items reused from the Rev C assembly. Its local static fit evidence stays in board1_fit.json.",
+    "All absent library model types and mating plugs use OCCT envelopes. Includes fixed harness sleeves and plug bodies. Cable runs from each handoff, latch flex and insertion tooling require separate validation.",
+    "Standing-world reference in mm. Frozen transforms for folded base. Regenerated 6-link closure, S tube and shoulder looms in each torso-relative pose.",
+    "Carrier indexed to the 12 mm central head floor port and removable adhesive feet. The four M2 centers are on the added carrier. No frozen screw holes are claimed."
+  ],
+  "spine": {
+    "OD_mm": 5.3,
+    "conductor_OD_mm": 2.12,
+    "twist_envelope_OD_mm": 1.7,
+    "separator_mm": 0.12,
+    "minimum_interbundle_gap_mm": 0.04999999999999716,
+    "minimum_bore_gap_mm": 0.15000000000000568,
+    "limits": "Only the 51.35 mm straight section is proven. Two 0.78 mm insulated CAN leads at 0.425 mm twist radius. Elbows, end leads, crimp retention and EMI remain unqualified."
+  },
+  "service": "Remove the rear service cover. Pass through the bulkhead window and lower the plug 8 mm onto J15. No carry handle removal.",
+  "estimated_hub_g": 5.349019764796224,
+  "estimated_with_crown_carrier_nylon_g": 9.692132390810697,
+  "section_gap_mm": {
+    "neck": 0.1499999999999999,
+    "waist": 0.06000000000000005
+  },
+  "cabling_limits": "Proposed straight jacket sections only. Verify jacket, flex tolerances, minimum dynamic bend, twist, terminations and high-speed return paths in the assembled loom. No cable threading or dynamic ribbon simulation implied.",
+  "voltage_gate": true,
+  "power": {
+    "combined_terminal_hot_lowref": {
+      "servo_min_V": 9.593496543536276,
+      "servo_peak_V": 10.116212795483086,
+      "logic_min_V": 4.966867530301007,
+      "mcu_min_V": 3.2838146221211213,
+      "peak_A": 14.924468462995655,
+      "rating_fraction": 0.2984893692599131
+    },
+    "combined_terminal_hot_preload_lowref": {
+      "servo_min_V": 9.579350849745197,
+      "servo_peak_V": 10.00446477543948,
+      "logic_min_V": 4.967113298486887,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 14.839206078539867,
+      "rating_fraction": 0.29678412157079737
+    },
+    "combined_terminal_hot_highref": {
+      "servo_min_V": 9.73488885415351,
+      "servo_peak_V": 10.285409987359198,
+      "logic_min_V": 4.964845139994847,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 16.078825156333963,
+      "rating_fraction": 0.32157650312667924
+    },
+    "combined_terminal_preload": {
+      "servo_min_V": 9.659910941102185,
+      "servo_peak_V": 10.134299597090655,
+      "logic_min_V": 4.966846069462151,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 15.367009583416277,
+      "rating_fraction": 0.30734019166832555
+    },
+    "combined_terminal_hot_contact5": {
+      "servo_min_V": 9.687280445154798,
+      "servo_peak_V": 10.142435471116201,
+      "logic_min_V": 4.965183358419154,
+      "mcu_min_V": 3.283814622121124,
+      "peak_A": 15.259030955393868,
+      "rating_fraction": 0.30518061910787736
+    },
+    "combined_hot_preload_lowref": {
+      "servo_min_V": 9.496093799991344,
+      "servo_peak_V": 10.003343945324813,
+      "logic_min_V": 4.964127510578904,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 15.932830782880245,
+      "rating_fraction": 0.3186566156576049,
+      "pack_terminal_min_V": 9.633600922599191
+    },
+    "combined_max": {
+      "servo_min_V": 9.688617934749129,
+      "servo_peak_V": 10.147668733200753,
+      "logic_min_V": 4.963681262547372,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 15.778251591770719,
+      "rating_fraction": 0.3155650318354144,
+      "pack_terminal_min_V": 9.639011194288024
+    },
+    "combined_hot_lowref": {
+      "servo_min_V": 9.574449380511654,
+      "servo_peak_V": 10.068431457863586,
+      "logic_min_V": 4.964271927430613,
+      "mcu_min_V": 3.2838146221211235,
+      "peak_A": 15.932830782880252,
+      "rating_fraction": 0.31865661565760506,
+      "pack_terminal_min_V": 9.633600922599191
+    },
+    "brake_block": {
+      "servo_min_V": 11.37458747173392,
+      "servo_peak_V": 11.424033025309555,
+      "logic_min_V": 4.968280688910013,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 6.943545680970189,
+      "rating_fraction": 0.1388709136194038
+    },
+    "brake_max_highref": {
+      "servo_min_V": 11.540818464287648,
+      "servo_peak_V": 11.588243806753695,
+      "logic_min_V": 4.968412593495354,
+      "mcu_min_V": 3.2838146221211235,
+      "peak_A": 6.113450831666981,
+      "rating_fraction": 0.12226901663333961
+    },
+    "surge_ocv": {
+      "servo_min_V": 9.73070352413545,
+      "servo_peak_V": 10.118384332792246,
+      "logic_min_V": 4.966497600106187,
+      "mcu_min_V": 3.2838146221211213,
+      "peak_A": 12.117495408268582,
+      "rating_fraction": 0.24234990816537164,
+      "pack_terminal_min_V": 9.767137660710599
+    },
+    "surge_terminal": {
+      "servo_min_V": 9.767220651096569,
+      "servo_peak_V": 10.138418209983655,
+      "logic_min_V": 4.968772361947464,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 11.830666522400335,
+      "rating_fraction": 0.2366133304480067
+    },
+    "surge_ocv_contact5": {
+      "servo_min_V": 9.714885001243594,
+      "servo_peak_V": 10.122553017117873,
+      "logic_min_V": 4.965512987104136,
+      "mcu_min_V": 3.2838146221211226,
+      "peak_A": 12.47146181882728,
+      "rating_fraction": 0.2494292363765456,
+      "pack_terminal_min_V": 9.754748836341044
+    },
+    "surge_ocv_micro3": {
+      "servo_min_V": 9.615650448634947,
+      "servo_peak_V": 10.121250873157605,
+      "logic_min_V": 4.965175674946695,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 14.427417250503169,
+      "rating_fraction": 0.2885483450100634,
+      "pack_terminal_min_V": 9.686290396232389
+    },
+    "surge_ocv_all18": {
+      "servo_min_V": 9.727489722607416,
+      "servo_peak_V": 10.11923832699323,
+      "logic_min_V": 4.966289843222031,
+      "mcu_min_V": 3.2838146221211217,
+      "peak_A": 12.185072184866279,
+      "rating_fraction": 0.24370144369732558,
+      "pack_terminal_min_V": 9.76477247352968
+    },
+    "surge_ocv_30mohm": {
+      "servo_min_V": 9.735852495737817,
+      "servo_peak_V": 10.117135688791093,
+      "logic_min_V": 4.966797776931718,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 12.024678137702985,
+      "rating_fraction": 0.2404935627540597,
+      "pack_terminal_min_V": 9.83175965586891
+    },
+    "derated_ocv": {
+      "servo_min_V": 9.808857194935916,
+      "servo_peak_V": 10.090758514148401,
+      "logic_min_V": 4.9694372011094945,
+      "mcu_min_V": 3.2838146221211213,
+      "peak_A": 7.707690949605308,
+      "rating_fraction": 0.15415381899210615,
+      "pack_terminal_min_V": 9.921480816763813
+    },
+    "pass_through": {
+      "servo_min_V": 9.796627277224859,
+      "servo_peak_V": 10.694149225411095,
+      "logic_min_V": 4.9689036607928205,
+      "mcu_min_V": 3.2838146221211226,
+      "peak_A": 11.274167446555538,
+      "rating_fraction": 0.22548334893111074,
+      "pack_terminal_min_V": 10.396654139370558
+    },
+    "nominal": {
+      "servo_min_V": 11.111821133013576,
+      "servo_peak_V": 11.632328724473684,
+      "logic_min_V": 4.967253451779889,
+      "mcu_min_V": 3.283814622121122,
+      "peak_A": 10.677245835417892,
+      "rating_fraction": 0.21354491670835785,
+      "pack_terminal_min_V": 12.417546395760375
+    },
+    "combined_contact5": {
+      "servo_min_V": 9.681721612064175,
+      "servo_peak_V": 10.150616768458379,
+      "logic_min_V": 4.963112434277882,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 16.07221941445342,
+      "rating_fraction": 0.3214443882890684,
+      "pack_terminal_min_V": 9.628722320494129
+    },
+    "combined_terminal": {
+      "servo_min_V": 9.725274248876206,
+      "servo_peak_V": 10.135775060027916,
+      "logic_min_V": 4.966546159345749,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 15.153710025948257,
+      "rating_fraction": 0.30307420051896516
+    },
+    "combined_hot": {
+      "servo_min_V": 9.65917019778053,
+      "servo_peak_V": 10.150827636787106,
+      "logic_min_V": 4.9630643852941185,
+      "mcu_min_V": 3.2838146221211226,
+      "peak_A": 16.17159644741784,
+      "rating_fraction": 0.3234319289483568,
+      "pack_terminal_min_V": 9.625244124340375
+    },
+    "combined_lowref": {
+      "servo_min_V": 9.598927435608624,
+      "servo_peak_V": 10.079610410461882,
+      "logic_min_V": 4.964891851075208,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 15.553479566539359,
+      "rating_fraction": 0.31106959133078715,
+      "pack_terminal_min_V": 9.646878215171121
+    },
+    "combined_preload": {
+      "servo_min_V": 9.565473088098278,
+      "servo_peak_V": 10.145691479920767,
+      "logic_min_V": 4.963634901979578,
+      "mcu_min_V": 3.283814622121124,
+      "peak_A": 15.778251591770719,
+      "rating_fraction": 0.3155650318354144,
+      "pack_terminal_min_V": 9.639011194288024
+    },
+    "soft_start": {
+      "servo_min_V": -4.065486632650014e-07,
+      "servo_peak_V": 11.416879267385285,
+      "logic_min_V": -3.6731727623739145e-05,
+      "mcu_min_V": -0.0002857786427337168,
+      "peak_A": 2.668840709812159,
+      "rating_fraction": 0.05337681419624318,
+      "pack_terminal_min_V": 12.697847793809498
+    },
+    "brownout": {
+      "servo_min_V": 9.650070972088491,
+      "servo_peak_V": 11.504218211136584,
+      "logic_min_V": 4.950060746297151,
+      "mcu_min_V": 3.283814622121123,
+      "peak_A": 31.312340366390355,
+      "rating_fraction": 0.6262468073278071,
+      "pack_terminal_min_V": 7.427782917422423
+    }
+  },
+  "power_limits": [
+    "10.2 V open circuit, 35 mOhm cell stack, BMS held closed. Report the loaded terminal voltage separately against the 10 V cutoff. 0.25 A pelvis idle, no simultaneous mobility pulse. Terminal cases hold 10.2 V under load.",
+    "280 mm one way, 16 AWG, 14.5 mOhm/m, four mated joints. Nominal 0.5 mOhm is a design assumption. Worst accepted 3 mOhm each. Also stress at 5 mOhm. Hot sensitivity multiplies conductor resistance by 1.216 and increases FET loss. No thermal solve.",
+    "Two solvers share averaged bridge assumptions with boost energy balance, approximated duty response and 6.67 mOhm input bank ESR. This is not a switching or vendor model. 300 kHz design, 2.2 uH, 700 uF output, 1.5 + 2 mOhm shunts. Only reference high/low sensitivities include assumed tolerance.",
+    "3 A micro surge shares 10 us edges with lift. Also run preloaded. 1.25 A logic includes 425 mA MCU. Upper surge split 20/20/30/30. Voltages at PCB distribution exclude servo leads. Startup minima include intentional off interval and settled rails are checked separately. Brownout is the original 7.5 V recovery stress."
+  ],
+  "crosschecked_cases": 26,
+  "trunk": {
+    "terminal": "Wuerth 7466303",
+    "rating_at_20C_A": 50,
+    "load_margin_factor": 3.1096799370508363,
+    "qualification_mOhm_per_joint": 3,
+    "measured": false
+  },
+  "loaded_terminal_cases": [
+    "combined_terminal_hot_lowref",
+    "combined_terminal_hot_preload_lowref",
+    "combined_terminal_hot_highref",
+    "combined_terminal_preload",
+    "combined_terminal"
+  ],
+  "loaded_terminal_envelope": {
+    "servo_min_V": 9.579350849745197,
+    "servo_peak_V": 10.285409987359198,
+    "logic_min_V": 4.964845139994847,
+    "mcu_min_V": 3.2838146221211213,
+    "peak_A": 16.078825156333963,
+    "rating_fraction": 0.32157650312667924
+  },
+  "braking": {
+    "servo_min_V": 11.37458747173392,
+    "servo_peak_V": 11.588243806753695,
+    "logic_min_V": 4.968280688910013,
+    "mcu_min_V": 3.283814622121122,
+    "peak_A": 6.943545680970189,
+    "rating_fraction": 0.1388709136194038
+  },
+  "energized_diagnostics_included": {
+    "servo_min_V": 9.496093799991344,
+    "servo_peak_V": 11.632328724473684,
+    "logic_min_V": 4.950060746297151,
+    "mcu_min_V": 3.2838146221211213,
+    "peak_A": 31.312340366390355,
+    "rating_fraction": 0.6262468073278071
+  },
+  "battery_boundary": "10.2 V at the loaded pack terminals. OCV cases hold the BMS closed for sensitivity only. Gate 3 inhibits heavy lift below 12% SoC and initiates zero-watt park at 5%.",
+  "gate3_requirements": {
+    "hungry_lift_inhibit_below_soc_pct": 12,
+    "zero_watt_auto_park_soc_pct": 5,
+    "cutoff_V": 10,
+    "implemented_here": false
+  },
+  "hardware_holds": [
+    "Validate the complete crimp, tab, screw and copper interface by four-wire resistance and temperature rise measurement. 50 A is the terminal catalog rating at 20 C.",
+    "Confirm the actual pack cutoff, BMS debounce, SOA, compensation, reverse current, ripple, heat, inrush and branch protection.",
+    "Confirm R13 and all current paths, branch fuse coordination, high-side gate drive and loop stability. Check the reverse brownout pulse and dump resistor thermals.",
+    "Validate the shared bore, EMI, strain relief and cable bends beyond the straight section. Qualify head return current separately. Verify real plug envelopes, USB and GPIO46 boot behavior."
+  ],
+  "manifest": "pcb/exports/gate2_sha256.json",
+  "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e",
+  "sha256": {
+    "cad/ALICE_Gate2_Complete_3Boards.FCStd": "fa8fa55045052b6b81cbed4a6bb63ac6da29b4e5492cd9a3e015581114309d30",
+    "cad/ALICE_Gate2A_With_Board1.FCStd": "b9b50bacbcdb0f3242ecd4c06f79a1c0892d72b164799962938f36a2e39c2fa5",
+    "pcb/bay.py": "fedb01321ee1f2fdb89d78969e62c3602de13ef97a039fbeb53450aa71b4d739",
+    "pcb/build_board1.ps1": "c69165a0806cfa1cc5867a5db9c56693bf347c8900fa31f69f8d87b24d049307",
+    "pcb/build_gate2b.ps1": "c69165a0806cfa1cc5867a5db9c56693bf347c8900fa31f69f8d87b24d049307",
+    "pcb/build_gate2final.ps1": "9c95d7969d64275f9838724e9a45d503adf5f647f3ff78862abf631c9b778e5d",
+    "pcb/cutaway.py": "32e911b2caaba2a435487bb72638bd89fba4c93a58cfacf8cda423ad4922f50b",
+    "pcb/design.py": "66a3e2331f0b3cb41cc1b6ec090a8fcd1e838959c6794179b6d945dfebcea8a9",
+    "pcb/export.ps1": "51785d1d65154fa71d50cf749774bd988e96766c4abb4ac895d334358c7f1a15",
+    "pcb/exports/board1_bom_review.csv": "3f13f05c577e9056d1e5fa79ace62f129a25bb3276b00c784294dcdf6b826182",
+    "pcb/exports/board1_bottom.svg": "418dbe05902b5c40f25eb5505e57f807606fb3b61fab79658c70010798bb3237",
+    "pcb/exports/board1_braking_resistor.step": "656cfddf23afd5d17504e7b3a80b8f34ebd50b5d2377a8cc503843c792bd76e5",
+    "pcb/exports/board1_copper.json": "20cd10c1d2b4318b42e7c3b726dc8ee8f916dc8724e311250b192a0bfb96826c",
+    "pcb/exports/board1_drc.json": "b9af89e6c01447656f55376e276a1cfae6780eb6850e3e81e13aa76572593606",
+    "pcb/exports/board1_erc.json": "9dce3c9368e7ec9937fcd5b199fbc5a7728a074e6a9159afc120692c61207f1a",
+    "pcb/exports/board1_fit.json": "19467720fd236a43a3349dc0252772b22290c807d8eac776ffa1234447b4364f",
+    "pcb/exports/board1_frozen_interfaces.json": "c1e24d665485068e5a6175ac52ce18c09b9969605bf5366f6269774b883a704a",
+    "pcb/exports/board1_pelvis.step": "7d4ef058b6dc65aea2f3957259eb582e7bdec8323df519898a22a4b8519c80e1",
+    "pcb/exports/board1_pelvis_3d_installed.png": "68d10fa9c86566453c18ddc1ef0e93ed83a404c0e3b9501229688f07a3cd9bf3",
+    "pcb/exports/board1_pelvis_gerbers.zip": "074173d7dfd56154b0cb8e87934bbea640c08551b426f9c07262fe2ea47e18af",
+    "pcb/exports/board1_power_transient_report.json": "f4350ef6e78fe4dd7e61c1e4e377bab7e2d32d4b2bec4ae4bdb81646ea2c2adb",
+    "pcb/exports/board1_schematic.pdf": "9b7ae59499358fd1270754b530820479cad2fba8b0393fd686746705978e4ce9",
+    "pcb/exports/board1_step_models.json": "e784d54dab1949276d0f3474fb83d4562d8630307fd4ccd9d35d0bbc13c5e536",
+    "pcb/exports/board1_top.svg": "6c6a30ebf20d106613894faf6f5b903bf6a85a8e357ddf5fe94c17295922c6d0",
+    "pcb/exports/board2_bom.csv": "a73f8ca697366851adbafc749a75af57cb5790d8afe2b93c1e1b90f7b290479d",
+    "pcb/exports/board2_drc.json": "2f89ef37531b0cc2a677bfade972d80f576e54b88f809149fa4f95ee808ef883",
+    "pcb/exports/board2_erc.json": "3b98da438e033d1fc5af4f8ec7cc4aca6ab9d61ba65012748ce440f9121a0337",
+    "pcb/exports/board2_models.json": "8d092fbb4bb04eb30e35f070303c51e00b1fbcb8aaa95c1e0c89743d4ab7a98f",
+    "pcb/exports/board2_power_brake_block.csv": "a73f6098b8b21b71d00d43f96c1e1934b7fdf23e7fcfe19942797946a9b097f1",
+    "pcb/exports/board2_power_brake_block.log": "8997c6513bf462a6960686d05ad0dceb004706c88e8b3dcb032425e4b04cc4dc",
+    "pcb/exports/board2_power_brake_block_precharge.csv": "91a70330892be021713697274e9b612a57fbb7f9de2d7a51e54f9e0889499e42",
+    "pcb/exports/board2_power_brake_max_highref.csv": "6e94aec9062d9b1aa87557a24bffad1db2d41807bae4669569e2b43a03a2a002",
+    "pcb/exports/board2_power_brake_max_highref.log": "799556b0bbaec3ca784a532c07c5e7176efbd17c06a30b8e460f2cdaf6d9a15c",
+    "pcb/exports/board2_power_brake_max_highref_precharge.csv": "e262492874e5edabda2a2147480028a3096e5ed6bdc2f9ea947eab4ae074039a",
+    "pcb/exports/board2_power_brownout.csv": "1908837d67bc9a816838cc3d93b7d9a9efa6838a7ca7a08433e6c9c1a2bd0729",
+    "pcb/exports/board2_power_brownout.log": "b09cc93e7549fe78a8fcd676eeccdaf881ee77adfb68bfc6a80aa0229e2891d5",
+    "pcb/exports/board2_power_brownout_precharge.csv": "be139b34eeb40793557a260c5a4999ab1417d15aa826fcee4b12fbe9e9d0516f",
+    "pcb/exports/board2_power_combined_contact5.csv": "6e110d8149e6e6c8f1c78776d62c52e9851d005e93e3adc4ac3c42ec2b0e7bd0",
+    "pcb/exports/board2_power_combined_contact5.log": "31db3c36b3a9b50f4bcff3a700562aa7bf6125a093f22b0b40a6adeb2a931bf6",
+    "pcb/exports/board2_power_combined_contact5_precharge.csv": "d0d26110199995c54946429492358ee238297f2b30fd50c3d7a4c9471cf308c6",
+    "pcb/exports/board2_power_combined_hot.csv": "4f2c02bf95786d2964463c7f0b4337012448cef02ef040cdb2cce9b0579934b2",
+    "pcb/exports/board2_power_combined_hot.log": "230decaa6e8153f7a4d9aba5d7b2ce25613e7906b13d3815f08afe92c120eeb0",
+    "pcb/exports/board2_power_combined_hot_lowref.csv": "42f653ab1823e305e0c92bc68007be476a6dbdbdfd86d9d638efb6836741cc23",
+    "pcb/exports/board2_power_combined_hot_lowref.log": "c7b8cdae028d7d1690248df9edb70b7d2123f1d07c903d15524a33426e1f5ee7",
+    "pcb/exports/board2_power_combined_hot_lowref_precharge.csv": "84c40a08a07bd2805e399ee93a3f5480197b955a96bacc392d1b255de13ba106",
+    "pcb/exports/board2_power_combined_hot_precharge.csv": "da091f4aa1f9aff601d0599232b79ea44363d35fb0911b3fb68ecba1b72a86b2",
+    "pcb/exports/board2_power_combined_hot_preload_lowref.csv": "156e6f9ade1475b174e6f8c21bb6a2cc77920b941fad98079a4df6333d0abb8c",
+    "pcb/exports/board2_power_combined_hot_preload_lowref.log": "e2cd1f787c41d11479e885547c9644c338623e29249ee342060b6275306ce43c",
+    "pcb/exports/board2_power_combined_hot_preload_lowref_precharge.csv": "9ac95f8960786e83c9f1c2c684eded442b3fd0a72437046944107805f186b75e",
+    "pcb/exports/board2_power_combined_lowref.csv": "132bea46976154b9715de3bb9eb1b2de3b6d4a6c10890a4c22fd20f947956d9b",
+    "pcb/exports/board2_power_combined_lowref.log": "d3016acaf4430c3ef830b205daa82f0c4368c0303166aee26fbf40eec5eddc29",
+    "pcb/exports/board2_power_combined_lowref_precharge.csv": "a890a0bbc026bcc8f386221aaeb4756fe0efe32b2936e1f8fcd3ce04748cce18",
+    "pcb/exports/board2_power_combined_max.csv": "6ab3419a2d4a59afa751f6bbf7d463616d0342c532b2cb811eddcff7f9bc85ea",
+    "pcb/exports/board2_power_combined_max.log": "3c33de76567f94dccd690109dca2b9985c0910188ff71e2440aaf4a4c8c535e6",
+    "pcb/exports/board2_power_combined_max_precharge.csv": "ed705a3d0cd556f1df8e08ac59894f1eab931bd04d2761c7cf0e6d89945af283",
+    "pcb/exports/board2_power_combined_preload.csv": "d7e732381fcbaa3684732eac27029a4d980b2fb24e577b7cf6a9521e3adcdc40",
+    "pcb/exports/board2_power_combined_preload.log": "e58cf118f59978e496b39afa22fd4ab8d4e72b9eef43425f6ebeb124ad6a84bb",
+    "pcb/exports/board2_power_combined_preload_precharge.csv": "1169eda1ebf5b72062b63568fa64766e6b16092fda4db2936bb5ff9ffa73877a",
+    "pcb/exports/board2_power_combined_terminal.csv": "885d3b4bf4a970658d33d6ab38d65c3ae5aa3468def4737e5cd8eea7ed1cae6d",
+    "pcb/exports/board2_power_combined_terminal.log": "fc068218ffa70c298e921abc9d409754d0f7c0779c2c6c86adef3c6389f28920",
+    "pcb/exports/board2_power_combined_terminal_hot_contact5.csv": "d9f68e67c6e90ad2e4317f103692dcd88e29cd4c024c217d86d30fa4651a0250",
+    "pcb/exports/board2_power_combined_terminal_hot_contact5.log": "e75e6e3268b859f525b2fb939d4db02a48174b360a83e7247238f3e88d504f9f",
+    "pcb/exports/board2_power_combined_terminal_hot_contact5_precharge.csv": "119c0911dbee57f9dff26a91993b34786b5fda4398c5c21975f4af775a16cf01",
+    "pcb/exports/board2_power_combined_terminal_hot_highref.csv": "8e98646b1eb00c0bf7f7b5d53b5caad32028f96b625a8fbe3b8c68ab061302b8",
+    "pcb/exports/board2_power_combined_terminal_hot_highref.log": "65991e19237e523cd9f7275a18e116fcc95c253d0d9de4deb9a1a80759b5607e",
+    "pcb/exports/board2_power_combined_terminal_hot_highref_precharge.csv": "feaee2264c8240d140f9a81428b904a7469d22e14d2857cadbc9bc90d4b0a221",
+    "pcb/exports/board2_power_combined_terminal_hot_lowref.csv": "d97e014c48992ba20cb340dc8dcafd6ca30a33bb7b7de01216d44887a5eb9def",
+    "pcb/exports/board2_power_combined_terminal_hot_lowref.log": "84a16eafe164ee256c2fef4afdd5d5e294246e588d47bfba2c292d6baf1d52b4",
+    "pcb/exports/board2_power_combined_terminal_hot_lowref_precharge.csv": "29d9e52eb6495b2835125b9303458e2c915770d5c7813ad18e8d961b318b8552",
+    "pcb/exports/board2_power_combined_terminal_hot_preload_lowref.csv": "982d069f05cfaa7ade2f69ec8b1a61fb55ba0d4024be5692d094ab10c3555a73",
+    "pcb/exports/board2_power_combined_terminal_hot_preload_lowref.log": "3e8c02c22153388075a79e6d9960cbc1d1e842eae055106761479aa80c40cb50",
+    "pcb/exports/board2_power_combined_terminal_hot_preload_lowref_precharge.csv": "025099a489f0662540ab4abdbce6d63cc7f5841ae06dc630a10c2f635476add4",
+    "pcb/exports/board2_power_combined_terminal_precharge.csv": "5d5682439894257bc7693a5b89a8295141018f0747c3d2113bd0cba297bb102e",
+    "pcb/exports/board2_power_combined_terminal_preload.csv": "41ce3d5efaf7cd45eb647ad0bedc8684515a2cc47a9fd0953745eb517c2a2696",
+    "pcb/exports/board2_power_combined_terminal_preload.log": "46c7601466b91df742b7c84bca940a1673eafe89745fab0e33beaff587e2f67b",
+    "pcb/exports/board2_power_combined_terminal_preload_precharge.csv": "6960b69b071eff6968503c5d05f160a4e320d6c37407d39c5d51959a36cbd7de",
+    "pcb/exports/board2_power_copper.json": "bab6b5a8d0cd49dfda5550aeba6a4c08d5566d61523cf76712c60131a8068062",
+    "pcb/exports/board2_power_derated_ocv.csv": "30edf171448d379bf2feaa1527d4043a1b642cd5ee1616a6068096607d554815",
+    "pcb/exports/board2_power_derated_ocv.log": "049bee0f677a250e28f18bd744a76f466ae7c2f77548464086b0764b7619bd01",
+    "pcb/exports/board2_power_derated_ocv_precharge.csv": "fdeb7f175f7cf8e1597fa41a8f4a0f0eb1822f3c4db4458c7ae78769f35cf93e",
+    "pcb/exports/board2_power_nominal.csv": "b11ad0c345e86004ee04198de129e6de6d6664135bb4a56ed3632deffad6e832",
+    "pcb/exports/board2_power_nominal.log": "c024308f5fc22ca304cbafa3a1a320d95eaac46d0db35d76df1e1609e59b17bd",
+    "pcb/exports/board2_power_nominal_precharge.csv": "be139b34eeb40793557a260c5a4999ab1417d15aa826fcee4b12fbe9e9d0516f",
+    "pcb/exports/board2_power_pass_through.csv": "2b56fad1bf08a78b9bc59dfb6e1abaa0652a12cc7b763bcbac264e2e2d2131dd",
+    "pcb/exports/board2_power_pass_through.log": "415f134c2a7dbf05e0c1b473fa4a31cb43d46c8c763ecadbf08ae626f770be69",
+    "pcb/exports/board2_power_pass_through_precharge.csv": "dbb7bdef2116db2be9632cda91bbb5a33936f705e7aa62aeb3cf14cd5593b331",
+    "pcb/exports/board2_power_review.png": "ac5438cfe39726697ac9cb2ecca995a7b13d1ffdf320f19e904d22f072f29e06",
+    "pcb/exports/board2_power_soft_start.csv": "d52bf1174434971c05fea5865f00e0db411724b5cc9f567b5e514e6362a83ef2",
+    "pcb/exports/board2_power_soft_start.log": "ab1bb1600d86a4daa0f913423f4fcd242d74aefbe28e5b3f66465e6057f20f16",
+    "pcb/exports/board2_power_surge_ocv.csv": "3976b2d997fba1ea1f5a927268a34547c8d483776bd05b27b11d60350c6181d7",
+    "pcb/exports/board2_power_surge_ocv.log": "f4fe92e891ad5f8431ad27c602c796aec8fc382edc9f7a94f8085427f6125a4e",
+    "pcb/exports/board2_power_surge_ocv_30mohm.csv": "4714402990db2ec45802195a0ec991473daef60b27f3df747e30c58e6a1426e6",
+    "pcb/exports/board2_power_surge_ocv_30mohm.log": "ef936de26ca22e5ad6f979fb659c62613e77bf9c5f3218e5d29980075bbdb4ef",
+    "pcb/exports/board2_power_surge_ocv_30mohm_precharge.csv": "f97a888165d49c2a31072da34cc546c443f67cf1d7b71e2ed97a3490504a19cd",
+    "pcb/exports/board2_power_surge_ocv_all18.csv": "9ffe18e24cca4aa4ba8bc952d02d3b37ab59dd6aa3a309ba19a3d7ed51b8b726",
+    "pcb/exports/board2_power_surge_ocv_all18.log": "4ba5ad3b6d855492b660dff53e1977e08860b593833fd96627c8989b9c8355ac",
+    "pcb/exports/board2_power_surge_ocv_all18_precharge.csv": "bd9a5ce2aace776aa35e4bad6640a25e6ff90f09e1592b0c0e0733a5e68fe5ef",
+    "pcb/exports/board2_power_surge_ocv_contact5.csv": "a8e7ec2af6508db3dcae669972905855325e560da7f60ca1555f8fb26162583a",
+    "pcb/exports/board2_power_surge_ocv_contact5.log": "2f468e227f1ef1dff3f0f4e4fae67fadf5f78f0bb5247663e4c645a22954965d",
+    "pcb/exports/board2_power_surge_ocv_contact5_precharge.csv": "d0d26110199995c54946429492358ee238297f2b30fd50c3d7a4c9471cf308c6",
+    "pcb/exports/board2_power_surge_ocv_micro3.csv": "2cee8243483eb1433da235503467897a0e58bde1869b83bc0c798ec76f1b1f52",
+    "pcb/exports/board2_power_surge_ocv_micro3.log": "2503d1e1a2a42040813bcbcfbb432f053f6f34c33f143fd03b66afd6c34d4b76",
+    "pcb/exports/board2_power_surge_ocv_micro3_precharge.csv": "049c4407b3e7ca749e4e40ec3ada078c15142b24a7d08b05990b10b69b795e65",
+    "pcb/exports/board2_power_surge_ocv_precharge.csv": "fdeb7f175f7cf8e1597fa41a8f4a0f0eb1822f3c4db4458c7ae78769f35cf93e",
+    "pcb/exports/board2_power_surge_terminal.csv": "e92683bdbd3b8b67e99c28175cda5609ee1bcc8f0f2c4319582177f16f0aa830",
+    "pcb/exports/board2_power_surge_terminal.log": "d943a1ec9b8142c22c92f1477bf06d7a24aaa083c7fb7b8a355f1332f3434612",
+    "pcb/exports/board2_power_surge_terminal_precharge.csv": "452287820f6bb7d0f5f633bb30c0760f574ad50153ce0f6552d2de580bcfa002",
+    "pcb/exports/board2_power_transient_report.json": "edc5b2f78b5928e94ab2fb0c9c23b28ed12eef4851eed0997728e94a842990cb",
+    "pcb/exports/board2_power_upstream.json": "e8570c4cee252babdeba5ba30dead061c08fe6d8fa86dedd3628065f3f0464fa",
+    "pcb/exports/board2_schematic.pdf": "d2aa1d2000099ae2125e7c230f09ead7b3777a6ccba2ba6ab556638294d4fdcb",
+    "pcb/exports/board2_schematic.png": "52a72ca9c81cdb66d697f223bbd529a498c0339be45ce187d6aabf87a5f78875",
+    "pcb/exports/board2_torso.step": "59c00b997a21458e653c63535e1e7a0a22fd98af6631eb9f8a26e42392b5f44a",
+    "pcb/exports/board2_torso_3d_installed.png": "745d76247ae0483906a3727371190e7a8367c002baffcdcb5959c5a895261d4f",
+    "pcb/exports/board2_torso_gerbers.zip": "e1da94d05d2033da53f52008b5b1f1c341c7db379306a6a2d09bf397d67ecd47",
+    "pcb/exports/board2_trunk_section.step": "aec8021bc69e38a6f147d75138b306daf49576f4b8354d20e7059ff7b20d7614",
+    "pcb/exports/board3_bom.csv": "1887b2a84f69920fd57553423a2d6c79443b246ae2f28aaddd792f01fe5358b6",
+    "pcb/exports/board3_carrier.step": "1276f785f9c30e131522698803fff69d564c738668f4f5f6f024f0b989528b09",
+    "pcb/exports/board3_crown.step": "e2e05a62e9576098733e78900ed6667a1f2984ea452194c19027671fd6cd1d37",
+    "pcb/exports/board3_crown_bom.csv": "74a6808ed64e27f044b87ad308f5915f574ce0d86e705bef8fa966de7bf693e4",
+    "pcb/exports/board3_crown_drc.json": "34a6075aa73d268a7fff803a2a94b86622efc5d78cc4eed26f234e8e0f78912e",
+    "pcb/exports/board3_crown_erc.json": "746d045a704ebbc85b10f0a0e16ffc40f55c3fdfc7d23c9ab701893955c7c57c",
+    "pcb/exports/board3_crown_gerbers.zip": "e8c27d3b94790968646c8a6fbd2dfee9c46705d57268e3dc6d363904ea694707",
+    "pcb/exports/board3_crown_models.json": "2ab0750d83aa0a0376d8d905caa914c1d595a4197551d598a8d54389e76dc1d1",
+    "pcb/exports/board3_crown_schematic.pdf": "748cca285f88139d4251aaeffc6065f3568c93b4ba7114c72c872e9818fa00f9",
+    "pcb/exports/board3_crown_schematic.png": "2dd64aaa9447ca92cc957d20d9f9dcddd7095ab5f49ad510fc37279662e06bfc",
+    "pcb/exports/board3_drc.json": "62ab2ce374abb78b085fc78aa8f0d036a49cdb09e7f105b3e3cdc1f36d8c5c85",
+    "pcb/exports/board3_erc.json": "3c645481a1e20bda867256f32830fbf203c114c4b2ac7c3f1c5a0d40f2556c85",
+    "pcb/exports/board3_head.step": "16f79195a9b1dd943bbbc91953572adb2f5544ce8dd381787b5a3b69a380ffe9",
+    "pcb/exports/board3_head_3d_installed.png": "ab077527e575c9c0ddb971c1bc413b80839a2f6de7323c65f5d1f843e0f86595",
+    "pcb/exports/board3_head_gerbers.zip": "5308f52541e1a693c67cabd671132d965d06e4e61a89bbcfd531905b3590b770",
+    "pcb/exports/board3_mass_report.json": "66ba83538f6abc88ed3a34fdf34365792bd57a38222a08d990efce093505ceca",
+    "pcb/exports/board3_models.json": "afb1ce0e3b741766c6d4dea41e85d886a668274e30c822dd3a3a8e4de3d07276",
+    "pcb/exports/board3_neck_packing.json": "2c2fb1e42c5708b92b5222edfe8a083889b1715a1c6255b55e141788eccbd1ab",
+    "pcb/exports/board3_neck_section.step": "c8d7c41066aedfa0f322e87f1f8d6983b6d8b59522e446c513c942bb19738a70",
+    "pcb/exports/board3_schematic.pdf": "124504d1e6d353c3fd4ac17694968ff9106a0fc2f43e35a516f80c9ded6b0334",
+    "pcb/exports/board3_schematic.png": "0f6b6e45015ba4c01df475bee8e11198a55da2c7e695759e04fce3abcbd7482c",
+    "pcb/exports/brake_accept.csv": "11dc5bcf62e82e2ae378cc8732f9facb742315f37b21f845b6e05673e46e0100",
+    "pcb/exports/brake_accept_ngspice.log": "afbe83262136c834fbc6f150a4c7dfbbf14cf00d108170c47426536de2eb930e",
+    "pcb/exports/brake_block.csv": "a911ce3175a639ed1d1f5b7c4f8ec8496a30551aeb1fffcc7863117b995432af",
+    "pcb/exports/brake_block_ngspice.log": "314a91aba59d5e2f2c7b32af2c18d36ae0561fe1a4702c55d97a38e41a15af04",
+    "pcb/exports/gate2_complete_fit.json": "fc8fc450c81cdcd48cc0129cfc96f6ed93ff8864845e62d2c760341a150402e4",
+    "pcb/exports/gate2_interfaces.json": "f79b680dd54eb24a3fef2dd0f01b2330a87d8c6f34b87b9676cf32b322a3e3c9",
+    "pcb/exports/gate2a_status.json": "b0ab2878f2cc04c175115ece06e5778ec1f9e18ec6495187b049e9488f18bcef",
+    "pcb/exports/passive_only_diagnostic.csv": "4bf051bb86dd8a65d038618e18bd36c32d6026fb55f7843a75633e9985f8ba42",
+    "pcb/exports/passive_only_diagnostic_ngspice.log": "0c6e8b6100a43029d6dc19bc5fb066fb9d6199bf036454c487c7ec4bf9857cee",
+    "pcb/exports/stand_all_servo.csv": "81e8ce99d1459b9399c0fe70a7bac10da73864a171ff97192b57aa817731aab5",
+    "pcb/exports/stand_all_servo_98pct.csv": "911a2cfdc3dc8449e4788faf16cb310dbefb43d9ef4b32e321006476cb3e3bfb",
+    "pcb/exports/stand_all_servo_98pct_ngspice.log": "ba5de5b70155d8425b6c83eb70bcb588d956de0624a7f8ad2548a006a8ae1908",
+    "pcb/exports/stand_all_servo_ngspice.log": "959a1bb9ae5110eb16c751c91394bbd1673be7d93c6505e7ea089af908994d1a",
+    "pcb/exports/stand_split.csv": "ec93e010a71a1d8107b61b59973d46ba0031836f85f120bd1268502277c3b664",
+    "pcb/exports/stand_split_98pct.csv": "68e8f96b5f5d0f6bf03c71d869be12d36ef3a6225016aac2bd4c8ca82a552061",
+    "pcb/exports/stand_split_98pct_ngspice.log": "08b70f2c3c8d020b71ec28ea65775768df82420c2dddf07350a4283aaffdf131",
+    "pcb/exports/stand_split_ngspice.log": "ecb5920ed72b2ee1f30117268f3d3f4868d56719fbbf1b048d71ee2b11aca12d",
+    "pcb/exports/trunk_feasibility.json": "d8d7179bfa243034eea8a34eff310fa7078b46d6d991a729a2ab383f43328ae6",
+    "pcb/finish.py": "6de47fad2e7a224ab1283e825c5d94b7d3930093975566129f96b7d96db4c6f0",
+    "pcb/frozen_board1.py": "7ef294d74af35fc3c6b6021dca0e4eb5d3cc663b2263b494304ba01866edc521",
+    "pcb/gate2_auxiliary.py": "a54757a32b9a5a5bfa861d95c4016b997adb129f3e5fe479048db07b69438458",
+    "pcb/gate2_interfaces.py": "042585be16b30c02c6e4895ccee053f2155c43cfb2f6fc91183a940ff5540571",
+    "pcb/gate2b/board.py": "fc0a3763fad3bfad00bcfdaaee7a0d01a54c1538a1a8ebf4828b64d89860b446",
+    "pcb/gate2b/context2.py": "d2838091b8e317233709266978d722d0144449206cb2c558d6125ccbf1b89571",
+    "pcb/gate2b/crown.py": "e8d085df1d170b22d34f8a45da6c80c67cc2c83078dbbd43bc6575cbcc37f7c3",
+    "pcb/gate2b/export2.ps1": "af0bafc0ccf7621f02c74502711a3cdb51061cde5d6b057c836f3016bb41f50b",
+    "pcb/gate2b/fill.py": "5a15d76794ce199084d94598f271cae352cfad860067072ae09300097bd4c61f",
+    "pcb/gate2b/grid.c": "7f04f63ebd1ea28931bd8647c58f2a070539e8147db7cf0b3537069aedae4d15",
+    "pcb/gate2b/hub.py": "fe7fe34aad438207485a5040f90bffa2ea8a381094cb692cae294cb6731888e6",
+    "pcb/gate2b/io_blocks.py": "79ebe54c79d3972d6985c4ae500e60c620b508ae652a55a9cb5ea55f5b4cc48a",
+    "pcb/gate2b/layout.py": "98cbd6066000bc7316b233d859e3068a43206a104035bd8d33d305c6014de0e8",
+    "pcb/gate2b/models2.py": "5723600da48c55323e5c9174c7616d03adef7e9b0523574cbb23ead483eed381",
+    "pcb/gate2b/router.py": "81e1e54dbeb985859f37eb8839c0cab697b409937f0ac00ccee5bddef93a7526",
+    "pcb/gate2b/sch.py": "df97688052a0edd808392b514c4fb58f49bb91422b1f31d2b41bf09dadd2ea40",
+    "pcb/gate2b/status.py": "7c9223619650664bfc4bc2c224495b3f088e914166a7d4ab3b5e8cb67daff8ec",
+    "pcb/gate2b/torso.py": "2475dcb791fa29e3f084e2a2893e324ea96c1649bb065b098ee2c33746405159",
+    "pcb/gate2b/widen.py": "787a704f224dc64779a4f3f3805310ef7a79d14b8a2a195af7437883a486cf17",
+    "pcb/gate2b/window_supply.py": "95abac9fe46a40242c39bb9810ad664bdcecef8e023af83e517611aba6b2b163",
+    "pcb/GATE2B.md": "a1c28877ae0f7958c5072d1a72242d6ded54c0b0e9fe411e8cb9e9a99cf792d6",
+    "pcb/gate2final/bom1.py": "ded8920af8fdc64b842f09a36599f4362e63ea52a862be234c631f53b634cfe0",
+    "pcb/gate2final/budget.py": "119f3980f1e5f264161a6bde60507fc5c90f7330d199eb602d606c2563e1f0b6",
+    "pcb/gate2final/protected.json": "c0689b2e194214830e0603b83e0fedb79afc1376a418a49ed701c55b0297fd15",
+    "pcb/gate2final/snapshot.py": "de62bda444c756d1dca33956304f7ff18e4eb87acb128358adf57bac069069a6",
+    "pcb/gate2final/status.py": "50a60ecc2cd373bee0471c23aa00a4a428d865fcbb78423bf47e2e7c86fed1f6",
+    "pcb/head_satellite_board/alice_head_hub.kicad_pcb": "ff3e171f01518032cebf7313dd0991a6c3cef4f501cb2cc228cb509912b3f502",
+    "pcb/head_satellite_board/alice_head_hub.kicad_pro": "a9877adac8bae54db565d8840d7824a434b3b9d0cb7caf6dbc2cb1ac130a751c",
+    "pcb/head_satellite_board/alice_head_hub.kicad_sch": "35d210f8bdb57fcfc2bb5381ac35c676ba6fe5274993ae6fed1ba7fae2018696",
+    "pcb/head_satellite_board/crown/alice_crown_touch.kicad_pcb": "412d4dbce6056691b8cfbacbbc01106032c972f9f90af2db29965feff0a54ef5",
+    "pcb/head_satellite_board/crown/alice_crown_touch.kicad_pro": "a9877adac8bae54db565d8840d7824a434b3b9d0cb7caf6dbc2cb1ac130a751c",
+    "pcb/head_satellite_board/crown/alice_crown_touch.kicad_sch": "67a2c0269e05878baca2a82794e6f8feb4e9dcbe8979183fc535a71b8464b4d3",
+    "pcb/head_satellite_board/crown/fp-lib-table": "a63c5ebcce215d29b8c6a845987134a68649976a31d57c1520622139d7cd822b",
+    "pcb/head_satellite_board/crown/sym-lib-table": "d51a10b4d64d53dab49de539d796cb922abc092b9cccfad6b0623ba668036e72",
+    "pcb/head_satellite_board/fp-lib-table": "adb6387c94f76b3e48a1e4a4d31b39caf2c453479fa7b32b5d4b18e16ac2a538",
+    "pcb/head_satellite_board/PINOUT_BOARD3.md": "51eae68c1ecd279b2d689267acaf5ce1a17b702df501fc7145a5edce359e8492",
+    "pcb/head_satellite_board/sym-lib-table": "18c3e4545fb310881b80814d76c68666b00e61a5d931a023ef879c30d9e73dce",
+    "pcb/ltc_symbol.py": "2f4c5808e37cab8b7c95fd44cea2edc026063db8c21947c2cf7edbc0b78a3bff",
+    "pcb/maze.c": "b44fea7a588db4674a98c40c0661c21fb03b7b6c26b557f1c60db4977a8c1b51",
+    "pcb/models.py": "a183da03400551335e05b384a9efc93e8b2ce2ebd887ea8a7af0a1b9e82c1c17",
+    "pcb/patch_copper.py": "6a6a30f9fe0c8364843c57f2d5d7c4822dc85ce6399ac0ccad4de611bf34fb7a",
+    "pcb/pelvis_power_board/ALICE_B.kicad_sym": "b7274f6409d0d9a7afd629c3fc9e1f259a26b7ad3e20e897e402a31cc77c53ad",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pcb": "9072f0d951a0f31a0515cf6ad96a403740d2840842ae11397cde3ab4a7232e45",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pro": "a9877adac8bae54db565d8840d7824a434b3b9d0cb7caf6dbc2cb1ac130a751c",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_sch": "4e2218c842a0629328f430c527719e90c16554772ae96d28ea9de6c889fd25f7",
+    "pcb/pelvis_power_board/fp-lib-table": "8fd27485fc6a670f52d5b7f4df3d6018110ae56ce59e4640baafeb7945e02c27",
+    "pcb/pelvis_power_board/PINOUT_BOARD1.md": "944e708fd9b046bd48dba2e72bb1f6a3f41cd52e40aaffa6bbbe1ac78a9f1672",
+    "pcb/pelvis_power_board/sym-lib-table": "26d4ee7c2fed164621fffd51b68e1c58f6f428845465e7c6853b52a376c422cb",
+    "pcb/place.py": "9e77242aacc7d5b8f4695aa72b5052a48ba8bc1f791d0dbbfb02f06050d05616",
+    "pcb/plane.py": "8de832f2de736b100a2ad8d7910d534dc89a3cfa38ef6b46f4244ce0f3eddb0b",
+    "pcb/power_tracks.py": "b44b803608041a1c25db76b9b55eaa0a7d3a44474d0693e25b5ebceb09ae1c07",
+    "pcb/render_gate2.py": "02ced07b1a778143fff90cdf86d59a154beb43c9c4f3de3df898d65ecdb92bd5",
+    "pcb/route.py": "5b45e3089d2b6ade1c853cf105cf77002ba3e73bf2c4b350babda0176e5b8977",
+    "pcb/schematic.py": "bf44f9916e18aabcb5755692209b360255fbf952abde76b44c6bbf0ea0890279",
+    "pcb/spice/b2_brake_block.cir": "23d1f142bf6c79d6682e2d95877c9973b29cb7028997ad7545f5718addcb0f2d",
+    "pcb/spice/b2_brake_max_highref.cir": "a73a49bff0b679751fe46f122e8ac3ff4a83e86a16986bf3764fdd3fd85d1401",
+    "pcb/spice/b2_brownout.cir": "ff9537aa9e1401990144ac628d3c5838df02e2e02b55d12bddf344dff64d24d6",
+    "pcb/spice/b2_combined_contact5.cir": "b95a36d6a59c466b7e194a88b034d15a8eb64f0b2b3bb9d0bf8b28838319650f",
+    "pcb/spice/b2_combined_hot.cir": "21745c5bb2235ccef03d8db6303483ab55ee5f6301150657c52e6cd1fc05ca24",
+    "pcb/spice/b2_combined_hot_lowref.cir": "55059cf9e6859961ef8d681fd67abc9d2d61baf7916fa2209da6f7a02346b10c",
+    "pcb/spice/b2_combined_hot_preload_lowref.cir": "eb81d744788fb6278b604e5f7b28d8dfa040d856c0cebc9bc1eac1d739cbf340",
+    "pcb/spice/b2_combined_lowref.cir": "c6111c83be01bc011d5e59deba3f823a1a1b0a66ace1f3f39c5736a5c3a2e329",
+    "pcb/spice/b2_combined_max.cir": "cdc04eefc8f2e3720e24081381a17872f6c118fe5852c91bae0fcc6c88eaa87d",
+    "pcb/spice/b2_combined_preload.cir": "af497974d0aa50db9688aac12f55a5b286bad7a43d3217c5ec75f41b302114a3",
+    "pcb/spice/b2_combined_terminal.cir": "3fd9125f80848be28d9a6b90ea7ba8fdae04bb463160c4dff095c1a99ca2c4d0",
+    "pcb/spice/b2_combined_terminal_hot_contact5.cir": "8188822cb83bc7912c8cf9ffef26c8ee74e980244f507c1efbe0534578c99d19",
+    "pcb/spice/b2_combined_terminal_hot_highref.cir": "e6d728201c6302f77f4d7de6339b82d9663903e529c6725ecc228d9ac4432efd",
+    "pcb/spice/b2_combined_terminal_hot_lowref.cir": "f64a8db89ca4b58956372962a1c7a95a25da8098236884b37e4c7a31b398fec0",
+    "pcb/spice/b2_combined_terminal_hot_preload_lowref.cir": "023afc468d7397cab34b1ddefc3a3842d57f3cea04d6b845d486f03b5d5bdcea",
+    "pcb/spice/b2_combined_terminal_preload.cir": "27e4c4d229025d46f06e7a8af39070603ef7c8cd4db861cf25c5275fe1e84fed",
+    "pcb/spice/b2_copper.py": "ca444754136a18f057df132aa421f9965c75af8cfd5a66ef9b1c843b9fdeb6cc",
+    "pcb/spice/b2_derated_ocv.cir": "91e12c87402dba045b92b0344871a0f36d6e8dea3a3f2bc8c22865f00829728b",
+    "pcb/spice/b2_nominal.cir": "5b8adbc878e88364710030dd3aa01de1213f60b2f052bfa573525a9d7f2dd0c5",
+    "pcb/spice/b2_pass_through.cir": "a913f091ea9deb5fa489254028bbc10bda7df47451ac3e438fae5e22d2512787",
+    "pcb/spice/b2_plot.py": "ef6ec94156f477604102619aaf0d688fbc63a3aefab4ef0d98fba70858b4e377",
+    "pcb/spice/b2_soft_start.cir": "dd3b10adfd3e02d28efd43c24d6a7eec046383b6af9782c141100cac718af73f",
+    "pcb/spice/b2_surge_ocv.cir": "3babfd89f607171d37923923dcd6f3fce95ca783c05f8f34dd722295beeed13a",
+    "pcb/spice/b2_surge_ocv_30mohm.cir": "8667cc0bd2ae3a760440dc6a9d2e8cbbe53bec9e1cc83d3b81c7ccf4725071ae",
+    "pcb/spice/b2_surge_ocv_all18.cir": "d366127f4d76d59fcf41ffdd0e78585d4df656e73012032dfdf4ae894d6e1b62",
+    "pcb/spice/b2_surge_ocv_contact5.cir": "fb1dbad26b9b4badc6a898372a9276ee2e248df1d62f51e0394c34e8268b3d83",
+    "pcb/spice/b2_surge_ocv_micro3.cir": "8546aa4cf297e8209f35f7212f39903996a2ae15d6423fc2791ba094fb7419a6",
+    "pcb/spice/b2_surge_terminal.cir": "8a25bd6e9e79b9d8726827e53c894f8b15804c396edb7b153e99068a95fb89a2",
+    "pcb/spice/brake_accept.cir": "bfc40a82e93de32840b610042923d6f4b0a5d69782b1402085e6d7cdde848d32",
+    "pcb/spice/brake_block.cir": "2760512ab49f2e4bf4c3bff4c8c8a89ef97fdb2e346ce0ecf4b86ce83e3512c3",
+    "pcb/spice/copper.py": "a2583c014b4ab6f444120d8fb40a71aa5a01338f58c098c5d99b457a089b9dd6",
+    "pcb/spice/passive_only_diagnostic.cir": "391a3792fa87a6a011fe9d4bb0016632ee6355db1b8332f520603772ce3eb5b9",
+    "pcb/spice/sim_board1_power.py": "0a8b82a9dcead308947709277fff67a58ec00964bf170da11067782de8dfc52c",
+    "pcb/spice/sim_board2_power.py": "32e36243c14b88578ce8e7d177bfa3eda83b51e4845f5758ae0dd6decf0da981",
+    "pcb/spice/stand_all_servo.cir": "b21ece4245a1c89a842aed52ce40c981cc5d1cc28a07e1390d9d445f27377411",
+    "pcb/spice/stand_all_servo_98pct.cir": "5dfe3b77b3ac1586f60ab5c4f75ca92f402d86909890657eb27032db7b4f77bd",
+    "pcb/spice/stand_split.cir": "4663994bb1cd80489987d3b280679dc6aeec895b097bc659addaba8c13d6cc35",
+    "pcb/spice/stand_split_98pct.cir": "4f0968a4f4da0c94986b790b37250e2b9dd8b1df94b118e004929dc13d58d310",
+    "pcb/status_board1.py": "5670fc220921cf018b0ace8602e0dee003267d5071a1c122ce0b10f279ee5649",
+    "pcb/torso_expression_board/ALICE_B.kicad_sym": "180766ba40d3f922b1b9a6812f7565106dae0455ea2f8f1cca487cb06c2ba739",
+    "pcb/torso_expression_board/alice_torso_manip.kicad_pcb": "c416829a6195c1f61c504e47766f2f734283035c3e3e7fd7dd3042c0e860260f",
+    "pcb/torso_expression_board/alice_torso_manip.kicad_pro": "a9877adac8bae54db565d8840d7824a434b3b9d0cb7caf6dbc2cb1ac130a751c",
+    "pcb/torso_expression_board/alice_torso_manip.kicad_sch": "f6c22b608f765f844f502d6d535f0384f93ef06158b928084c625945a0fd1432",
+    "pcb/torso_expression_board/fp-lib-table": "d59ab4cb884f7c16b9fe9d0867855c60acb006968f7240ea41ae0234f3ee6b96",
+    "pcb/torso_expression_board/PINOUT_BOARD2.md": "846e9a7901bd0edb9c50685fa17c905c203204e155d8d3fb0d26650cea9c0e72",
+    "pcb/torso_expression_board/sym-lib-table": "dc5ccf4153d7de3733206e5c39ff129175ddaa397cd6e5558dcc176480310c12",
+    "pcb/trunk_hardware.py": "a2f1fb73eb9a2697e95cef6428e62e12b6e97f8c609c81182dd3b74a76bdd0f8",
+    "pcb/verify_all_3boards_3d_fit.py": "29b92680aac6d2aa9beb34bcfa709d1769295a1da4ef1a07116e59dee29435e7",
+    "pcb/verify_board1_3d_fit.py": "fa7c96d8c82290c57a5a1bbc6fb346c88de62192001cff9988573839089c686d"
+  }
+}

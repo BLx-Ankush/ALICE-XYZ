@@ -1,0 +1,6161 @@
+{
+  "assembly": "e1831b16cb09f1f02ca921308f7ae5ab492602e7a8b4e3fc9bead3009ad1f4f5",
+  "previous": "75e6fbdb0e4d8f078da6a76a7d4ece8886e1c02b346c6335883626fb5a1cea70",
+  "changed": [
+    "torso",
+    "torso_pcb2_standoffs",
+    "torso_pcb_board2"
+  ],
+  "poses": [
+    {
+      "index": 0,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.11063075748246466,
+        "knee_pitch_L": -0.14019430991596663,
+        "wheel_L": -1.5963339269647514,
+        "shoulder_pitch_L": 0.11969741869114983,
+        "shoulder_roll_L": -0.10885224391795434,
+        "elbow_pitch_L": 0.17593855848464313,
+        "gripper_L": 0.007990913373016648,
+        "gripper_L__opposed": 0.007990913373016648,
+        "antenna_L": 0.576778253406183,
+        "hip_pitch_R": -0.024415872778551593,
+        "knee_pitch_R": 0.02623583549028683,
+        "wheel_R": -1.9957671928629672,
+        "shoulder_pitch_R": 1.9528117964998142,
+        "shoulder_roll_R": 0.008245254753700249,
+        "elbow_pitch_R": 1.3949814146550215,
+        "gripper_R": 0.02153575938686713,
+        "gripper_R__opposed": 0.02153575938686713,
+        "antenna_R": 0.4179503962494787,
+        "kickstand_pitch": -1.6402015009079576,
+        "stewart_1": -0.3749993357116157,
+        "stewart_2": -0.33675166341501095,
+        "stewart_3": -0.35383137346278226,
+        "stewart_4": -0.6238572951194306,
+        "stewart_5": -0.6024096514256647,
+        "stewart_6": -0.4655921792941544
+      },
+      "head": [
+        0.7488888469330917,
+        0.6234242343440761,
+        -9.520369486364169,
+        4.736140614629974,
+        -1.5490203178327242,
+        -4.613808411340422
+      ],
+      "checked": 41
+    },
+    {
+      "index": 1,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": -0.03017025443998629,
+        "knee_pitch_L": 0.06728421898554057,
+        "wheel_L": -0.834449609575044,
+        "shoulder_pitch_L": 1.4085494736178679,
+        "shoulder_roll_L": -0.14199577984843348,
+        "elbow_pitch_L": 0.9047279302125936,
+        "gripper_L": 0.009798563681275331,
+        "gripper_L__opposed": 0.009798563681275331,
+        "antenna_L": 0.785943493198042,
+        "hip_pitch_R": -0.1304003142114049,
+        "knee_pitch_R": 0.08534963720507263,
+        "wheel_R": 2.461626077664695,
+        "shoulder_pitch_R": 0.9685872585723408,
+        "shoulder_roll_R": -0.09377640087880104,
+        "elbow_pitch_R": 0.6550565952961633,
+        "gripper_R": 0.02419563794122494,
+        "gripper_R__opposed": 0.02419563794122494,
+        "antenna_R": 0.3330962193742011,
+        "kickstand_pitch": -1.4325583129343022,
+        "stewart_1": 0.1506574654165953,
+        "stewart_2": 0.05542122478819267,
+        "stewart_3": -0.03093600859302459,
+        "stewart_4": -0.141387543984262,
+        "stewart_5": -0.12773535626622157,
+        "stewart_6": 0.12595978012332165
+      },
+      "head": [
+        1.1947322056668206,
+        0.7200476311929895,
+        -0.27893081211330717,
+        3.7237732545746667,
+        -5.088523719261078,
+        6.3079492155560875
+      ],
+      "checked": 22
+    },
+    {
+      "index": 2,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.06729203668426634,
+        "knee_pitch_L": -0.21093022772484724,
+        "wheel_L": -0.8814598771763063,
+        "shoulder_pitch_L": 0.3256455692595325,
+        "shoulder_roll_L": -0.12118586945349975,
+        "elbow_pitch_L": 0.2762265423920338,
+        "gripper_L": 0.0241883688216582,
+        "gripper_L__opposed": 0.0241883688216582,
+        "antenna_L": -0.12570327294032338,
+        "hip_pitch_R": 0.06858114306354822,
+        "knee_pitch_R": -0.13863691957000054,
+        "wheel_R": -2.063902949360749,
+        "shoulder_pitch_R": 1.3017597708133166,
+        "shoulder_roll_R": -0.03556003508198982,
+        "elbow_pitch_R": 0.9523681095789489,
+        "gripper_R": 0.020493022517107638,
+        "gripper_R__opposed": 0.020493022517107638,
+        "antenna_R": 0.7317816173173398,
+        "kickstand_pitch": -1.5327477916423187,
+        "stewart_1": -0.5316895618411401,
+        "stewart_2": -0.46833851036347984,
+        "stewart_3": -0.5208544237973742,
+        "stewart_4": -0.39176785651570434,
+        "stewart_5": -0.4334832582507395,
+        "stewart_6": -0.46728221152642413
+      },
+      "head": [
+        -1.0582972066394314,
+        -1.1219536252988398,
+        -9.918567933452481,
+        -2.0504972135470516,
+        1.0313935974278667,
+        7.259755045586843
+      ],
+      "checked": 22
+    },
+    {
+      "index": 3,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.12803814835064908,
+        "knee_pitch_L": -0.27835418246917143,
+        "wheel_L": -3.068217683065227,
+        "shoulder_pitch_L": 2.1620476842731478,
+        "shoulder_roll_L": -0.15695715952043424,
+        "elbow_pitch_L": 1.452366471813748,
+        "gripper_L": 0.009406322214364514,
+        "gripper_L__opposed": 0.009406322214364514,
+        "antenna_L": 0.21812714342447356,
+        "hip_pitch_R": -0.01093183022179274,
+        "knee_pitch_R": -0.12728611997668265,
+        "wheel_R": 2.0080445311649457,
+        "shoulder_pitch_R": 0.7896136844847866,
+        "shoulder_roll_R": -0.007769934957967323,
+        "elbow_pitch_R": 0.4717211917467416,
+        "gripper_R": 0.005588326165477636,
+        "gripper_R__opposed": 0.005588326165477636,
+        "antenna_R": 0.6784841093849701,
+        "kickstand_pitch": -1.077270691669899,
+        "stewart_1": -0.0603549120383009,
+        "stewart_2": 0.2076443158114818,
+        "stewart_3": 0.21179288905820104,
+        "stewart_4": -0.0018195278483079669,
+        "stewart_5": -0.09631279641256851,
+        "stewart_6": -0.11376411371162298
+      },
+      "head": [
+        0.7592554631522188,
+        0.9881058967594023,
+        0.26341980260274944,
+        5.785526209874806,
+        3.954870304188997,
+        5.0753219443552045
+      ],
+      "checked": 22
+    },
+    {
+      "index": 4,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.09925082739877246,
+        "knee_pitch_L": -0.18860171637850218,
+        "wheel_L": -1.8531574073868728,
+        "shoulder_pitch_L": 2.2432734494623117,
+        "shoulder_roll_L": -0.08136519487428209,
+        "elbow_pitch_L": 1.607259822285596,
+        "gripper_L": 0.023607738931348318,
+        "gripper_L__opposed": 0.023607738931348318,
+        "antenna_L": 0.5384502944252597,
+        "hip_pitch_R": 0.04274732416993213,
+        "knee_pitch_R": -0.2195165280351533,
+        "wheel_R": 1.639553593022666,
+        "shoulder_pitch_R": 0.9417823524696447,
+        "shoulder_roll_R": -0.10729403526136871,
+        "elbow_pitch_R": 0.7127592921181244,
+        "gripper_R": 0.013825633858130926,
+        "gripper_R__opposed": 0.013825633858130926,
+        "antenna_R": -0.1521092251608314,
+        "kickstand_pitch": -0.6270241946549984,
+        "stewart_1": -0.15948638827347894,
+        "stewart_2": -0.07780958806057825,
+        "stewart_3": 0.006920289792896606,
+        "stewart_4": 0.10778357703587949,
+        "stewart_5": 0.08693965953111937,
+        "stewart_6": -0.15437724592619406
+      },
+      "head": [
+        -0.25146473159220983,
+        -1.7926869568956918,
+        -1.1731413104176411,
+        -3.3088972737461666,
+        5.040034184884028,
+        -7.590399128669267
+      ],
+      "checked": 23
+    },
+    {
+      "index": 5,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.12585535180594193,
+        "knee_pitch_L": -0.07520973685204593,
+        "wheel_L": 2.34348196975057,
+        "shoulder_pitch_L": 1.793906590555408,
+        "shoulder_roll_L": -0.06287181373261774,
+        "elbow_pitch_L": 1.1636886351442384,
+        "gripper_L": 0.014056260963199521,
+        "gripper_L__opposed": 0.014056260963199521,
+        "antenna_L": -0.04282712797079549,
+        "hip_pitch_R": -0.06413030362909328,
+        "knee_pitch_R": -0.06319454465079499,
+        "wheel_R": 0.4824119991530176,
+        "shoulder_pitch_R": 1.0429614590794034,
+        "shoulder_roll_R": -0.09761865141974771,
+        "elbow_pitch_R": 0.8073944748940022,
+        "gripper_R": 0.017240153607881347,
+        "gripper_R__opposed": 0.017240153607881347,
+        "antenna_R": 0.536809902840146,
+        "kickstand_pitch": -0.4413973887747715,
+        "stewart_1": -0.33592547208311174,
+        "stewart_2": -0.18904180674496462,
+        "stewart_3": -0.11016056541924857,
+        "stewart_4": -0.15209358686369234,
+        "stewart_5": -0.19169687485580655,
+        "stewart_6": -0.3799314261582676
+      },
+      "head": [
+        1.464028075519285,
+        0.004823014763160938,
+        -5.17471357012352,
+        0.321868202804918,
+        3.7654930412943486,
+        -7.363976896083152
+      ],
+      "checked": 22
+    },
+    {
+      "index": 6,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.015080723702054391,
+        "knee_pitch_L": -0.19393727854019285,
+        "wheel_L": -1.0985902331275441,
+        "shoulder_pitch_L": 1.5043435264894343,
+        "shoulder_roll_L": 0.07780614700585059,
+        "elbow_pitch_L": 0.9795172911269081,
+        "gripper_L": 0.005888001277043812,
+        "gripper_L__opposed": 0.005888001277043812,
+        "antenna_L": 0.649082750000355,
+        "hip_pitch_R": 0.059394376002696966,
+        "knee_pitch_R": -0.22498048264914883,
+        "wheel_R": 2.515925408362196,
+        "shoulder_pitch_R": 0.7808621771374953,
+        "shoulder_roll_R": -0.11269851536009778,
+        "elbow_pitch_R": 0.5035108989165744,
+        "gripper_R": 0.002323216125663413,
+        "gripper_R__opposed": 0.002323216125663413,
+        "antenna_R": -0.08307691843255863,
+        "kickstand_pitch": -0.9944455444914313,
+        "stewart_1": 0.042441018934358254,
+        "stewart_2": 0.20806655779246608,
+        "stewart_3": 0.20054740154303063,
+        "stewart_4": -0.020558107643842805,
+        "stewart_5": -0.06861674592360756,
+        "stewart_6": -0.04277574716998722
+      },
+      "head": [
+        -0.440756756811465,
+        -1.7625832278695293,
+        0.988533256201972,
+        4.520747943182137,
+        2.1901909359148295,
+        -4.10067253380144
+      ],
+      "checked": 22
+    },
+    {
+      "index": 7,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.08936992472554577,
+        "knee_pitch_L": -0.2384651873000816,
+        "wheel_L": 0.5627325186395056,
+        "shoulder_pitch_L": 1.1925641866043868,
+        "shoulder_roll_L": -0.0630675732554272,
+        "elbow_pitch_L": 0.8838299042718805,
+        "gripper_L": 0.018855867193718085,
+        "gripper_L__opposed": 0.018855867193718085,
+        "antenna_L": -0.17883476075469487,
+        "hip_pitch_R": 0.20547978744294795,
+        "knee_pitch_R": -0.4528100565243899,
+        "wheel_R": 2.116969093556781,
+        "shoulder_pitch_R": 2.300031313209574,
+        "shoulder_roll_R": -0.22807005183015214,
+        "elbow_pitch_R": 1.50277930499591,
+        "gripper_R": 0.010909271148384345,
+        "gripper_R__opposed": 0.010909271148384345,
+        "antenna_R": 0.5539905995516775,
+        "kickstand_pitch": -1.6361981621892956,
+        "stewart_1": -0.19992811981307224,
+        "stewart_2": -0.22888100429443625,
+        "stewart_3": -0.30443352024328063,
+        "stewart_4": -0.5037997666414995,
+        "stewart_5": -0.5099106103448439,
+        "stewart_6": -0.2592879386281679
+      },
+      "head": [
+        0.5457919878553756,
+        -0.19360557813818868,
+        -6.99714777202102,
+        4.359634525291851,
+        -3.547348459886263,
+        1.0711769326500278
+      ],
+      "checked": 22
+    },
+    {
+      "index": 8,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.20348130616600915,
+        "knee_pitch_L": -0.43306880850587126,
+        "wheel_L": -0.07826683922176425,
+        "shoulder_pitch_L": 0.24324301977648788,
+        "shoulder_roll_L": 0.10777285490672794,
+        "elbow_pitch_L": 0.16134266041697298,
+        "gripper_L": 0.020634431064952226,
+        "gripper_L__opposed": 0.020634431064952226,
+        "antenna_L": 0.29322604712607914,
+        "hip_pitch_R": 0.19048247311670907,
+        "knee_pitch_R": -0.510473905309235,
+        "wheel_R": -1.714593722689071,
+        "shoulder_pitch_R": 1.3611306183386038,
+        "shoulder_roll_R": -0.0420990137293632,
+        "elbow_pitch_R": 0.9003278959309415,
+        "gripper_R": 0.011190526497671854,
+        "gripper_R__opposed": 0.011190526497671854,
+        "antenna_R": 0.4127679656440333,
+        "kickstand_pitch": -0.9276121124408283,
+        "stewart_1": -0.3186999024029562,
+        "stewart_2": -0.2304309594910643,
+        "stewart_3": -0.21130743208640101,
+        "stewart_4": -0.14830418038588933,
+        "stewart_5": -0.16704051892977634,
+        "stewart_6": -0.26971374748873456
+      },
+      "head": [
+        -1.8242933361262579,
+        1.9292301033746235,
+        -4.9724006122703095,
+        -0.7030735807657882,
+        3.232189592484067,
+        3.9514750646942876
+      ],
+      "checked": 21
+    },
+    {
+      "index": 9,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.32581651784097454,
+        "knee_pitch_L": -0.4564015445815167,
+        "wheel_L": -0.1913428628475491,
+        "shoulder_pitch_L": 1.4711881684696595,
+        "shoulder_roll_L": -0.03974879945172796,
+        "elbow_pitch_L": 1.111766747112543,
+        "gripper_L": 0.015445691343774607,
+        "gripper_L__opposed": 0.015445691343774607,
+        "antenna_L": 0.7260755573795785,
+        "hip_pitch_R": 0.21207792466792805,
+        "knee_pitch_R": -0.2734514210976279,
+        "wheel_R": -1.526327667501458,
+        "shoulder_pitch_R": 0.5192077174994171,
+        "shoulder_roll_R": -0.07112453664998086,
+        "elbow_pitch_R": 0.4022038854900727,
+        "gripper_R": 0.0071182707243589915,
+        "gripper_R__opposed": 0.0071182707243589915,
+        "antenna_R": 0.1932972694212309,
+        "kickstand_pitch": -0.38888539524489474,
+        "stewart_1": -0.14922240509037787,
+        "stewart_2": -0.2938103228403548,
+        "stewart_3": -0.25292958489641926,
+        "stewart_4": -0.163595106082689,
+        "stewart_5": -0.11465613850791057,
+        "stewart_6": -0.1293103996513525
+      },
+      "head": [
+        1.996713373972253,
+        0.5814189011251072,
+        -4.285892857894219,
+        -2.776512432972582,
+        -2.3536077631437364,
+        -6.555623444103665
+      ],
+      "checked": 22
+    },
+    {
+      "index": 10,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.23090370826919224,
+        "knee_pitch_L": -0.42842436514702753,
+        "wheel_L": 0.7700701030610535,
+        "shoulder_pitch_L": 0.9542510620303837,
+        "shoulder_roll_L": -0.19386521110268937,
+        "elbow_pitch_L": 0.6843839618748109,
+        "gripper_L": 0.0014992172797453436,
+        "gripper_L__opposed": 0.0014992172797453436,
+        "antenna_L": -0.001678829257896114,
+        "hip_pitch_R": 0.07938664053923336,
+        "knee_pitch_R": -0.27547994885920735,
+        "wheel_R": 2.8699834511029474,
+        "shoulder_pitch_R": 0.9485718856928615,
+        "shoulder_roll_R": -0.1367360862108709,
+        "elbow_pitch_R": 0.5743212911570426,
+        "gripper_R": 0.02284602530661145,
+        "gripper_R__opposed": 0.02284602530661145,
+        "antenna_R": 0.12282247521332731,
+        "kickstand_pitch": -0.8450588164001258,
+        "stewart_1": -0.21237497742194877,
+        "stewart_2": -0.016330281049956374,
+        "stewart_3": 0.010714716785641398,
+        "stewart_4": -0.036517632130897315,
+        "stewart_5": -0.10698755342775312,
+        "stewart_6": -0.20833047168208663
+      },
+      "head": [
+        0.0455127624421956,
+        0.7373619564685647,
+        -2.2883940653960124,
+        1.6213104835565986,
+        4.169760031728989,
+        5.654829037267115
+      ],
+      "checked": 22
+    },
+    {
+      "index": 11,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.10758203286892401,
+        "knee_pitch_L": -0.2964053177660778,
+        "wheel_L": 0.3407961697951647,
+        "shoulder_pitch_L": 1.3277167832131291,
+        "shoulder_roll_L": -0.18405211229670654,
+        "elbow_pitch_L": 0.9508336471030094,
+        "gripper_L": 0.017368752528630085,
+        "gripper_L__opposed": 0.017368752528630085,
+        "antenna_L": 0.7612149682393659,
+        "hip_pitch_R": 0.19732556979747853,
+        "knee_pitch_R": -0.2913258268420048,
+        "wheel_R": -2.8781187383739706,
+        "shoulder_pitch_R": 0.1714765864566383,
+        "shoulder_roll_R": -0.05572627777634495,
+        "elbow_pitch_R": 0.02626671521876088,
+        "gripper_R": 0.007575720916482856,
+        "gripper_R__opposed": 0.007575720916482856,
+        "antenna_R": 0.441970203847989,
+        "kickstand_pitch": -0.9025901181095158,
+        "stewart_1": 0.29384063876291855,
+        "stewart_2": 0.27212205696874237,
+        "stewart_3": 0.2720796504340447,
+        "stewart_4": 0.1660570574704261,
+        "stewart_5": 0.18265167468048538,
+        "stewart_6": 0.24799825594337088
+      },
+      "head": [
+        0.7241370881912057,
+        0.8596219474059659,
+        4.795872090623595,
+        2.229737565786319,
+        -1.69944706709747,
+        -7.927516160276102
+      ],
+      "checked": 23
+    },
+    {
+      "index": 12,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.20380131048838906,
+        "knee_pitch_L": -0.6074104860295044,
+        "wheel_L": 0.5947118986052176,
+        "shoulder_pitch_L": 0.39550020300148964,
+        "shoulder_roll_L": -0.2104120090183901,
+        "elbow_pitch_L": 0.20558970279443506,
+        "gripper_L": 0.014707728906124734,
+        "gripper_L__opposed": 0.014707728906124734,
+        "antenna_L": 0.4379193816998196,
+        "hip_pitch_R": 0.21201857374826302,
+        "knee_pitch_R": -0.31157129030874076,
+        "wheel_R": -0.9649984549793036,
+        "shoulder_pitch_R": 0.6903803537177559,
+        "shoulder_roll_R": -0.10192340698324004,
+        "elbow_pitch_R": 0.409337178456495,
+        "gripper_R": 0.0087534126669034,
+        "gripper_R__opposed": 0.0087534126669034,
+        "antenna_R": -0.15532219885562296,
+        "kickstand_pitch": -0.034231373253216235,
+        "stewart_1": 0.24223651046284878,
+        "stewart_2": 0.1006833736134054,
+        "stewart_3": 0.09971900894866348,
+        "stewart_4": 0.2918312768265737,
+        "stewart_5": 0.31168946156478605,
+        "stewart_6": 0.30960533119307054
+      },
+      "head": [
+        1.984253859610225,
+        -1.7728085046642335,
+        4.5237644377571105,
+        -4.688488185020476,
+        -3.040394397634961,
+        6.003850205013837
+      ],
+      "checked": 22
+    },
+    {
+      "index": 13,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.16169947019283903,
+        "knee_pitch_L": -0.4592083486565341,
+        "wheel_L": -2.8141438566031782,
+        "shoulder_pitch_L": 0.7007817232201153,
+        "shoulder_roll_L": -0.12508796574021347,
+        "elbow_pitch_L": 0.5755863913147007,
+        "gripper_L": 0.003146962484878885,
+        "gripper_L__opposed": 0.003146962484878885,
+        "antenna_L": 0.6613820566105245,
+        "hip_pitch_R": 0.2057468679680341,
+        "knee_pitch_R": -0.5446055031941793,
+        "wheel_R": 3.016607857047311,
+        "shoulder_pitch_R": 1.6961487916918792,
+        "shoulder_roll_R": -0.23333200178008087,
+        "elbow_pitch_R": 1.2737422992801202,
+        "gripper_R": 0.018170442116359035,
+        "gripper_R__opposed": 0.018170442116359035,
+        "antenna_R": -0.04261897322857669,
+        "kickstand_pitch": -1.4760681577520218,
+        "stewart_1": -0.21345330578192656,
+        "stewart_2": -0.22853260453851676,
+        "stewart_3": -0.18485613916677557,
+        "stewart_4": 0.042412419739817686,
+        "stewart_5": 0.037177536072431794,
+        "stewart_6": -0.11596638509888324
+      },
+      "head": [
+        1.4267881120152386,
+        1.5086571442892205,
+        -2.743661491051853,
+        -4.143364288642083,
+        1.3853521556136332,
+        6.916760474624251
+      ],
+      "checked": 22
+    },
+    {
+      "index": 14,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.22984220444904344,
+        "knee_pitch_L": -0.6082374873326966,
+        "wheel_L": -2.6388379710336256,
+        "shoulder_pitch_L": 1.4527328428688049,
+        "shoulder_roll_L": -0.016396625494247696,
+        "elbow_pitch_L": 1.038728379572045,
+        "gripper_L": 0.006226961416528037,
+        "gripper_L__opposed": 0.006226961416528037,
+        "antenna_L": 0.6974342855594615,
+        "hip_pitch_R": 0.28716792596986374,
+        "knee_pitch_R": -0.480354706922863,
+        "wheel_R": -1.2724948434825984,
+        "shoulder_pitch_R": 1.7553860947621167,
+        "shoulder_roll_R": -0.20502845921739885,
+        "elbow_pitch_R": 1.2079567831668494,
+        "gripper_R": 0.02118903433036569,
+        "gripper_R__opposed": 0.02118903433036569,
+        "antenna_R": 0.627921630978683,
+        "kickstand_pitch": -1.4036843579564997,
+        "stewart_1": 0.17540864735910278,
+        "stewart_2": 0.09274603809369641,
+        "stewart_3": 0.09093746643403211,
+        "stewart_4": 0.11084685635277514,
+        "stewart_5": 0.14331726813191037,
+        "stewart_6": 0.16960737167508277
+      },
+      "head": [
+        0.18012514801044377,
+        -0.8306263692733693,
+        2.6515386127257123,
+        -1.159237278943582,
+        -1.4672601674270682,
+        -5.3618618500105555
+      ],
+      "checked": 22
+    },
+    {
+      "index": 15,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.36651939257928384,
+        "knee_pitch_L": -0.6438644161282194,
+        "wheel_L": -1.5916743702309004,
+        "shoulder_pitch_L": 1.580673782413416,
+        "shoulder_roll_L": 0.06716872199779356,
+        "elbow_pitch_L": 1.0055037082520688,
+        "gripper_L": 0.016777276883193862,
+        "gripper_L__opposed": 0.016777276883193862,
+        "antenna_L": 0.06733852253229142,
+        "hip_pitch_R": 0.23599880849208552,
+        "knee_pitch_R": -0.5935698881670127,
+        "wheel_R": -1.3532046116672114,
+        "shoulder_pitch_R": 0.9936484073954457,
+        "shoulder_roll_R": 0.0063138678098867695,
+        "elbow_pitch_R": 0.63824420605778,
+        "gripper_R": 0.0003530485500426589,
+        "gripper_R__opposed": 0.0003530485500426589,
+        "antenna_R": 0.7246765504439272,
+        "kickstand_pitch": -1.5824319599918064,
+        "stewart_1": -0.18992458677685575,
+        "stewart_2": -0.39654749932541367,
+        "stewart_3": -0.45107388418985894,
+        "stewart_4": -0.4096952771561586,
+        "stewart_5": -0.36448620532639575,
+        "stewart_6": -0.1616152142565559
+      },
+      "head": [
+        1.64444984304758,
+        1.7607326828876197,
+        -7.050738169789129,
+        0.20343200802250827,
+        -5.55250945102188,
+        3.0951941153535554
+      ],
+      "checked": 22
+    },
+    {
+      "index": 16,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.23642151051494997,
+        "knee_pitch_L": -0.5189343621375386,
+        "wheel_L": -3.086659787872696,
+        "shoulder_pitch_L": 1.524780471138677,
+        "shoulder_roll_L": -0.05976593536055794,
+        "elbow_pitch_L": 1.0784101070874323,
+        "gripper_L": 0.0098003440908992,
+        "gripper_L__opposed": 0.0098003440908992,
+        "antenna_L": 0.2501523511525674,
+        "hip_pitch_R": 0.24698144575250788,
+        "knee_pitch_R": -0.5012652280228765,
+        "wheel_R": -1.1833121411652952,
+        "shoulder_pitch_R": 2.3065184525502747,
+        "shoulder_roll_R": 0.005482930721160517,
+        "elbow_pitch_R": 1.6832180992040666,
+        "gripper_R": 0.01945205500298042,
+        "gripper_R__opposed": 0.01945205500298042,
+        "antenna_R": 0.5408317615112778,
+        "kickstand_pitch": -1.65683707876836,
+        "stewart_1": -0.02138231317887196,
+        "stewart_2": -0.31355004905791994,
+        "stewart_3": -0.35370208125355096,
+        "stewart_4": -0.1490247824770483,
+        "stewart_5": -0.057727759091130926,
+        "stewart_6": 0.053570733760581524
+      },
+      "head": [
+        -0.005650089940638647,
+        1.6007532085649503,
+        -3.1111789205208105,
+        -3.827565505692244,
+        -5.356668937625158,
+        2.9835702011762084
+      ],
+      "checked": 22
+    },
+    {
+      "index": 17,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.23538247970399084,
+        "knee_pitch_L": -0.6624807450453636,
+        "wheel_L": -0.0009032789487219972,
+        "shoulder_pitch_L": 0.6410831068452155,
+        "shoulder_roll_L": -0.2166067259165203,
+        "elbow_pitch_L": 0.49187765497033725,
+        "gripper_L": 0.007237913742689029,
+        "gripper_L__opposed": 0.007237913742689029,
+        "antenna_L": 0.2401090958058328,
+        "hip_pitch_R": 0.31578006041031836,
+        "knee_pitch_R": -0.7477187751292582,
+        "wheel_R": 0.2937229355115569,
+        "shoulder_pitch_R": 0.3558741933737829,
+        "shoulder_roll_R": 0.034384029274371175,
+        "elbow_pitch_R": 0.19773744819453642,
+        "gripper_R": 0.008035320607034716,
+        "gripper_R__opposed": 0.008035320607034716,
+        "antenna_R": -0.0346356020472505,
+        "kickstand_pitch": -1.5771641203357243,
+        "stewart_1": -0.3900531729619263,
+        "stewart_2": -0.11910980720838871,
+        "stewart_3": -0.11616257007767228,
+        "stewart_4": -0.2955181825496893,
+        "stewart_5": -0.41327785676748996,
+        "stewart_6": -0.4194073607403408
+      },
+      "head": [
+        1.0919330731464725,
+        -0.017152690653986724,
+        -6.375466363371611,
+        4.55576972796705,
+        3.455385802037746,
+        6.0026261138352925
+      ],
+      "checked": 22
+    },
+    {
+      "index": 18,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.3426561397587041,
+        "knee_pitch_L": -0.6709501379376103,
+        "wheel_L": -0.014351392598521695,
+        "shoulder_pitch_L": 1.6241321764083234,
+        "shoulder_roll_L": -0.23083858625081102,
+        "elbow_pitch_L": 1.1059556123910768,
+        "gripper_L": 0.006958642941913288,
+        "gripper_L__opposed": 0.006958642941913288,
+        "antenna_L": 0.04661566491056021,
+        "hip_pitch_R": 0.39144485064601675,
+        "knee_pitch_R": -0.7088900862330221,
+        "wheel_R": 2.781485483984561,
+        "shoulder_pitch_R": 2.3140099851082434,
+        "shoulder_roll_R": 0.05654105334238202,
+        "elbow_pitch_R": 1.5152218133029232,
+        "gripper_R": 0.001560803998942234,
+        "gripper_R__opposed": 0.001560803998942234,
+        "antenna_R": 0.10482271014539477,
+        "kickstand_pitch": -1.5030609335287892,
+        "stewart_1": -0.21482574431553214,
+        "stewart_2": -0.024637861411782147,
+        "stewart_3": -0.02035997449578475,
+        "stewart_4": -0.18345746242620242,
+        "stewart_5": -0.23959476622487386,
+        "stewart_6": -0.2686480247034353
+      },
+      "head": [
+        -1.0040529568463965,
+        -0.24176231284376026,
+        -3.442928750319372,
+        3.7048919359132118,
+        3.2780339083850034,
+        0.12894314049581723
+      ],
+      "checked": 21
+    },
+    {
+      "index": 19,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.3690557262789219,
+        "knee_pitch_L": -0.6007562796754419,
+        "wheel_L": 1.5534965409432804,
+        "shoulder_pitch_L": 1.4139939208882402,
+        "shoulder_roll_L": -0.08678925386713124,
+        "elbow_pitch_L": 0.9111693387576577,
+        "gripper_L": 0.010818464384133825,
+        "gripper_L__opposed": 0.010818464384133825,
+        "antenna_L": 0.3538355308503144,
+        "hip_pitch_R": 0.5174967434565962,
+        "knee_pitch_R": -0.8899699046985259,
+        "wheel_R": -0.37129351111172904,
+        "shoulder_pitch_R": 0.8808039175628193,
+        "shoulder_roll_R": -0.23359871750903516,
+        "elbow_pitch_R": 0.594111151386797,
+        "gripper_R": 0.012846876627278138,
+        "gripper_R__opposed": 0.012846876627278138,
+        "antenna_R": 0.3694432947741185,
+        "kickstand_pitch": -1.5999771997236427,
+        "stewart_1": 0.1153327077508568,
+        "stewart_2": -0.1303870055956271,
+        "stewart_3": -0.18845665621896202,
+        "stewart_4": -0.04095208099142411,
+        "stewart_5": 0.0319777985252625,
+        "stewart_6": 0.17140566643006916
+      },
+      "head": [
+        -0.5739641105714512,
+        0.25014160782456374,
+        -0.3782343264091619,
+        -3.019227059998112,
+        -5.138591840477309,
+        5.443509643986822
+      ],
+      "checked": 22
+    },
+    {
+      "index": 20,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.38844205002661514,
+        "knee_pitch_L": -0.6919886356431096,
+        "wheel_L": -1.3873276598268145,
+        "shoulder_pitch_L": 1.688164345513324,
+        "shoulder_roll_L": 0.0121025437134884,
+        "elbow_pitch_L": 1.1460915572818848,
+        "gripper_L": 0.02321115690866858,
+        "gripper_L__opposed": 0.02321115690866858,
+        "antenna_L": 0.4768072905348466,
+        "hip_pitch_R": 0.378191003512252,
+        "knee_pitch_R": -0.6301830115764061,
+        "wheel_R": 2.5637239432284833,
+        "shoulder_pitch_R": 2.3325185252650242,
+        "shoulder_roll_R": -0.19818073365866787,
+        "elbow_pitch_R": 1.5798914684496879,
+        "gripper_R": 0.010420802173824465,
+        "gripper_R__opposed": 0.010420802173824465,
+        "antenna_R": 0.5297215720857337,
+        "kickstand_pitch": -1.5841545684112028,
+        "stewart_1": 0.36137316101418626,
+        "stewart_2": 0.07152039775169072,
+        "stewart_3": 0.0037799703206737867,
+        "stewart_4": 0.14335368637065238,
+        "stewart_5": 0.23833199668014715,
+        "stewart_6": 0.42516412098199663
+      },
+      "head": [
+        -1.9813290989514711,
+        0.6041131192716529,
+        4.332102532439958,
+        -3.0868378632437654,
+        -5.8091368323912,
+        4.318929712369425
+      ],
+      "checked": 22
+    },
+    {
+      "index": 21,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.47554172413815027,
+        "knee_pitch_L": -0.7836656411158849,
+        "wheel_L": 0.10670345798674852,
+        "shoulder_pitch_L": 0.5689045531569712,
+        "shoulder_roll_L": 0.0711348848849731,
+        "elbow_pitch_L": 0.36234428225003745,
+        "gripper_L": 0.020394295671304408,
+        "gripper_L__opposed": 0.020394295671304408,
+        "antenna_L": 0.5712238711184676,
+        "hip_pitch_R": 0.39276682073356284,
+        "knee_pitch_R": -0.9595309121298848,
+        "wheel_R": -2.8368843953516807,
+        "shoulder_pitch_R": 0.8854330054851848,
+        "shoulder_roll_R": 0.06955970934996591,
+        "elbow_pitch_R": 0.6049565694136596,
+        "gripper_R": 0.022245520794981932,
+        "gripper_R__opposed": 0.022245520794981932,
+        "antenna_R": 0.49976907230573464,
+        "kickstand_pitch": -1.3842675337748096,
+        "stewart_1": -0.2270042545208415,
+        "stewart_2": -0.29103859174976465,
+        "stewart_3": -0.35768459557225785,
+        "stewart_4": -0.6542033785757011,
+        "stewart_5": -0.5513413495076408,
+        "stewart_6": -0.32224251131559534
+      },
+      "head": [
+        -1.9377321251606157,
+        0.20833012633955095,
+        -8.499290420955544,
+        5.117720437182825,
+        -3.3043898329990986,
+        -6.222882704833939
+      ],
+      "checked": 22
+    },
+    {
+      "index": 22,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.38400030826174636,
+        "knee_pitch_L": -0.9628123089182883,
+        "wheel_L": -1.9813173572517329,
+        "shoulder_pitch_L": 1.7422653569612176,
+        "shoulder_roll_L": -0.09334009293491971,
+        "elbow_pitch_L": 1.244535013121259,
+        "gripper_L": 0.020650749210446205,
+        "gripper_L__opposed": 0.020650749210446205,
+        "antenna_L": -0.1091048131561925,
+        "hip_pitch_R": 0.28385693100672577,
+        "knee_pitch_R": -0.7528443179827131,
+        "wheel_R": 0.35808049750335824,
+        "shoulder_pitch_R": 1.8278095021975411,
+        "shoulder_roll_R": -0.22661491485216043,
+        "elbow_pitch_R": 1.3527639564007468,
+        "gripper_R": 0.01795941071817522,
+        "gripper_R__opposed": 0.01795941071817522,
+        "antenna_R": 0.023091880961706085,
+        "kickstand_pitch": -0.4144697531870387,
+        "stewart_1": -0.32289824913726806,
+        "stewart_2": -0.21543068465282622,
+        "stewart_3": -0.13349463056927502,
+        "stewart_4": -0.10303157602955171,
+        "stewart_5": -0.12106996316305874,
+        "stewart_6": -0.33993971552408775
+      },
+      "head": [
+        -0.6279755705674548,
+        0.2400313850678839,
+        -4.789865775116899,
+        -0.8587163485704572,
+        4.465842928173409,
+        -7.659532823337031
+      ],
+      "checked": 22
+    },
+    {
+      "index": 23,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_4_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.4235733626433416,
+        "knee_pitch_L": -1.0439636145467286,
+        "wheel_L": 0.3453025931106315,
+        "shoulder_pitch_L": 0.7919696000683693,
+        "shoulder_roll_L": -0.23988548454206537,
+        "elbow_pitch_L": 0.49750646874812254,
+        "gripper_L": 0.024173909239784828,
+        "gripper_L__opposed": 0.024173909239784828,
+        "antenna_L": 0.4865998957167591,
+        "hip_pitch_R": 0.4581988449280234,
+        "knee_pitch_R": -0.8976257200216873,
+        "wheel_R": 1.8196765423342844,
+        "shoulder_pitch_R": 1.329150517231918,
+        "shoulder_roll_R": 0.10679985182404317,
+        "elbow_pitch_R": 1.013579331997941,
+        "gripper_R": 0.0007406273640415406,
+        "gripper_R__opposed": 0.0007406273640415406,
+        "antenna_R": 0.08228463602858313,
+        "kickstand_pitch": -0.1395728462119079,
+        "stewart_1": -0.16800916032548185,
+        "stewart_2": 0.04261832538597887,
+        "stewart_3": 0.05775999347142746,
+        "stewart_4": -0.04548212088410053,
+        "stewart_5": -0.11040990905768888,
+        "stewart_6": -0.17753546653600982
+      },
+      "head": [
+        -1.5339366579316227,
+        1.9729359989872783,
+        -1.772617377619758,
+        3.1896530713455142,
+        4.73485749666354,
+        5.015794068253772
+      ],
+      "checked": 22
+    },
+    {
+      "index": 24,
+      "pairs": [
+        [
+          "torso_optical_band",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_collar_dish",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_tummy_led",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_speaker",
+          "torso",
+          0.0009939495788314212
+        ],
+        [
+          "mic_inmp441_F",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_L",
+          "torso",
+          0.0
+        ],
+        [
+          "mic_inmp441_R",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb2_standoffs",
+          "torso",
+          0.0
+        ],
+        [
+          "torso_pcb_board2",
+          "torso",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_1",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_1_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_2",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_2_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_3",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_3_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_4",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_5",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_5_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "drive_stewart_6",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_horn",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_linkage_pin",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_ball_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_nut_base",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_6_tie_rod",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_grommet",
+          0.0
+        ],
+        [
+          "torso",
+          "stewart_umbilical",
+          0.0
+        ],
+        [
+          "torso",
+          "carry_arch",
+          0.0
+        ],
+        [
+          "torso",
+          "shoulder_mount_L",
+          1.2481810193059688e-11
+        ],
+        [
+          "torso",
+          "shoulder_mount_R",
+          1.248181019108289e-11
+        ]
+      ],
+      "command": {
+        "hip_pitch_L": 0.48544135381510245,
+        "knee_pitch_L": -1.0416683006764849,
+        "wheel_L": -0.6080415030943631,
+        "shoulder_pitch_L": 0.5258401187880272,
+        "shoulder_roll_L": 0.1160433122605759,
+        "elbow_pitch_L": 0.32813077339435753,
+        "gripper_L": 0.009238228198278268,
+        "gripper_L__opposed": 0.009238228198278268,
+        "antenna_L": 0.6620509729913708,
+        "hip_pitch_R": 0.498704365598428,
+        "knee_pitch_R": -0.8714861155130781,
+        "wheel_R": 2.2722241841876203,
+        "shoulder_pitch_R": 0.9694475226287649,
+        "shoulder_roll_R": -0.08235702488048177,
+        "elbow_pitch_R": 0.7118183609388318,
+        "gripper_R": 0.02466426370080662,
+        "gripper_R__opposed": 0.02466426370080662,
+        "antenna_R": -0.00418889222343824,
+        "kickstand_pitch": -1.0696446896268608,
+        "stewart_1": -0.5618655359650631,
+        "stewart_2": -0.3452161167969079,
+        "stewart_3": -0.264033982376608,
+        "stewart_4": -0.3560224915885801,
+        "stewart_5": -0.380248454368066,
+        "stewart_6": -0.6443476710334308
+      },
+      "head": [
+        -1.4470896452815052,
+        0.3787678227698885,
+        -9.066222307858053,
+        1.7745159547713838,
+        5.70314100980907,
+        -6.8502508698921485
+      ],
+      "checked": 22
+    }
+  ]
+}

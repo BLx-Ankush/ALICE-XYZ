@@ -1,0 +1,93 @@
+{
+  "status": "VIRTUAL_VERIFIED_REV_C",
+  "revision": "C",
+  "release_ready": false,
+  "hardware_release": false,
+  "integrity": {
+    "gate1": 361,
+    "head_crown": 34,
+    "revB1": 66,
+    "revA2": 120
+  },
+  "kicad": {
+    "kicad": "10.0.9",
+    "exit": "fresh CLI, severity all and parity",
+    "counts": {
+      "erc": 0,
+      "drc": 0,
+      "unrouted": 0,
+      "parity": 0
+    },
+    "fabrication_files": 12,
+    "STEP_solids": 198,
+    "mated": null,
+    "ignored_rules_by_project": {
+      "erc": [
+        "single_global_label",
+        "four_way_junction",
+        "simulation_model_issue",
+        "footprint_filter"
+      ],
+      "drc": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    }
+  },
+  "fit_pass": true,
+  "axis_error_mm": 7.105427357601002e-15,
+  "height_mm": 7.92,
+  "lid_margin_mm": 3.880000000000001,
+  "service": "Open-lid assembly only. OTA or CAN updates after assembly require firmware support.",
+  "modeled_pass": true,
+  "trunk": "J4 positive, J16 return, J17 CAN H/L. See gate2_complete_status.json for the paired release and bench holds.",
+  "sha256": {
+    "cad/ALICE_Gate2A_With_Board1.FCStd": "b9b50bacbcdb0f3242ecd4c06f79a1c0892d72b164799962938f36a2e39c2fa5",
+    "pcb/exports/board1_bom_review.csv": "3f13f05c577e9056d1e5fa79ace62f129a25bb3276b00c784294dcdf6b826182",
+    "pcb/exports/board1_bottom.svg": "418dbe05902b5c40f25eb5505e57f807606fb3b61fab79658c70010798bb3237",
+    "pcb/exports/board1_braking_resistor.step": "656cfddf23afd5d17504e7b3a80b8f34ebd50b5d2377a8cc503843c792bd76e5",
+    "pcb/exports/board1_copper.json": "20cd10c1d2b4318b42e7c3b726dc8ee8f916dc8724e311250b192a0bfb96826c",
+    "pcb/exports/board1_drc.json": "b9af89e6c01447656f55376e276a1cfae6780eb6850e3e81e13aa76572593606",
+    "pcb/exports/board1_erc.json": "9dce3c9368e7ec9937fcd5b199fbc5a7728a074e6a9159afc120692c61207f1a",
+    "pcb/exports/board1_fit.json": "19467720fd236a43a3349dc0252772b22290c807d8eac776ffa1234447b4364f",
+    "pcb/exports/board1_frozen_interfaces.json": "c1e24d665485068e5a6175ac52ce18c09b9969605bf5366f6269774b883a704a",
+    "pcb/exports/board1_pelvis.step": "7d4ef058b6dc65aea2f3957259eb582e7bdec8323df519898a22a4b8519c80e1",
+    "pcb/exports/board1_pelvis_3d_installed.png": "68d10fa9c86566453c18ddc1ef0e93ed83a404c0e3b9501229688f07a3cd9bf3",
+    "pcb/exports/board1_pelvis_gerbers.zip": "074173d7dfd56154b0cb8e87934bbea640c08551b426f9c07262fe2ea47e18af",
+    "pcb/exports/board1_power_transient_report.json": "f4350ef6e78fe4dd7e61c1e4e377bab7e2d32d4b2bec4ae4bdb81646ea2c2adb",
+    "pcb/exports/board1_schematic.pdf": "9b7ae59499358fd1270754b530820479cad2fba8b0393fd686746705978e4ce9",
+    "pcb/exports/board1_step_models.json": "e784d54dab1949276d0f3474fb83d4562d8630307fd4ccd9d35d0bbc13c5e536",
+    "pcb/exports/board1_top.svg": "6c6a30ebf20d106613894faf6f5b903bf6a85a8e357ddf5fe94c17295922c6d0",
+    "pcb/exports/brake_accept.csv": "11dc5bcf62e82e2ae378cc8732f9facb742315f37b21f845b6e05673e46e0100",
+    "pcb/exports/brake_accept_ngspice.log": "afbe83262136c834fbc6f150a4c7dfbbf14cf00d108170c47426536de2eb930e",
+    "pcb/exports/brake_block.csv": "a911ce3175a639ed1d1f5b7c4f8ec8496a30551aeb1fffcc7863117b995432af",
+    "pcb/exports/brake_block_ngspice.log": "314a91aba59d5e2f2c7b32af2c18d36ae0561fe1a4702c55d97a38e41a15af04",
+    "pcb/exports/passive_only_diagnostic.csv": "4bf051bb86dd8a65d038618e18bd36c32d6026fb55f7843a75633e9985f8ba42",
+    "pcb/exports/passive_only_diagnostic_ngspice.log": "0c6e8b6100a43029d6dc19bc5fb066fb9d6199bf036454c487c7ec4bf9857cee",
+    "pcb/exports/stand_all_servo.csv": "81e8ce99d1459b9399c0fe70a7bac10da73864a171ff97192b57aa817731aab5",
+    "pcb/exports/stand_all_servo_98pct.csv": "911a2cfdc3dc8449e4788faf16cb310dbefb43d9ef4b32e321006476cb3e3bfb",
+    "pcb/exports/stand_all_servo_98pct_ngspice.log": "ba5de5b70155d8425b6c83eb70bcb588d956de0624a7f8ad2548a006a8ae1908",
+    "pcb/exports/stand_all_servo_ngspice.log": "959a1bb9ae5110eb16c751c91394bbd1673be7d93c6505e7ea089af908994d1a",
+    "pcb/exports/stand_split.csv": "ec93e010a71a1d8107b61b59973d46ba0031836f85f120bd1268502277c3b664",
+    "pcb/exports/stand_split_98pct.csv": "68e8f96b5f5d0f6bf03c71d869be12d36ef3a6225016aac2bd4c8ca82a552061",
+    "pcb/exports/stand_split_98pct_ngspice.log": "08b70f2c3c8d020b71ec28ea65775768df82420c2dddf07350a4283aaffdf131",
+    "pcb/exports/stand_split_ngspice.log": "ecb5920ed72b2ee1f30117268f3d3f4868d56719fbbf1b048d71ee2b11aca12d",
+    "pcb/pelvis_power_board/ALICE_B.kicad_sym": "b7274f6409d0d9a7afd629c3fc9e1f259a26b7ad3e20e897e402a31cc77c53ad",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pcb": "9072f0d951a0f31a0515cf6ad96a403740d2840842ae11397cde3ab4a7232e45",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pro": "a9877adac8bae54db565d8840d7824a434b3b9d0cb7caf6dbc2cb1ac130a751c",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_sch": "4e2218c842a0629328f430c527719e90c16554772ae96d28ea9de6c889fd25f7",
+    "pcb/pelvis_power_board/fp-lib-table": "8fd27485fc6a670f52d5b7f4df3d6018110ae56ce59e4640baafeb7945e02c27",
+    "pcb/pelvis_power_board/PINOUT_BOARD1.md": "944e708fd9b046bd48dba2e72bb1f6a3f41cd52e40aaffa6bbbe1ac78a9f1672",
+    "pcb/pelvis_power_board/sym-lib-table": "26d4ee7c2fed164621fffd51b68e1c58f6f428845465e7c6853b52a376c422cb",
+    "pcb/spice/brake_accept.cir": "bfc40a82e93de32840b610042923d6f4b0a5d69782b1402085e6d7cdde848d32",
+    "pcb/spice/brake_block.cir": "2760512ab49f2e4bf4c3bff4c8c8a89ef97fdb2e346ce0ecf4b86ce83e3512c3",
+    "pcb/spice/passive_only_diagnostic.cir": "391a3792fa87a6a011fe9d4bb0016632ee6355db1b8332f520603772ce3eb5b9",
+    "pcb/spice/stand_all_servo.cir": "b21ece4245a1c89a842aed52ce40c981cc5d1cc28a07e1390d9d445f27377411",
+    "pcb/spice/stand_all_servo_98pct.cir": "5dfe3b77b3ac1586f60ab5c4f75ca92f402d86909890657eb27032db7b4f77bd",
+    "pcb/spice/stand_split.cir": "4663994bb1cd80489987d3b280679dc6aeec895b097bc659addaba8c13d6cc35",
+    "pcb/spice/stand_split_98pct.cir": "4f0968a4f4da0c94986b790b37250e2b9dd8b1df94b118e004929dc13d58d310"
+  }
+}

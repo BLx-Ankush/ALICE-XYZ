@@ -1,0 +1,64 @@
+ALICE Board 02 surge_ocv_30mohm / averaged closed-loop network
+.option method=gear maxord=2 reltol=3e-6 abstol=1e-9 vntol=1e-7 itl4=200
+Vbat bat 0 PWL(0 10.2 0.004 10.2 0.007 10.2 0.009 10.2 0.00901 10.2 0.10901 10.2 0.10902 10.2 0.11102 10.2)
+Vmicroload um 0 PWL(0 0.1 0.004 0.1 0.007 0.1 0.009 0.1 0.00901 0.1 0.10901 0.1 0.10902 0.1 0.11102 0.1)
+Vlift lift 0 PWL(0 0 0.004 0.3 0.007 0.3 0.009 0.3 0.00901 10 0.10901 10 0.10902 0.3 0.11102 0.3)
+Venable en 0 PWL(0 0 0.004 1 0.007 1 0.009 1 0.00901 1 0.10901 1 0.10902 1 0.11102 1)
+Bsource src 0 V=v(bat)-0.06210682023340365*.25
+Rh src x 0.07222682023340365
+Lt x j 240n
+Rcin j jc 0.00667
+Ct jc 0 600u
+Ibias j 0 0.055
+* LT8210 window. a = input bridge on fraction, b = output delivery fraction.
+Ba a 0 V=min(1,max(0,v(ds)))
+Bb b 0 V=1/max(1,v(ds))
+Bvins ins 0 V=max(0,v(j)-0.0004937580538992439*v(a)*i(Ls)/0.975)
+Btarget ts 0 V=min(11.4*v(en),max(9.87*v(en),v(ins)-0.02267048646244055*i(Ls)))
+Bcmds cmds 0 V=min(1.65,max(0,(v(ts)+1.6*(v(ts)-v(os))+0.02267048646244055*i(Ls)+0.085*(v(lift)/v(b)-i(Ls)))/max(1,v(ins))))
+Rctls cmds ds 1k
+Cctls ds 0 8e-09
+Bsw1 pwms 0 V=v(a)*v(ins)
+Bdraws j 0 I=v(a)*i(Ls)/0.975
+Ls pwms ys 2.2e-06
+Rcus ys sw2 0.02267048646244055
+Bsw2 sw2 0 V=v(b)*v(os)
+Rleaks os 0 100meg
+Bdeliver 0 os I=v(b)*i(Ls)
+Resrs os cs 0.005714285714285714
+Couts cs 0 0.0007
+Bloads os 0 I=v(lift)
+* Channel a
+Bvina ina 0 V=max(0,v(j)-0-0.008505219321589264*v(da)*i(La)/0.965)
+Bcmda cmda 0 V=min(0.95,max(0,(6.00172*v(en)+1.6*(6.00172*v(en)-v(oa))-0.32*i(La)+0.38650703222835076*v(um)*v(en))/max(1,v(ina))))
+Rctla cmda da 1k
+Cctla da 0 4e-09
+Bswa pwma 0 V=v(da)*v(ina)
+Bdrawa j 0 I=v(da)*i(La)/0.965
+La pwma ya 1e-05
+Rcua ya oa 0.06650703222835073
+Resra oa ca 0.015
+Couta ca 0 0.000244
+Bloada oa 0 I=v(um)*v(en)
+* Channel f
+Bvinf inf 0 V=max(0,v(j)-0.4-0.08190814907796834*v(df)*i(Lf)/0.965)
+Bcmdf cmdf 0 V=min(0.95,max(0,(5.00044*v(en)+1.6*(5.00044*v(en)-v(of))-0.32*i(Lf)+0.3862966081667456*1.25*v(en))/max(1,v(inf))))
+Rctlf cmdf df 1k
+Cctlf df 0 4e-09
+Bswf pwmf 0 V=v(df)*v(inf)
+Bdrawf j 0 I=v(df)*i(Lf)/0.965
+Lf pwmf yf 1e-05
+Rcuf yf of 0.0662966081667456
+Resrf of cf 0.01
+Coutf cf 0 0.000344
+Bloadf of 0 I=1.25*v(en)
+Bservo servo 0 V=v(os)-v(lift)*0.005617888196909631
+Bmicro micro 0 V=v(oa)-v(en)*0.061898809338805025*v(um)
+Blogic logic 0 V=v(of)-v(en)*0.028008723928936163
+Bldo 0 mcu I=max(0,min(1,(min(3.3*v(en),v(logic)-.36)-v(mcu))/.030))
+Bmcu mcu 0 I=0.425*min(v(en),max(0,v(mcu)/.4))
+Cmcu mcu 0 30u
+Rleak mcu 0 100meg
+Bmodule module 0 V=v(mcu)-v(en)*0.003435376892693564
+.tran 4e-06 0.11102000000000001 0 4e-06
+.end

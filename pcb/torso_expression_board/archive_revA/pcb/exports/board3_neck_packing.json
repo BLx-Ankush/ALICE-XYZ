@@ -1,0 +1,171 @@
+{
+  "neck": {
+    "OD_mm": 7.5,
+    "wall_mm": 0.4,
+    "conductors_xy_OD_mm": [
+      [
+        "6V",
+        -1.8,
+        1.27,
+        1.05
+      ],
+      [
+        "GND",
+        -0.6,
+        1.27,
+        1.05
+      ],
+      [
+        "SCK",
+        0.6,
+        1.27,
+        0.85
+      ],
+      [
+        "MOSI",
+        1.8,
+        1.27,
+        0.85
+      ],
+      [
+        "3V3",
+        -1.8,
+        -1.27,
+        1.05
+      ],
+      [
+        "SDA",
+        -0.6,
+        -1.27,
+        0.85
+      ],
+      [
+        "SCL",
+        0.6,
+        -1.27,
+        0.85
+      ],
+      [
+        "STS",
+        1.8,
+        -1.27,
+        0.85
+      ]
+    ],
+    "flex_5p6_by_0p3_at_y_mm": [
+      [
+        "camera_L",
+        -0.24
+      ],
+      [
+        "camera_R",
+        0.24
+      ]
+    ],
+    "minimum_gap_mm": 0.1499999999999999,
+    "overlap_mm3": 0,
+    "clearances_mm": {
+      "jacket / 6V": 0.6220701327550163,
+      "jacket / GND": 1.4204004129290086,
+      "jacket / SCK": 1.5204004129290083,
+      "jacket / MOSI": 0.7220701327550164,
+      "jacket / 3V3": 0.6220701327550163,
+      "jacket / SDA": 1.5204004129290083,
+      "jacket / SCL": 1.5204004129290083,
+      "jacket / STS": 0.7220701327550167,
+      "jacket / camera_L": 0.5229697560867875,
+      "jacket / camera_R": 0.5229697560867872,
+      "6V / GND": 0.1499999999999999,
+      "6V / SCK": 1.45,
+      "6V / MOSI": 2.65,
+      "6V / 3V3": 1.49,
+      "6V / SDA": 1.859199174141983,
+      "6V / SCL": 2.544509979954271,
+      "6V / STS": 3.4558597344899664,
+      "6V / camera_L": 0.835,
+      "6V / camera_R": 0.355,
+      "GND / SCK": 0.24999999999999997,
+      "GND / MOSI": 1.45,
+      "GND / 3V3": 1.7591991741419832,
+      "GND / SDA": 1.5899999999999999,
+      "GND / SCL": 1.859199174141983,
+      "GND / STS": 2.544509979954271,
+      "GND / camera_L": 0.835,
+      "GND / camera_R": 0.355,
+      "SCK / MOSI": 0.3500000000000001,
+      "SCK / 3V3": 2.544509979954271,
+      "SCK / SDA": 1.9591991741419832,
+      "SCK / SCL": 1.69,
+      "SCK / STS": 1.9591991741419832,
+      "SCK / camera_L": 0.9349999999999999,
+      "SCK / camera_R": 0.45499999999999996,
+      "MOSI / 3V3": 3.4558597344899664,
+      "MOSI / SDA": 2.6445099799542713,
+      "MOSI / SCL": 1.9591991741419832,
+      "MOSI / STS": 1.69,
+      "MOSI / camera_L": 0.9349999999999999,
+      "MOSI / camera_R": 0.45499999999999996,
+      "3V3 / SDA": 0.25,
+      "3V3 / SCL": 1.45,
+      "3V3 / STS": 2.65,
+      "3V3 / camera_L": 0.355,
+      "3V3 / camera_R": 0.835,
+      "SDA / SCL": 0.35,
+      "SDA / STS": 1.55,
+      "SDA / camera_L": 0.45499999999999996,
+      "SDA / camera_R": 0.9349999999999999,
+      "SCL / STS": 0.3500000000000001,
+      "SCL / camera_L": 0.45499999999999996,
+      "SCL / camera_R": 0.9349999999999999,
+      "STS / camera_L": 0.45499999999999996,
+      "STS / camera_R": 0.9349999999999999,
+      "camera_L / camera_R": 0.17999999999999997
+    }
+  },
+  "waist": {
+    "OD_mm": 5.3,
+    "wall_mm": 0.15,
+    "conductors_xy_OD_mm": [
+      [
+        "VBAT",
+        -1.24,
+        0,
+        2.4
+      ],
+      [
+        "GND",
+        1.24,
+        0,
+        2.4
+      ],
+      [
+        "CAN_H",
+        -0.44,
+        1.62,
+        0.8
+      ],
+      [
+        "CAN_L",
+        0.44,
+        1.62,
+        0.8
+      ]
+    ],
+    "flex_5p6_by_0p3_at_y_mm": [],
+    "minimum_gap_mm": 0.06000000000000005,
+    "overlap_mm3": 0,
+    "clearances_mm": {
+      "jacket / VBAT": 0.06000000000000005,
+      "jacket / GND": 0.06000000000000005,
+      "jacket / CAN_H": 0.42131003458053595,
+      "jacket / CAN_L": 0.421310034580536,
+      "VBAT / GND": 0.08000000000000007,
+      "VBAT / CAN_H": 0.2067650649710935,
+      "VBAT / CAN_L": 0.7338380406532067,
+      "GND / CAN_H": 0.7338380406532067,
+      "GND / CAN_L": 0.20676506497109373,
+      "CAN_H / CAN_L": 0.07999999999999996
+    }
+  },
+  "limits": "Proposed straight jacket sections only. Verify jacket, flex tolerances, minimum dynamic bend, twist, terminations and high-speed return paths in the assembled loom. No cable threading or dynamic ribbon simulation implied."
+}

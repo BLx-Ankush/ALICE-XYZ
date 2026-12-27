@@ -1,0 +1,215 @@
+{
+  "material": "PLA-CF. Linear elastic homogeneous approximation using interlayer allowable.",
+  "baseline_kg": 4.100774030413053,
+  "legs_delta_g": 309.984879459543,
+  "robot_kg": 4.451819871506756,
+  "equivalent_vertical_g": 2.7477337931915264,
+  "load_case": "One standing leg in local CAD axes, +120 N vertical at hub with +20 N outboard at tread. Mirrored for other side. Fixed load magnitudes include impact.",
+  "E_MPa": 2800,
+  "nu": 0.35,
+  "yield_MPa": 30,
+  "required_safety_factor": 2,
+  "provisional_deflection_limit_mm": 2.0,
+  "gmsh": "5.0.0",
+  "solver": "CalculiX 2.23",
+  "limitations": "Equivalent static load, rigid attachments, ideal bonded clevis halves and femur pad. Bearing reactions imposed, gearbox isolation not measured. Validate bond, printed infill, fatigue, joint slip and impact on hardware.",
+  "cases": [
+    {
+      "component": "knee",
+      "fixture": "Femur end fixed. Radial and side loads on two coaxial seats. Pitch reaction via opposing case walls, not through rolling elements.",
+      "nodes": 17670,
+      "C3D10": 9445,
+      "mesh_size_mm": 3.4,
+      "axle_mm": [
+        111.0765331619675,
+        131.5,
+        29.782608695652158
+      ],
+      "contact_mm": [
+        154.71374261845472,
+        131.5,
+        -3.695652173913061
+      ],
+      "vertical_N": 120.0,
+      "lateral_N": 20.0,
+      "moment_about_knee_Nmm": [
+        3689.565217391305,
+        -10948.972554536793,
+        7807.0934736697145
+      ],
+      "vertical_unit": [
+        -0.7934038082997678,
+        0.0,
+        0.6086956521739131
+      ],
+      "load_N": [
+        -95.20845699597213,
+        20.0,
+        73.04347826086956
+      ],
+      "couple_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_N": [
+        95.20844204899996,
+        -19.999991119100027,
+        -73.04346042620001
+      ],
+      "peak_MPa": 7.991953572292949,
+      "peak_location_mm": [
+        4.279317579981256,
+        63.7,
+        5.3660945175592705
+      ],
+      "peak_displacement_mm": 0.09661819436374083,
+      "safety_factor": 3.7537755604594665,
+      "required_safety_factor": 3,
+      "passed": true,
+      "step_sha256": "173f6efacabb40ca834c63ff1a244d4a5ec9ad2e7bfed5d1c9497fcf146a6fe1",
+      "result": ".cache/fem/knee.frd"
+    },
+    {
+      "component": "tibia",
+      "fixture": "Horn footprint and idler pin supported. Shared hub flange and outboard bearing loads. Side load includes tread offset.",
+      "nodes": 37122,
+      "C3D10": 19639,
+      "mesh_size_mm": 4.6,
+      "axle_mm": [
+        0.0,
+        131.5,
+        -115.0
+      ],
+      "contact_mm": [
+        -43.63720945648723,
+        131.5,
+        -148.47826086956522
+      ],
+      "vertical_N": 120.0,
+      "lateral_N": 20.0,
+      "moment_about_knee_Nmm": [
+        6585.217391304348,
+        -10948.972554536795,
+        -5585.562810430365
+      ],
+      "vertical_unit": [
+        0.7934038082997678,
+        0.0,
+        0.6086956521739131
+      ],
+      "arm_resultants_N": [
+        [
+          33.27298633084894,
+          9.459890306981057,
+          25.463430319256773
+        ],
+        [
+          61.93547066512328,
+          10.54010969301889,
+          47.58004794161286
+        ]
+      ],
+      "arm_vertical_N": [
+        41.89839339316666,
+        78.10160660683346
+      ],
+      "load_N": [
+        95.20845699597213,
+        20.0,
+        73.04347826086956
+      ],
+      "couple_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_N": [
+        -95.20833504430018,
+        -19.99998612509998,
+        -73.04327627167999
+      ],
+      "peak_MPa": 3.449016749410211,
+      "peak_location_mm": [
+        -14.619397662556432,
+        112.35,
+        -52.08658283817455
+      ],
+      "peak_displacement_mm": 0.6364981348857198,
+      "safety_factor": 8.69813114277571,
+      "required_safety_factor": 3,
+      "passed": true,
+      "step_sha256": "f6bb5e882f64d850727a492a6387b0b12ec23a488d1cccaf7ffe4042311213d2",
+      "result": ".cache/fem/tibia.frd"
+    },
+    {
+      "component": "shoulder",
+      "fixture": "Shoulder pitch clevis bores fixed, 50 N compression plus 60 mm eccentricity on web. Self-righting brace load, no motor strength claim.",
+      "nodes": 9035,
+      "C3D10": 4757,
+      "mesh_size_mm": 2.9,
+      "load_N": [
+        -50.0,
+        0.0,
+        0.0
+      ],
+      "couple_Nmm": [
+        0.0,
+        -3000.0,
+        0.0
+      ],
+      "reaction_N": [
+        50.00004299999998,
+        3.5899999977218044e-06,
+        -2.2499999996483666e-05
+      ],
+      "peak_MPa": 14.46259991248111,
+      "peak_location_mm": [
+        -1.8672376236802775,
+        -18.778526491856702,
+        1.0768332176353506
+      ],
+      "peak_displacement_mm": 0.21030491800395065,
+      "safety_factor": 2.0743158340507115,
+      "required_safety_factor": 2,
+      "passed": true,
+      "step_sha256": "511435e30020c0e5dfbb411d3523635d9e8243b304d266142013768eae8dece9",
+      "result": ".cache/fem/shoulder.frd"
+    },
+    {
+      "component": "carry",
+      "fixture": "90 mm free span. Both embedded ends clamped. Finger force on central 72 mm of underside.",
+      "nodes": 7779,
+      "C3D10": 4494,
+      "mesh_size_mm": 3.4,
+      "load_N": [
+        0.0,
+        0.0,
+        165.0
+      ],
+      "couple_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_N": [
+        1.0790000001925648e-05,
+        -5.07000000138369e-05,
+        -164.99997193400006
+      ],
+      "peak_MPa": 1.6367210300490758,
+      "peak_location_mm": [
+        -35.5,
+        -43.874999999999964,
+        90.0
+      ],
+      "peak_displacement_mm": 0.0206037487448031,
+      "safety_factor": 18.32933007471681,
+      "required_safety_factor": 2,
+      "passed": true,
+      "step_sha256": "270cc5ef1ab948de1cd46e220ae4932448d5169f4a72c8ff91c0c94b0f3e3322",
+      "result": ".cache/fem/carry.frd"
+    }
+  ],
+  "passed": true
+}

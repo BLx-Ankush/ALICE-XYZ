@@ -1,0 +1,1146 @@
+{
+  "project": "ALICE",
+  "version": "1.1",
+  "root": "pelvis",
+  "dof": 23,
+  "groups": {
+    "mobility": 7,
+    "arms": 8,
+    "neck_head": 8
+  },
+  "units": {
+    "length": "mm",
+    "mass": "kg",
+    "angle": "deg",
+    "time": "ms"
+  },
+  "envelope": {
+    "standing_mm": 520,
+    "standing_window_mm": [
+      500,
+      550
+    ],
+    "pod_max_mm": 340,
+    "mass_max_kg": 5.5,
+    "arm_payload_g": [
+      100,
+      250
+    ],
+    "grip": "rear upper torso over whole-body CoM in carry pose"
+  },
+  "fixed_links": [
+    [
+      "pelvis",
+      "torso"
+    ],
+    [
+      "torso",
+      "torso_ring"
+    ],
+    [
+      "head_plate",
+      "head"
+    ]
+  ],
+  "joints": [
+    {
+      "id": "hip_pitch_L",
+      "group": "mobility",
+      "parent": "pelvis",
+      "child": "thigh_L",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_hip_pitch_L",
+      "meshes": [
+        "drive_hip_pitch_L",
+        "hip_pitch_L_output_horn",
+        "hip_pitch_L_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "pelvis",
+          "drive_hip_pitch_L"
+        ],
+        [
+          "drive_hip_pitch_L",
+          "hip_pitch_L_output_horn"
+        ],
+        [
+          "hip_pitch_L_output_horn",
+          "hip_pitch_L_linkage_pin"
+        ],
+        [
+          "hip_pitch_L_linkage_pin",
+          "thigh_L"
+        ]
+      ]
+    },
+    {
+      "id": "knee_pitch_L",
+      "group": "mobility",
+      "parent": "thigh_L",
+      "child": "shank_L",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_knee_pitch_L",
+      "meshes": [
+        "drive_knee_pitch_L",
+        "knee_pitch_L_output_horn",
+        "knee_pitch_L_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "thigh_L",
+          "drive_knee_pitch_L"
+        ],
+        [
+          "drive_knee_pitch_L",
+          "knee_pitch_L_output_horn"
+        ],
+        [
+          "knee_pitch_L_output_horn",
+          "knee_pitch_L_linkage_pin"
+        ],
+        [
+          "knee_pitch_L_linkage_pin",
+          "shank_L"
+        ]
+      ]
+    },
+    {
+      "id": "wheel_L",
+      "group": "mobility",
+      "parent": "shank_L",
+      "child": "wheel_L_body",
+      "axis": "axle",
+      "kind": "continuous",
+      "actuator": "drive_wheel_L",
+      "meshes": [
+        "drive_wheel_L",
+        "wheel_L_hub",
+        "wheel_L_wheel"
+      ],
+      "mate_checks": [
+        [
+          "shank_L",
+          "drive_wheel_L"
+        ],
+        [
+          "drive_wheel_L",
+          "wheel_L_hub"
+        ],
+        [
+          "wheel_L_hub",
+          "wheel_L_wheel"
+        ],
+        [
+          "wheel_L_wheel",
+          "wheel_L_body"
+        ]
+      ]
+    },
+    {
+      "id": "hip_pitch_R",
+      "group": "mobility",
+      "parent": "pelvis",
+      "child": "thigh_R",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_hip_pitch_R",
+      "meshes": [
+        "drive_hip_pitch_R",
+        "hip_pitch_R_output_horn",
+        "hip_pitch_R_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "pelvis",
+          "drive_hip_pitch_R"
+        ],
+        [
+          "drive_hip_pitch_R",
+          "hip_pitch_R_output_horn"
+        ],
+        [
+          "hip_pitch_R_output_horn",
+          "hip_pitch_R_linkage_pin"
+        ],
+        [
+          "hip_pitch_R_linkage_pin",
+          "thigh_R"
+        ]
+      ]
+    },
+    {
+      "id": "knee_pitch_R",
+      "group": "mobility",
+      "parent": "thigh_R",
+      "child": "shank_R",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_knee_pitch_R",
+      "meshes": [
+        "drive_knee_pitch_R",
+        "knee_pitch_R_output_horn",
+        "knee_pitch_R_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "thigh_R",
+          "drive_knee_pitch_R"
+        ],
+        [
+          "drive_knee_pitch_R",
+          "knee_pitch_R_output_horn"
+        ],
+        [
+          "knee_pitch_R_output_horn",
+          "knee_pitch_R_linkage_pin"
+        ],
+        [
+          "knee_pitch_R_linkage_pin",
+          "shank_R"
+        ]
+      ]
+    },
+    {
+      "id": "wheel_R",
+      "group": "mobility",
+      "parent": "shank_R",
+      "child": "wheel_R_body",
+      "axis": "axle",
+      "kind": "continuous",
+      "actuator": "drive_wheel_R",
+      "meshes": [
+        "drive_wheel_R",
+        "wheel_R_hub",
+        "wheel_R_wheel"
+      ],
+      "mate_checks": [
+        [
+          "shank_R",
+          "drive_wheel_R"
+        ],
+        [
+          "drive_wheel_R",
+          "wheel_R_hub"
+        ],
+        [
+          "wheel_R_hub",
+          "wheel_R_wheel"
+        ],
+        [
+          "wheel_R_wheel",
+          "wheel_R_body"
+        ]
+      ]
+    },
+    {
+      "id": "kickstand_pitch",
+      "group": "mobility",
+      "parent": "pelvis",
+      "child": "parking_stand",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_kickstand_pitch",
+      "meshes": [
+        "drive_kickstand_pitch",
+        "kickstand_pitch_horn",
+        "kickstand_pitch_linkage_pin",
+        "kickstand_pitch_kickstand"
+      ],
+      "mate_checks": [
+        [
+          "pelvis",
+          "drive_kickstand_pitch"
+        ],
+        [
+          "drive_kickstand_pitch",
+          "kickstand_pitch_horn"
+        ],
+        [
+          "kickstand_pitch_horn",
+          "kickstand_pitch_linkage_pin"
+        ],
+        [
+          "kickstand_pitch_linkage_pin",
+          "kickstand_pitch_kickstand"
+        ],
+        [
+          "kickstand_pitch_kickstand",
+          "parking_stand"
+        ]
+      ]
+    },
+    {
+      "id": "shoulder_pitch_L",
+      "group": "arms",
+      "parent": "torso",
+      "child": "shoulder_L",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_shoulder_pitch_L",
+      "meshes": [
+        "drive_shoulder_pitch_L",
+        "shoulder_pitch_L_horn",
+        "shoulder_pitch_L_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "torso",
+          "drive_shoulder_pitch_L"
+        ],
+        [
+          "drive_shoulder_pitch_L",
+          "shoulder_pitch_L_horn"
+        ],
+        [
+          "shoulder_pitch_L_horn",
+          "shoulder_pitch_L_linkage_pin"
+        ],
+        [
+          "shoulder_pitch_L_linkage_pin",
+          "shoulder_L"
+        ]
+      ]
+    },
+    {
+      "id": "shoulder_roll_L",
+      "group": "arms",
+      "parent": "shoulder_L",
+      "child": "upper_arm_L",
+      "axis": "roll",
+      "kind": "revolute",
+      "actuator": "drive_shoulder_roll_L",
+      "meshes": [
+        "drive_shoulder_roll_L",
+        "shoulder_roll_L_horn",
+        "shoulder_roll_L_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "shoulder_L",
+          "drive_shoulder_roll_L"
+        ],
+        [
+          "drive_shoulder_roll_L",
+          "shoulder_roll_L_horn"
+        ],
+        [
+          "shoulder_roll_L_horn",
+          "shoulder_roll_L_linkage_pin"
+        ],
+        [
+          "shoulder_roll_L_linkage_pin",
+          "upper_arm_L"
+        ]
+      ]
+    },
+    {
+      "id": "elbow_pitch_L",
+      "group": "arms",
+      "parent": "upper_arm_L",
+      "child": "forearm_L",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_elbow_pitch_L",
+      "meshes": [
+        "drive_elbow_pitch_L",
+        "elbow_pitch_L_horn",
+        "elbow_pitch_L_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "upper_arm_L",
+          "drive_elbow_pitch_L"
+        ],
+        [
+          "drive_elbow_pitch_L",
+          "elbow_pitch_L_horn"
+        ],
+        [
+          "elbow_pitch_L_horn",
+          "elbow_pitch_L_linkage_pin"
+        ],
+        [
+          "elbow_pitch_L_linkage_pin",
+          "forearm_L"
+        ]
+      ]
+    },
+    {
+      "id": "gripper_L",
+      "group": "arms",
+      "parent": "forearm_L",
+      "child": "grasp_L",
+      "axis": "aperture",
+      "kind": "coupled",
+      "actuator": "drive_gripper_L",
+      "meshes": [
+        "drive_gripper_L",
+        "gripper_L_horn",
+        "gripper_L_linkage_pin",
+        "gripper_L_coupler",
+        "finger_L_1_pin",
+        "finger_L_1",
+        "finger_L_2_pin",
+        "finger_L_2"
+      ],
+      "mate_checks": [
+        [
+          "forearm_L",
+          "drive_gripper_L"
+        ],
+        [
+          "drive_gripper_L",
+          "gripper_L_horn"
+        ],
+        [
+          "gripper_L_horn",
+          "gripper_L_linkage_pin"
+        ],
+        [
+          "gripper_L_linkage_pin",
+          "gripper_L_coupler"
+        ],
+        [
+          "gripper_L_coupler",
+          "grasp_L"
+        ],
+        [
+          "grasp_L",
+          "finger_L_1_pin"
+        ],
+        [
+          "finger_L_1_pin",
+          "finger_L_1"
+        ],
+        [
+          "grasp_L",
+          "finger_L_2_pin"
+        ],
+        [
+          "finger_L_2_pin",
+          "finger_L_2"
+        ]
+      ]
+    },
+    {
+      "id": "shoulder_pitch_R",
+      "group": "arms",
+      "parent": "torso",
+      "child": "shoulder_R",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_shoulder_pitch_R",
+      "meshes": [
+        "drive_shoulder_pitch_R",
+        "shoulder_pitch_R_horn",
+        "shoulder_pitch_R_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "torso",
+          "drive_shoulder_pitch_R"
+        ],
+        [
+          "drive_shoulder_pitch_R",
+          "shoulder_pitch_R_horn"
+        ],
+        [
+          "shoulder_pitch_R_horn",
+          "shoulder_pitch_R_linkage_pin"
+        ],
+        [
+          "shoulder_pitch_R_linkage_pin",
+          "shoulder_R"
+        ]
+      ]
+    },
+    {
+      "id": "shoulder_roll_R",
+      "group": "arms",
+      "parent": "shoulder_R",
+      "child": "upper_arm_R",
+      "axis": "roll",
+      "kind": "revolute",
+      "actuator": "drive_shoulder_roll_R",
+      "meshes": [
+        "drive_shoulder_roll_R",
+        "shoulder_roll_R_horn",
+        "shoulder_roll_R_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "shoulder_R",
+          "drive_shoulder_roll_R"
+        ],
+        [
+          "drive_shoulder_roll_R",
+          "shoulder_roll_R_horn"
+        ],
+        [
+          "shoulder_roll_R_horn",
+          "shoulder_roll_R_linkage_pin"
+        ],
+        [
+          "shoulder_roll_R_linkage_pin",
+          "upper_arm_R"
+        ]
+      ]
+    },
+    {
+      "id": "elbow_pitch_R",
+      "group": "arms",
+      "parent": "upper_arm_R",
+      "child": "forearm_R",
+      "axis": "pitch",
+      "kind": "revolute",
+      "actuator": "drive_elbow_pitch_R",
+      "meshes": [
+        "drive_elbow_pitch_R",
+        "elbow_pitch_R_horn",
+        "elbow_pitch_R_linkage_pin"
+      ],
+      "mate_checks": [
+        [
+          "upper_arm_R",
+          "drive_elbow_pitch_R"
+        ],
+        [
+          "drive_elbow_pitch_R",
+          "elbow_pitch_R_horn"
+        ],
+        [
+          "elbow_pitch_R_horn",
+          "elbow_pitch_R_linkage_pin"
+        ],
+        [
+          "elbow_pitch_R_linkage_pin",
+          "forearm_R"
+        ]
+      ]
+    },
+    {
+      "id": "gripper_R",
+      "group": "arms",
+      "parent": "forearm_R",
+      "child": "grasp_R",
+      "axis": "aperture",
+      "kind": "coupled",
+      "actuator": "drive_gripper_R",
+      "meshes": [
+        "drive_gripper_R",
+        "gripper_R_horn",
+        "gripper_R_linkage_pin",
+        "gripper_R_coupler",
+        "finger_R_1_pin",
+        "finger_R_1",
+        "finger_R_2_pin",
+        "finger_R_2"
+      ],
+      "mate_checks": [
+        [
+          "forearm_R",
+          "drive_gripper_R"
+        ],
+        [
+          "drive_gripper_R",
+          "gripper_R_horn"
+        ],
+        [
+          "gripper_R_horn",
+          "gripper_R_linkage_pin"
+        ],
+        [
+          "gripper_R_linkage_pin",
+          "gripper_R_coupler"
+        ],
+        [
+          "gripper_R_coupler",
+          "grasp_R"
+        ],
+        [
+          "grasp_R",
+          "finger_R_1_pin"
+        ],
+        [
+          "finger_R_1_pin",
+          "finger_R_1"
+        ],
+        [
+          "grasp_R",
+          "finger_R_2_pin"
+        ],
+        [
+          "finger_R_2_pin",
+          "finger_R_2"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_1",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_1",
+      "meshes": [
+        "drive_stewart_1",
+        "stewart_1_horn",
+        "stewart_1_linkage_pin",
+        "stewart_1_ball_base",
+        "stewart_1_tie_rod",
+        "stewart_1_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_1"
+        ],
+        [
+          "drive_stewart_1",
+          "stewart_1_horn"
+        ],
+        [
+          "stewart_1_horn",
+          "stewart_1_linkage_pin"
+        ],
+        [
+          "stewart_1_linkage_pin",
+          "stewart_1_ball_base"
+        ],
+        [
+          "stewart_1_ball_base",
+          "stewart_1_tie_rod"
+        ],
+        [
+          "stewart_1_tie_rod",
+          "stewart_1_ball_head"
+        ],
+        [
+          "stewart_1_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_2",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_2",
+      "meshes": [
+        "drive_stewart_2",
+        "stewart_2_horn",
+        "stewart_2_linkage_pin",
+        "stewart_2_ball_base",
+        "stewart_2_tie_rod",
+        "stewart_2_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_2"
+        ],
+        [
+          "drive_stewart_2",
+          "stewart_2_horn"
+        ],
+        [
+          "stewart_2_horn",
+          "stewart_2_linkage_pin"
+        ],
+        [
+          "stewart_2_linkage_pin",
+          "stewart_2_ball_base"
+        ],
+        [
+          "stewart_2_ball_base",
+          "stewart_2_tie_rod"
+        ],
+        [
+          "stewart_2_tie_rod",
+          "stewart_2_ball_head"
+        ],
+        [
+          "stewart_2_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_3",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_3",
+      "meshes": [
+        "drive_stewart_3",
+        "stewart_3_horn",
+        "stewart_3_linkage_pin",
+        "stewart_3_ball_base",
+        "stewart_3_tie_rod",
+        "stewart_3_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_3"
+        ],
+        [
+          "drive_stewart_3",
+          "stewart_3_horn"
+        ],
+        [
+          "stewart_3_horn",
+          "stewart_3_linkage_pin"
+        ],
+        [
+          "stewart_3_linkage_pin",
+          "stewart_3_ball_base"
+        ],
+        [
+          "stewart_3_ball_base",
+          "stewart_3_tie_rod"
+        ],
+        [
+          "stewart_3_tie_rod",
+          "stewart_3_ball_head"
+        ],
+        [
+          "stewart_3_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_4",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_4",
+      "meshes": [
+        "drive_stewart_4",
+        "stewart_4_horn",
+        "stewart_4_linkage_pin",
+        "stewart_4_ball_base",
+        "stewart_4_tie_rod",
+        "stewart_4_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_4"
+        ],
+        [
+          "drive_stewart_4",
+          "stewart_4_horn"
+        ],
+        [
+          "stewart_4_horn",
+          "stewart_4_linkage_pin"
+        ],
+        [
+          "stewart_4_linkage_pin",
+          "stewart_4_ball_base"
+        ],
+        [
+          "stewart_4_ball_base",
+          "stewart_4_tie_rod"
+        ],
+        [
+          "stewart_4_tie_rod",
+          "stewart_4_ball_head"
+        ],
+        [
+          "stewart_4_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_5",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_5",
+      "meshes": [
+        "drive_stewart_5",
+        "stewart_5_horn",
+        "stewart_5_linkage_pin",
+        "stewart_5_ball_base",
+        "stewart_5_tie_rod",
+        "stewart_5_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_5"
+        ],
+        [
+          "drive_stewart_5",
+          "stewart_5_horn"
+        ],
+        [
+          "stewart_5_horn",
+          "stewart_5_linkage_pin"
+        ],
+        [
+          "stewart_5_linkage_pin",
+          "stewart_5_ball_base"
+        ],
+        [
+          "stewart_5_ball_base",
+          "stewart_5_tie_rod"
+        ],
+        [
+          "stewart_5_tie_rod",
+          "stewart_5_ball_head"
+        ],
+        [
+          "stewart_5_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "stewart_6",
+      "group": "neck_head",
+      "parent": "torso_ring",
+      "child": "head_plate",
+      "axis": "horn pitch",
+      "kind": "parallel_leg",
+      "actuator": "drive_stewart_6",
+      "meshes": [
+        "drive_stewart_6",
+        "stewart_6_horn",
+        "stewart_6_linkage_pin",
+        "stewart_6_ball_base",
+        "stewart_6_tie_rod",
+        "stewart_6_ball_head"
+      ],
+      "mate_checks": [
+        [
+          "torso_ring",
+          "drive_stewart_6"
+        ],
+        [
+          "drive_stewart_6",
+          "stewart_6_horn"
+        ],
+        [
+          "stewart_6_horn",
+          "stewart_6_linkage_pin"
+        ],
+        [
+          "stewart_6_linkage_pin",
+          "stewart_6_ball_base"
+        ],
+        [
+          "stewart_6_ball_base",
+          "stewart_6_tie_rod"
+        ],
+        [
+          "stewart_6_tie_rod",
+          "stewart_6_ball_head"
+        ],
+        [
+          "stewart_6_ball_head",
+          "head_plate"
+        ]
+      ]
+    },
+    {
+      "id": "antenna_L",
+      "group": "neck_head",
+      "parent": "head",
+      "child": "spring_L",
+      "axis": "deflection",
+      "kind": "revolute",
+      "actuator": "drive_antenna_L",
+      "meshes": [
+        "drive_antenna_L",
+        "antenna_L_horn",
+        "antenna_L_linkage_pin",
+        "antenna_L_spring"
+      ],
+      "mate_checks": [
+        [
+          "head",
+          "drive_antenna_L"
+        ],
+        [
+          "drive_antenna_L",
+          "antenna_L_horn"
+        ],
+        [
+          "antenna_L_horn",
+          "antenna_L_linkage_pin"
+        ],
+        [
+          "antenna_L_linkage_pin",
+          "antenna_L_spring"
+        ],
+        [
+          "antenna_L_spring",
+          "spring_L"
+        ]
+      ]
+    },
+    {
+      "id": "antenna_R",
+      "group": "neck_head",
+      "parent": "head",
+      "child": "spring_R",
+      "axis": "deflection",
+      "kind": "revolute",
+      "actuator": "drive_antenna_R",
+      "meshes": [
+        "drive_antenna_R",
+        "antenna_R_horn",
+        "antenna_R_linkage_pin",
+        "antenna_R_spring"
+      ],
+      "mate_checks": [
+        [
+          "head",
+          "drive_antenna_R"
+        ],
+        [
+          "drive_antenna_R",
+          "antenna_R_horn"
+        ],
+        [
+          "antenna_R_horn",
+          "antenna_R_linkage_pin"
+        ],
+        [
+          "antenna_R_linkage_pin",
+          "antenna_R_spring"
+        ],
+        [
+          "antenna_R_spring",
+          "spring_R"
+        ]
+      ]
+    }
+  ],
+  "parallel_closure": {
+    "type": "open collar Stewart",
+    "platform": "head_plate",
+    "inputs": 6,
+    "output_coordinates": [
+      "x",
+      "y",
+      "z",
+      "roll",
+      "pitch",
+      "yaw"
+    ],
+    "extra_dof": 0,
+    "legs": [
+      {
+        "joint": "stewart_1",
+        "base_anchor": "ring_1",
+        "platform_anchor": "plate_1",
+        "chain": [
+          "drive_stewart_1",
+          "stewart_1_horn",
+          "stewart_1_linkage_pin",
+          "stewart_1_ball_base",
+          "stewart_1_tie_rod",
+          "stewart_1_ball_head"
+        ]
+      },
+      {
+        "joint": "stewart_2",
+        "base_anchor": "ring_2",
+        "platform_anchor": "plate_2",
+        "chain": [
+          "drive_stewart_2",
+          "stewart_2_horn",
+          "stewart_2_linkage_pin",
+          "stewart_2_ball_base",
+          "stewart_2_tie_rod",
+          "stewart_2_ball_head"
+        ]
+      },
+      {
+        "joint": "stewart_3",
+        "base_anchor": "ring_3",
+        "platform_anchor": "plate_3",
+        "chain": [
+          "drive_stewart_3",
+          "stewart_3_horn",
+          "stewart_3_linkage_pin",
+          "stewart_3_ball_base",
+          "stewart_3_tie_rod",
+          "stewart_3_ball_head"
+        ]
+      },
+      {
+        "joint": "stewart_4",
+        "base_anchor": "ring_4",
+        "platform_anchor": "plate_4",
+        "chain": [
+          "drive_stewart_4",
+          "stewart_4_horn",
+          "stewart_4_linkage_pin",
+          "stewart_4_ball_base",
+          "stewart_4_tie_rod",
+          "stewart_4_ball_head"
+        ]
+      },
+      {
+        "joint": "stewart_5",
+        "base_anchor": "ring_5",
+        "platform_anchor": "plate_5",
+        "chain": [
+          "drive_stewart_5",
+          "stewart_5_horn",
+          "stewart_5_linkage_pin",
+          "stewart_5_ball_base",
+          "stewart_5_tie_rod",
+          "stewart_5_ball_head"
+        ]
+      },
+      {
+        "joint": "stewart_6",
+        "base_anchor": "ring_6",
+        "platform_anchor": "plate_6",
+        "chain": [
+          "drive_stewart_6",
+          "stewart_6_horn",
+          "stewart_6_linkage_pin",
+          "stewart_6_ball_base",
+          "stewart_6_tie_rod",
+          "stewart_6_ball_head"
+        ]
+      }
+    ],
+    "required": "Solve simultaneous rod constraints and check Jacobian rank 6 across accepted poses. Anchors, lengths, joint limits and transforms await CAD."
+  },
+  "geometry": {
+    "status": "pending CAD",
+    "visible_mesh_required": true,
+    "continuity": "Axial Mating & Continuity Check",
+    "running_clearance_mm": [
+      0.1,
+      0.5
+    ],
+    "reject_gap_above_mm": 1,
+    "common_volume_mm3": 0,
+    "required_mesh_types": [
+      "motor",
+      "servo horn",
+      "tie-rod",
+      "ball joint",
+      "linkage pin",
+      "kickstand",
+      "wheel"
+    ],
+    "scope": "Check adjacent mesh pairs, fixed links and closure anchors by interface across the swept workspace. Model mount faces separately from running fits."
+  },
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Mechanics",
+      "evidence": [
+        "axial mesh continuity",
+        "swept B-Rep",
+        "CalculiX",
+        "OrcaSlicer",
+        "mass and inertia"
+      ],
+      "limits": {
+        "running_clearance_mm": [
+          0.1,
+          0.5
+        ],
+        "reject_gap_above_mm": 1,
+        "safety_factor_min": 2,
+        "nozzle_mm": 0.4,
+        "walls": 3,
+        "infill_pct": 20,
+        "mass_max_kg": 5.5
+      },
+      "status": "pending"
+    },
+    {
+      "id": "G2",
+      "name": "Electronics",
+      "evidence": [
+        "dual schematic ERC",
+        "PCB DRC and schematic parity",
+        "ngspice.dll transients",
+        "pack and BMS review"
+      ],
+      "limits": {
+        "boards": 2,
+        "erc_errors": 0,
+        "drc_errors": 0
+      },
+      "status": "pending"
+    },
+    {
+      "id": "G3",
+      "name": "Firmware and reflexes",
+      "evidence": [
+        "two ESP32-S3 builds",
+        "Wokwi",
+        "bench timing",
+        "measured actuator models",
+        "battery states"
+      ],
+      "limits": {
+        "balance_hz": 500,
+        "cliff_ms_lt": 10,
+        "voice_ms_lt": 50,
+        "fold_W_lt": 2
+      },
+      "status": "pending"
+    },
+    {
+      "id": "G4",
+      "name": "Simulation parity",
+      "evidence": [
+        "CPU MuJoCo",
+        "headless Webots",
+        "open-loop traces",
+        "closed-loop ONNX traces"
+      ],
+      "limits": {
+        "rmse_deg_max": 2,
+        "peak_deg_max": 5,
+        "settling_delta_ms_max": 100
+      },
+      "status": "pending"
+    },
+    {
+      "id": "G5",
+      "name": "Tool staging",
+      "evidence": [
+        "three configs",
+        "backup and rollback",
+        "client inventory",
+        "one heavy GUI"
+      ],
+      "limits": {
+        "managed_servers_per_target": 1,
+        "heavy_gui_max": 1,
+        "reference_tool_ceiling": 47
+      },
+      "status": "pending"
+    }
+  ]
+}

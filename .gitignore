@@ -1,0 +1,17 @@
+.cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pio/
+.agents/mcp_config.json
+*.stage-*.bak
+*.stage-*.tmp
+
+# Local FreeCAD backups and reproducible high-resolution scene meshes
+*.FCBak
+cad/exports/**/*_stl/
+cad/exports/gate1_final/scenes/
+pcb/pelvis_power_board/*.kicad_prl
+pcb/torso_expression_board/*.kicad_prl

@@ -1,0 +1,79 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "parts": {
+    "thigh_L_collector": {
+      "radii_mm": [],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 115.98701693956829,
+        "floor": 270.9192612472805
+      }
+    },
+    "thigh_R_collector": {
+      "radii_mm": [],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 124.67251789699306,
+        "floor": 280.9348620713919
+      }
+    },
+    "shank_L_collector": {
+      "radii_mm": [],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 18.37575045460636,
+        "floor": 189.26744434325994
+      }
+    },
+    "shank_R_collector": {
+      "radii_mm": [],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 89.3739253805575,
+        "floor": 54.04361105546681
+      }
+    },
+    "shank_L_wire": {
+      "radii_mm": [
+        21.99999999999992,
+        38.82403522295173
+      ],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 1.9706136340735882,
+        "floor": 113.63939447945214
+      }
+    },
+    "shank_R_wire": {
+      "radii_mm": [
+        116.21876724702214
+      ],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 92.40436249972264,
+        "floor": 55.92819809777306
+      }
+    },
+    "thigh_L_wire": {
+      "radii_mm": [
+        38.82403522295172
+      ],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 69.31956430159221,
+        "floor": 121.59482338836389
+      }
+    },
+    "thigh_R_wire": {
+      "radii_mm": [
+        116.21876724702196
+      ],
+      "overlap_mm3": {},
+      "terrain_gaps_mm": {
+        "top_step": 126.28465768205973,
+        "floor": 200.18341071627856
+      }
+    }
+  },
+  "passed": true
+}

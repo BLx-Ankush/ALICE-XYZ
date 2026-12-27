@@ -1,0 +1,124 @@
+{
+  "files": {
+    "ALICE_Pelvis_And_Legs.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Pelvis_And_Legs.FCStd",
+      "solid_count": 76,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Torso_Core.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Torso_Core.FCStd",
+      "solid_count": 16,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Stewart_Neck_And_Head.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Stewart_Neck_And_Head.FCStd",
+      "solid_count": 78,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Pass1B_Part1_Body_And_Head.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\ALICE_Pass1B_Part1_Body_And_Head.FCStd",
+      "solid_count": 141,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Pass1A_Assembly.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\ALICE_Pass1A_Assembly.FCStd",
+      "solid_count": 63,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Dual_Arms_4DOF.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Dual_Arms_4DOF.FCStd",
+      "solid_count": 76,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    },
+    "ALICE_Full_23DOF_Assembly.FCStd": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\ALICE_Full_23DOF_Assembly.FCStd",
+      "solid_count": 246,
+      "invalid_solids": [],
+      "all_valid": true,
+      "saved_view": true
+    }
+  },
+  "assembly_sha256": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "aperture": {
+    "15": {
+      "measured_mm": 15.0,
+      "rack_gaps_mm": [
+        0.24307622419941832,
+        0.24307622419941663
+      ],
+      "clashes": {
+        "pose": "jaw 15",
+        "pairs_broadphase_checked": 26,
+        "max_rod_overlap_mm3": 0.0,
+        "max_cable_overlap_mm3": 0.0,
+        "max_common_volume_mm3": 0.0,
+        "collision_count": 0,
+        "collisions": [],
+        "passed": true
+      },
+      "passed": true
+    },
+    "40": {
+      "measured_mm": 40.0,
+      "rack_gaps_mm": [
+        0.23733929226925538,
+        0.23733929226926767
+      ],
+      "clashes": {
+        "pose": "jaw 40",
+        "pairs_broadphase_checked": 24,
+        "max_rod_overlap_mm3": 0.0,
+        "max_cable_overlap_mm3": 0.0,
+        "max_common_volume_mm3": 0.0,
+        "collision_count": 0,
+        "collisions": [],
+        "passed": true
+      },
+      "passed": true
+    },
+    "65": {
+      "measured_mm": 65.0,
+      "rack_gaps_mm": [
+        0.23189188447874653,
+        0.23189188447874653
+      ],
+      "clashes": {
+        "pose": "jaw 65",
+        "pairs_broadphase_checked": 23,
+        "max_rod_overlap_mm3": 0.0,
+        "max_cable_overlap_mm3": 0.0,
+        "max_common_volume_mm3": 0.0,
+        "collision_count": 0,
+        "collisions": [],
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "crown_covered": true,
+  "wrist_contact": {
+    "L": {
+      "clearance_mm": 5.000000100000001,
+      "footprint_mm2": 374.3999999999992,
+      "passed": true
+    },
+    "R": {
+      "clearance_mm": 5.000000100000001,
+      "footprint_mm2": 374.3999999999992,
+      "passed": true
+    }
+  },
+  "passed": true
+}

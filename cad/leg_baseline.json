@@ -1,0 +1,259 @@
+{
+  "sha256": "f12556d7a7794180d83cff6232cf2cccbd0ad9baf80d3c6d245bc11ac7b6b655",
+  "mass_kg": 4.100774030413053,
+  "leg_members": {
+    "drive_hip_pitch_L": 55,
+    "hip_pitch_L_output_horn": 2.489606713388566,
+    "hip_pitch_L_linkage_pin": 1.0501487917576389,
+    "hip_pitch_L_inner_pivot_pin": 0.9814117799335007,
+    "thigh_L": 24.833065255271134,
+    "knee_pitch_L_servo_cowl": 14.33669801215363,
+    "knee_pitch_L_shield": 4.445758497217742,
+    "drive_knee_pitch_L": 55,
+    "knee_pitch_L_output_horn": 7.704486661170883,
+    "knee_pitch_L_linkage_pin": 1.5542202118013058,
+    "knee_pitch_L_inner_pivot_pin": 0.9814117799335007,
+    "shank_L": 40.78734900258066,
+    "wheel_L_fender": 8.030097040480053,
+    "drive_wheel_L": 180,
+    "wheel_L_hub": 90,
+    "wheel_L_wheel": 110,
+    "wheel_L_body": 20.64347793679873,
+    "drive_hip_pitch_R": 55,
+    "hip_pitch_R_output_horn": 2.489606713388566,
+    "hip_pitch_R_linkage_pin": 1.0501487917576389,
+    "hip_pitch_R_inner_pivot_pin": 0.9814117799335007,
+    "thigh_R": 24.857850241828046,
+    "knee_pitch_R_servo_cowl": 14.336727837648883,
+    "knee_pitch_R_shield": 4.447040993513708,
+    "drive_knee_pitch_R": 55,
+    "knee_pitch_R_output_horn": 7.704486661170883,
+    "knee_pitch_R_linkage_pin": 1.5542202118013058,
+    "knee_pitch_R_inner_pivot_pin": 0.9814117799335007,
+    "shank_R": 40.79000347165835,
+    "wheel_R_fender": 8.029977738499031,
+    "drive_wheel_R": 180,
+    "wheel_R_hub": 90,
+    "wheel_R_wheel": 110,
+    "wheel_R_body": 20.634082905793406
+  },
+  "fixed_hardware_masses_g": {
+    "pelvis_pcb1_standoffs": 3.697877218387076,
+    "kickstand_pitch_horn": 2.489606713388565,
+    "kickstand_pitch_linkage_pin": 1.0501487917576364,
+    "kickstand_inner_pivot_pin": 1.302184501779469,
+    "hip_pitch_L_output_horn": 2.489606713388566,
+    "hip_pitch_L_linkage_pin": 1.0501487917576389,
+    "hip_pitch_L_inner_pivot_pin": 0.9814117799335007,
+    "knee_pitch_L_output_horn": 7.704486661170883,
+    "knee_pitch_L_linkage_pin": 1.5542202118013058,
+    "knee_pitch_L_inner_pivot_pin": 0.9814117799335007,
+    "hip_pitch_R_output_horn": 2.489606713388566,
+    "hip_pitch_R_linkage_pin": 1.0501487917576389,
+    "hip_pitch_R_inner_pivot_pin": 0.9814117799335007,
+    "knee_pitch_R_output_horn": 7.704486661170883,
+    "knee_pitch_R_linkage_pin": 1.5542202118013058,
+    "knee_pitch_R_inner_pivot_pin": 0.9814117799335007,
+    "torso_pcb2_standoffs": 3.697877218387073,
+    "stewart_1_horn": 1.197405513760154,
+    "stewart_1_linkage_pin": 0.46848330951208034,
+    "stewart_1_ball_base": 0.257292818518754,
+    "stewart_1_nut_base": 0.2343139219011644,
+    "stewart_1_upper_stud": 0.4684833095120793,
+    "stewart_1_ball_head": 0.2572928185187531,
+    "stewart_1_nut_head": 0.2343139219011635,
+    "stewart_1_tie_rod": 3.619265623611007,
+    "stewart_2_horn": 1.197405514705683,
+    "stewart_2_linkage_pin": 0.46848330951207956,
+    "stewart_2_ball_base": 0.2572928185187534,
+    "stewart_2_nut_base": 0.23431392190116404,
+    "stewart_2_upper_stud": 0.4684833095120789,
+    "stewart_2_ball_head": 0.2572928185187529,
+    "stewart_2_nut_head": 0.2343139219011635,
+    "stewart_2_tie_rod": 3.619265623611014,
+    "stewart_3_horn": 1.1974055137601654,
+    "stewart_3_linkage_pin": 0.46848330951207867,
+    "stewart_3_ball_base": 0.2572928185187531,
+    "stewart_3_nut_base": 0.23431392190116354,
+    "stewart_3_upper_stud": 0.4684833095120791,
+    "stewart_3_ball_head": 0.2572928185187529,
+    "stewart_3_nut_head": 0.23431392190116354,
+    "stewart_3_tie_rod": 3.6192656236110063,
+    "stewart_4_horn": 1.197405514530919,
+    "stewart_4_linkage_pin": 0.4684833095120793,
+    "stewart_4_ball_base": 0.25729281851875324,
+    "stewart_4_nut_base": 0.23431392190116362,
+    "stewart_4_upper_stud": 0.46848330951207934,
+    "stewart_4_ball_head": 0.2572928185187536,
+    "stewart_4_nut_head": 0.23431392190116374,
+    "stewart_4_tie_rod": 3.6192656236110055,
+    "stewart_5_horn": 1.1974055145823503,
+    "stewart_5_linkage_pin": 0.46848330951207934,
+    "stewart_5_ball_base": 0.2572928185187534,
+    "stewart_5_nut_base": 0.23431392190116376,
+    "stewart_5_upper_stud": 0.4684833095120802,
+    "stewart_5_ball_head": 0.25729281851875385,
+    "stewart_5_nut_head": 0.23431392190116354,
+    "stewart_5_tie_rod": 3.619265623611012,
+    "stewart_6_horn": 1.1974055145309224,
+    "stewart_6_linkage_pin": 0.4684833095120799,
+    "stewart_6_ball_base": 0.2572928185187537,
+    "stewart_6_nut_base": 0.23431392190116393,
+    "stewart_6_upper_stud": 0.46848330951207906,
+    "stewart_6_ball_head": 0.2572928185187532,
+    "stewart_6_nut_head": 0.23431392190116382,
+    "stewart_6_tie_rod": 3.6192656236110046,
+    "stewart_grommet": 0.1,
+    "stewart_umbilical": 0.0,
+    "antenna_L_horn": 0.22162302639098574,
+    "antenna_L_linkage_pin": 0.511477355727356,
+    "antenna_L_spring": 1.7049865733379757,
+    "antenna_R_horn": 0.22162302639098574,
+    "antenna_R_linkage_pin": 0.511477355727356,
+    "antenna_R_spring": 1.7049865733379759,
+    "shoulder_pitch_L_horn": 1.8408655570975918,
+    "shoulder_pitch_L_linkage_pin": 1.219604619518528,
+    "shoulder_pitch_L_pivot_pin": 1.0063098531053543,
+    "shoulder_roll_L_horn": 1.8408655570975923,
+    "shoulder_roll_L_linkage_pin": 1.2196046195185288,
+    "shoulder_roll_L_pivot_pin": 1.0063098531053543,
+    "elbow_pitch_L_horn": 1.8408655570975911,
+    "elbow_pitch_L_linkage_pin": 1.2196046195185273,
+    "elbow_pitch_L_pivot_pin": 1.0063098531053536,
+    "gripper_L_horn": 0.8946948673230735,
+    "gripper_L_linkage_pin": 0.6487055490902861,
+    "gripper_L_coupler": 3.184379321893912,
+    "gripper_L_pivot_pin": 0.4296063239008514,
+    "finger_L_1_pin": 5.806750009987865,
+    "finger_L_2_pin": 5.806750009987866,
+    "shoulder_pitch_R_horn": 1.8408655570975963,
+    "shoulder_pitch_R_linkage_pin": 1.2196046195185313,
+    "shoulder_pitch_R_pivot_pin": 1.0063098531053563,
+    "shoulder_roll_R_horn": 1.8408655570975918,
+    "shoulder_roll_R_linkage_pin": 1.2196046195185313,
+    "shoulder_roll_R_pivot_pin": 1.0063098531053556,
+    "elbow_pitch_R_horn": 1.8408655570975954,
+    "elbow_pitch_R_linkage_pin": 1.2196046195185306,
+    "elbow_pitch_R_pivot_pin": 1.0063098531053551,
+    "gripper_R_horn": 0.8946948673230738,
+    "gripper_R_linkage_pin": 0.6487055490902855,
+    "gripper_R_coupler": 3.1843793218939034,
+    "gripper_R_pivot_pin": 0.4296063239008516,
+    "finger_R_1_pin": 5.806750009987863,
+    "finger_R_2_pin": 5.806750009987863
+  },
+  "joints": {
+    "hip_pitch_L": [
+      "0 0.0725 0",
+      "0 1 0"
+    ],
+    "knee_pitch_L": [
+      "-0.091241437954473 0.0095 -0.07",
+      "0 1 0"
+    ],
+    "wheel_L": [
+      "0.091241437954473 0.0495 -0.07",
+      "0 1 0"
+    ],
+    "hip_pitch_R": [
+      "0 -0.0725 0",
+      "0 1 0"
+    ],
+    "knee_pitch_R": [
+      "-0.091241437954473 -0.0095 -0.07",
+      "0 1 0"
+    ],
+    "wheel_R": [
+      "0.091241437954473 -0.0495 -0.07",
+      "0 1 0"
+    ],
+    "kickstand_pitch": [
+      "0.093 0 -0.02",
+      "0 1 0"
+    ],
+    "shoulder_pitch_L": [
+      "0.004 0.129 0.088",
+      "0 1 0"
+    ],
+    "shoulder_roll_L": [
+      "-0.041721708419642 0 0.040290185486622",
+      "-0.71933980033865 0 0.694658370459"
+    ],
+    "elbow_pitch_L": [
+      "-0.060424543228447 0 0.058351303118556",
+      "0 1 0"
+    ],
+    "gripper_L": [
+      "-0.052681316035636 0 -0.087302227581852",
+      "0 1 0"
+    ],
+    "gripper_L__opposed": [
+      "-0.052681316035636 0 -0.087302227581852",
+      "-0 -1 -0"
+    ],
+    "shoulder_pitch_R": [
+      "0.004 -0.129 0.088",
+      "0 1 0"
+    ],
+    "shoulder_roll_R": [
+      "-0.041721708419642 0 0.040290185486622",
+      "0.71933980033865 -0 -0.694658370459"
+    ],
+    "elbow_pitch_R": [
+      "-0.060424543228447 0 0.058351303118556",
+      "0 1 0"
+    ],
+    "gripper_R": [
+      "-0.052681316035636 0 -0.087302227581852",
+      "-0 -1 -0"
+    ],
+    "gripper_R__opposed": [
+      "-0.052681316035636 0 -0.087302227581852",
+      "0 1 0"
+    ],
+    "head_surge": [
+      "0 0 0.164",
+      "1 0 0"
+    ],
+    "head_sway": [
+      "0 0 0",
+      "0 1 0"
+    ],
+    "head_heave": [
+      "0 0 0",
+      "0 0 1"
+    ],
+    "head_yaw": [
+      "0 0 0",
+      "0 0 1"
+    ],
+    "head_pitch": [
+      "0 0 0",
+      "0 1 0"
+    ],
+    "head_roll": [
+      "0 0 0",
+      "1 0 0"
+    ],
+    "antenna_L": [
+      "-0.004 0.032 0.10365",
+      "0 -1 0"
+    ],
+    "antenna_R": [
+      "-0.004 -0.032 0.10365",
+      "0 -1 0"
+    ]
+  },
+  "fold_mm": 338.80458603596327,
+  "lean_deg": -24.641688038368084,
+  "safety_factors": {
+    "shoulder": 2.0743158340507115,
+    "carry": 18.32933007471681,
+    "tibia": 2.1685888093734125
+  },
+  "fender_nominal_gap_mm": 6.0,
+  "camera": "OrthographicCamera { viewportMapping ADJUST_CAMERA position 1117.7305840122806 -775.8265043666436 611.074838553382 orientation 0.7568219169188547 0.4024093513138751 0.5150604819304394 1.6026037867264 nearDistance 714.9387666120298 farDistance 2144.8162998360895 focalDistance 1429.8775332240596 height 714.9387666120298 }",
+  "leg_harness_g": 12.0,
+  "legs_g": 1247.6947008094141,
+  "leg_mass_basis": "Archived mass_report.json. Sum leg_members base masses plus the two 6 g thigh harness shares once."
+}

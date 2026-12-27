@@ -1,0 +1,719 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="ALICE_23DOF">
+  <!--All driven coordinates are neutral-relative SI. Enable park_latch only in the deployed parked configuration.-->
+  <compiler angle="radian" inertiafromgeom="false" meshdir="../simulation/alice_meshes" autolimits="true" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" solver="Newton" iterations="60" tolerance="1e-10" cone="elliptic" />
+  <asset>
+    <mesh name="pelvis" file="pelvis.stl" inertia="shell" />
+    <mesh name="pelvis_charge_port" file="pelvis_charge_port.stl" inertia="shell" />
+    <mesh name="pelvis_pcb1_standoffs" file="pelvis_pcb1_standoffs.stl" inertia="shell" />
+    <mesh name="pelvis_battery_door" file="pelvis_battery_door.stl" inertia="shell" />
+    <mesh name="battery_4s1p_lifepo4" file="battery_4s1p_lifepo4.stl" inertia="shell" />
+    <mesh name="pelvis_pcb_board1" file="pelvis_pcb_board1.stl" inertia="shell" />
+    <mesh name="cliff_tof_FL" file="cliff_tof_FL.stl" inertia="shell" />
+    <mesh name="cliff_tof_FR" file="cliff_tof_FR.stl" inertia="shell" />
+    <mesh name="cliff_tof_RL" file="cliff_tof_RL.stl" inertia="shell" />
+    <mesh name="cliff_tof_RR" file="cliff_tof_RR.stl" inertia="shell" />
+    <mesh name="drive_kickstand_pitch" file="drive_kickstand_pitch.stl" inertia="shell" />
+    <mesh name="drive_hip_pitch_L" file="drive_hip_pitch_L.stl" inertia="shell" />
+    <mesh name="drive_hip_pitch_R" file="drive_hip_pitch_R.stl" inertia="shell" />
+    <mesh name="loom_hip_L" file="loom_hip_L.stl" inertia="shell" />
+    <mesh name="loom_hip_R" file="loom_hip_R.stl" inertia="shell" />
+    <mesh name="torso_waist_aero_ribs" file="torso_waist_aero_ribs.stl" inertia="shell" />
+    <mesh name="torso_optical_band" file="torso_optical_band.stl" inertia="shell" />
+    <mesh name="waist_lidar_ld19" file="waist_lidar_ld19.stl" inertia="shell" />
+    <mesh name="torso_collar_dish" file="torso_collar_dish.stl" inertia="shell" />
+    <mesh name="torso_tummy_led" file="torso_tummy_led.stl" inertia="shell" />
+    <mesh name="torso_speaker" file="torso_speaker.stl" inertia="shell" />
+    <mesh name="mic_inmp441_F" file="mic_inmp441_F.stl" inertia="shell" />
+    <mesh name="mic_inmp441_L" file="mic_inmp441_L.stl" inertia="shell" />
+    <mesh name="mic_inmp441_R" file="mic_inmp441_R.stl" inertia="shell" />
+    <mesh name="mic_inmp441_B" file="mic_inmp441_B.stl" inertia="shell" />
+    <mesh name="torso_pcb2_standoffs" file="torso_pcb2_standoffs.stl" inertia="shell" />
+    <mesh name="torso_pcb_board2" file="torso_pcb_board2.stl" inertia="shell" />
+    <mesh name="torso_waist_skirt" file="torso_waist_skirt.stl" inertia="shell" />
+    <mesh name="torso" file="torso.stl" inertia="shell" />
+    <mesh name="torso_rear_service_shell" file="torso_rear_service_shell.stl" inertia="shell" />
+    <mesh name="drive_stewart_1" file="drive_stewart_1.stl" inertia="shell" />
+    <mesh name="drive_stewart_2" file="drive_stewart_2.stl" inertia="shell" />
+    <mesh name="drive_stewart_3" file="drive_stewart_3.stl" inertia="shell" />
+    <mesh name="drive_stewart_4" file="drive_stewart_4.stl" inertia="shell" />
+    <mesh name="drive_stewart_5" file="drive_stewart_5.stl" inertia="shell" />
+    <mesh name="drive_stewart_6" file="drive_stewart_6.stl" inertia="shell" />
+    <mesh name="stewart_grommet" file="stewart_grommet.stl" inertia="shell" />
+    <mesh name="stewart_umbilical" file="stewart_umbilical.stl" inertia="shell" />
+    <mesh name="carry_arch" file="carry_arch.stl" inertia="shell" />
+    <mesh name="drive_shoulder_pitch_L" file="drive_shoulder_pitch_L.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_L_cowl" file="shoulder_pitch_L_cowl.stl" inertia="shell" />
+    <mesh name="shoulder_mount_L" file="shoulder_mount_L.stl" inertia="shell" />
+    <mesh name="drive_shoulder_pitch_R" file="drive_shoulder_pitch_R.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_R_cowl" file="shoulder_pitch_R_cowl.stl" inertia="shell" />
+    <mesh name="shoulder_mount_R" file="shoulder_mount_R.stl" inertia="shell" />
+    <mesh name="hip_pitch_L_output_horn" file="hip_pitch_L_output_horn.stl" inertia="shell" />
+    <mesh name="hip_pitch_L_linkage_pin" file="hip_pitch_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="hip_pitch_L_inner_pivot_pin" file="hip_pitch_L_inner_pivot_pin.stl" inertia="shell" />
+    <mesh name="thigh_L" file="thigh_L.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_servo_cowl" file="knee_pitch_L_servo_cowl.stl" inertia="shell" />
+    <mesh name="drive_knee_pitch_L" file="drive_knee_pitch_L.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_idler_bearing" file="knee_pitch_L_idler_bearing.stl" inertia="shell" />
+    <mesh name="thigh_L_collector" file="thigh_L_collector.stl" inertia="shell" />
+    <mesh name="thigh_L_wire" file="thigh_L_wire.stl" inertia="shell" />
+    <mesh name="thigh_L_clip" file="thigh_L_clip.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_shield" file="knee_pitch_L_shield.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_output_horn" file="knee_pitch_L_output_horn.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_linkage_pin" file="knee_pitch_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="knee_pitch_L_inner_pivot_pin" file="knee_pitch_L_inner_pivot_pin.stl" inertia="shell" />
+    <mesh name="shank_L" file="shank_L.stl" inertia="shell" />
+    <mesh name="wheel_L_fender" file="wheel_L_fender.stl" inertia="shell" />
+    <mesh name="drive_wheel_L" file="drive_wheel_L.stl" inertia="shell" />
+    <mesh name="shank_L_bearing" file="shank_L_bearing.stl" inertia="shell" />
+    <mesh name="shank_L_retainer" file="shank_L_retainer.stl" inertia="shell" />
+    <mesh name="shank_L_fasteners" file="shank_L_fasteners.stl" inertia="shell" />
+    <mesh name="shank_L_collector" file="shank_L_collector.stl" inertia="shell" />
+    <mesh name="shank_L_wire" file="shank_L_wire.stl" inertia="shell" />
+    <mesh name="shank_L_clip" file="shank_L_clip.stl" inertia="shell" />
+    <mesh name="shank_L_stator_adapter" file="shank_L_stator_adapter.stl" inertia="shell" />
+    <mesh name="wheel_L_hub" file="wheel_L_hub.stl" inertia="shell" />
+    <mesh name="wheel_L_wheel" file="wheel_L_wheel.stl" inertia="shell" />
+    <mesh name="wheel_L_body" file="wheel_L_body.stl" inertia="shell" />
+    <mesh name="wheel_L_axle" file="wheel_L_axle.stl" inertia="shell" />
+    <mesh name="hip_pitch_R_output_horn" file="hip_pitch_R_output_horn.stl" inertia="shell" />
+    <mesh name="hip_pitch_R_linkage_pin" file="hip_pitch_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="hip_pitch_R_inner_pivot_pin" file="hip_pitch_R_inner_pivot_pin.stl" inertia="shell" />
+    <mesh name="thigh_R" file="thigh_R.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_servo_cowl" file="knee_pitch_R_servo_cowl.stl" inertia="shell" />
+    <mesh name="drive_knee_pitch_R" file="drive_knee_pitch_R.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_idler_bearing" file="knee_pitch_R_idler_bearing.stl" inertia="shell" />
+    <mesh name="thigh_R_collector" file="thigh_R_collector.stl" inertia="shell" />
+    <mesh name="thigh_R_wire" file="thigh_R_wire.stl" inertia="shell" />
+    <mesh name="thigh_R_clip" file="thigh_R_clip.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_shield" file="knee_pitch_R_shield.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_output_horn" file="knee_pitch_R_output_horn.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_linkage_pin" file="knee_pitch_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="knee_pitch_R_inner_pivot_pin" file="knee_pitch_R_inner_pivot_pin.stl" inertia="shell" />
+    <mesh name="shank_R" file="shank_R.stl" inertia="shell" />
+    <mesh name="wheel_R_fender" file="wheel_R_fender.stl" inertia="shell" />
+    <mesh name="drive_wheel_R" file="drive_wheel_R.stl" inertia="shell" />
+    <mesh name="shank_R_bearing" file="shank_R_bearing.stl" inertia="shell" />
+    <mesh name="shank_R_retainer" file="shank_R_retainer.stl" inertia="shell" />
+    <mesh name="shank_R_fasteners" file="shank_R_fasteners.stl" inertia="shell" />
+    <mesh name="shank_R_collector" file="shank_R_collector.stl" inertia="shell" />
+    <mesh name="shank_R_wire" file="shank_R_wire.stl" inertia="shell" />
+    <mesh name="shank_R_clip" file="shank_R_clip.stl" inertia="shell" />
+    <mesh name="shank_R_stator_adapter" file="shank_R_stator_adapter.stl" inertia="shell" />
+    <mesh name="wheel_R_hub" file="wheel_R_hub.stl" inertia="shell" />
+    <mesh name="wheel_R_wheel" file="wheel_R_wheel.stl" inertia="shell" />
+    <mesh name="wheel_R_body" file="wheel_R_body.stl" inertia="shell" />
+    <mesh name="wheel_R_axle" file="wheel_R_axle.stl" inertia="shell" />
+    <mesh name="kickstand_pitch_horn" file="kickstand_pitch_horn.stl" inertia="shell" />
+    <mesh name="kickstand_pitch_linkage_pin" file="kickstand_pitch_linkage_pin.stl" inertia="shell" />
+    <mesh name="kickstand_inner_pivot_pin" file="kickstand_inner_pivot_pin.stl" inertia="shell" />
+    <mesh name="kickstand_pitch_kickstand" file="kickstand_pitch_kickstand.stl" inertia="shell" />
+    <mesh name="parking_stand" file="parking_stand.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_L_horn" file="shoulder_pitch_L_horn.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_L_linkage_pin" file="shoulder_pitch_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_L_pivot_pin" file="shoulder_pitch_L_pivot_pin.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_L_cap" file="shoulder_pitch_L_cap.stl" inertia="shell" />
+    <mesh name="drive_shoulder_roll_L" file="drive_shoulder_roll_L.stl" inertia="shell" />
+    <mesh name="shoulder_roll_L_cowl" file="shoulder_roll_L_cowl.stl" inertia="shell" />
+    <mesh name="shoulder_L" file="shoulder_L.stl" inertia="shell" />
+    <mesh name="shoulder_roll_L_horn" file="shoulder_roll_L_horn.stl" inertia="shell" />
+    <mesh name="shoulder_roll_L_linkage_pin" file="shoulder_roll_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="shoulder_roll_L_pivot_pin" file="shoulder_roll_L_pivot_pin.stl" inertia="shell" />
+    <mesh name="shoulder_roll_L_cap" file="shoulder_roll_L_cap.stl" inertia="shell" />
+    <mesh name="drive_elbow_pitch_L" file="drive_elbow_pitch_L.stl" inertia="shell" />
+    <mesh name="elbow_pitch_L_cowl" file="elbow_pitch_L_cowl.stl" inertia="shell" />
+    <mesh name="upper_arm_L" file="upper_arm_L.stl" inertia="shell" />
+    <mesh name="loom_arm_L" file="loom_arm_L.stl" inertia="shell" />
+    <mesh name="elbow_pitch_L_horn" file="elbow_pitch_L_horn.stl" inertia="shell" />
+    <mesh name="elbow_pitch_L_linkage_pin" file="elbow_pitch_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="elbow_pitch_L_pivot_pin" file="elbow_pitch_L_pivot_pin.stl" inertia="shell" />
+    <mesh name="elbow_pitch_L_cap" file="elbow_pitch_L_cap.stl" inertia="shell" />
+    <mesh name="forearm_L" file="forearm_L.stl" inertia="shell" />
+    <mesh name="drive_gripper_L" file="drive_gripper_L.stl" inertia="shell" />
+    <mesh name="gripper_L_horn" file="gripper_L_horn.stl" inertia="shell" />
+    <mesh name="gripper_L_linkage_pin" file="gripper_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="gripper_L_coupler" file="gripper_L_coupler.stl" inertia="shell" />
+    <mesh name="grasp_L" file="grasp_L.stl" inertia="shell" />
+    <mesh name="gripper_L_pivot_pin" file="gripper_L_pivot_pin.stl" inertia="shell" />
+    <mesh name="knuckle_L" file="knuckle_L.stl" inertia="shell" />
+    <mesh name="finger_L_1_pin" file="finger_L_1_pin.stl" inertia="shell" />
+    <mesh name="finger_L_2_pin" file="finger_L_2_pin.stl" inertia="shell" />
+    <mesh name="finger_L_1_rack" file="finger_L_1_rack.stl" inertia="shell" />
+    <mesh name="finger_L_1" file="finger_L_1.stl" inertia="shell" />
+    <mesh name="finger_L_1_pad" file="finger_L_1_pad.stl" inertia="shell" />
+    <mesh name="finger_L_2_rack" file="finger_L_2_rack.stl" inertia="shell" />
+    <mesh name="finger_L_2" file="finger_L_2.stl" inertia="shell" />
+    <mesh name="finger_L_2_pad" file="finger_L_2_pad.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_R_horn" file="shoulder_pitch_R_horn.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_R_linkage_pin" file="shoulder_pitch_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_R_pivot_pin" file="shoulder_pitch_R_pivot_pin.stl" inertia="shell" />
+    <mesh name="shoulder_pitch_R_cap" file="shoulder_pitch_R_cap.stl" inertia="shell" />
+    <mesh name="drive_shoulder_roll_R" file="drive_shoulder_roll_R.stl" inertia="shell" />
+    <mesh name="shoulder_roll_R_cowl" file="shoulder_roll_R_cowl.stl" inertia="shell" />
+    <mesh name="shoulder_R" file="shoulder_R.stl" inertia="shell" />
+    <mesh name="shoulder_roll_R_horn" file="shoulder_roll_R_horn.stl" inertia="shell" />
+    <mesh name="shoulder_roll_R_linkage_pin" file="shoulder_roll_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="shoulder_roll_R_pivot_pin" file="shoulder_roll_R_pivot_pin.stl" inertia="shell" />
+    <mesh name="shoulder_roll_R_cap" file="shoulder_roll_R_cap.stl" inertia="shell" />
+    <mesh name="drive_elbow_pitch_R" file="drive_elbow_pitch_R.stl" inertia="shell" />
+    <mesh name="elbow_pitch_R_cowl" file="elbow_pitch_R_cowl.stl" inertia="shell" />
+    <mesh name="upper_arm_R" file="upper_arm_R.stl" inertia="shell" />
+    <mesh name="loom_arm_R" file="loom_arm_R.stl" inertia="shell" />
+    <mesh name="elbow_pitch_R_horn" file="elbow_pitch_R_horn.stl" inertia="shell" />
+    <mesh name="elbow_pitch_R_linkage_pin" file="elbow_pitch_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="elbow_pitch_R_pivot_pin" file="elbow_pitch_R_pivot_pin.stl" inertia="shell" />
+    <mesh name="elbow_pitch_R_cap" file="elbow_pitch_R_cap.stl" inertia="shell" />
+    <mesh name="forearm_R" file="forearm_R.stl" inertia="shell" />
+    <mesh name="drive_gripper_R" file="drive_gripper_R.stl" inertia="shell" />
+    <mesh name="gripper_R_horn" file="gripper_R_horn.stl" inertia="shell" />
+    <mesh name="gripper_R_linkage_pin" file="gripper_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="gripper_R_coupler" file="gripper_R_coupler.stl" inertia="shell" />
+    <mesh name="grasp_R" file="grasp_R.stl" inertia="shell" />
+    <mesh name="gripper_R_pivot_pin" file="gripper_R_pivot_pin.stl" inertia="shell" />
+    <mesh name="knuckle_R" file="knuckle_R.stl" inertia="shell" />
+    <mesh name="finger_R_1_pin" file="finger_R_1_pin.stl" inertia="shell" />
+    <mesh name="finger_R_2_pin" file="finger_R_2_pin.stl" inertia="shell" />
+    <mesh name="finger_R_1_rack" file="finger_R_1_rack.stl" inertia="shell" />
+    <mesh name="finger_R_1" file="finger_R_1.stl" inertia="shell" />
+    <mesh name="finger_R_1_pad" file="finger_R_1_pad.stl" inertia="shell" />
+    <mesh name="finger_R_2_rack" file="finger_R_2_rack.stl" inertia="shell" />
+    <mesh name="finger_R_2" file="finger_R_2.stl" inertia="shell" />
+    <mesh name="finger_R_2_pad" file="finger_R_2_pad.stl" inertia="shell" />
+    <mesh name="stewart_1_horn" file="stewart_1_horn.stl" inertia="shell" />
+    <mesh name="stewart_1_linkage_pin" file="stewart_1_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_1_ball_base" file="stewart_1_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_1_nut_base" file="stewart_1_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_1_tie_rod" file="stewart_1_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_2_horn" file="stewart_2_horn.stl" inertia="shell" />
+    <mesh name="stewart_2_linkage_pin" file="stewart_2_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_2_ball_base" file="stewart_2_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_2_nut_base" file="stewart_2_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_2_tie_rod" file="stewart_2_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_3_horn" file="stewart_3_horn.stl" inertia="shell" />
+    <mesh name="stewart_3_linkage_pin" file="stewart_3_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_3_ball_base" file="stewart_3_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_3_nut_base" file="stewart_3_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_3_tie_rod" file="stewart_3_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_4_horn" file="stewart_4_horn.stl" inertia="shell" />
+    <mesh name="stewart_4_linkage_pin" file="stewart_4_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_4_ball_base" file="stewart_4_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_4_nut_base" file="stewart_4_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_4_tie_rod" file="stewart_4_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_5_horn" file="stewart_5_horn.stl" inertia="shell" />
+    <mesh name="stewart_5_linkage_pin" file="stewart_5_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_5_ball_base" file="stewart_5_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_5_nut_base" file="stewart_5_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_5_tie_rod" file="stewart_5_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_6_horn" file="stewart_6_horn.stl" inertia="shell" />
+    <mesh name="stewart_6_linkage_pin" file="stewart_6_linkage_pin.stl" inertia="shell" />
+    <mesh name="stewart_6_ball_base" file="stewart_6_ball_base.stl" inertia="shell" />
+    <mesh name="stewart_6_nut_base" file="stewart_6_nut_base.stl" inertia="shell" />
+    <mesh name="stewart_6_tie_rod" file="stewart_6_tie_rod.stl" inertia="shell" />
+    <mesh name="stewart_1_upper_stud" file="stewart_1_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_1_ball_head" file="stewart_1_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_1_nut_head" file="stewart_1_nut_head.stl" inertia="shell" />
+    <mesh name="stewart_2_upper_stud" file="stewart_2_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_2_ball_head" file="stewart_2_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_2_nut_head" file="stewart_2_nut_head.stl" inertia="shell" />
+    <mesh name="stewart_3_upper_stud" file="stewart_3_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_3_ball_head" file="stewart_3_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_3_nut_head" file="stewart_3_nut_head.stl" inertia="shell" />
+    <mesh name="stewart_4_upper_stud" file="stewart_4_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_4_ball_head" file="stewart_4_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_4_nut_head" file="stewart_4_nut_head.stl" inertia="shell" />
+    <mesh name="stewart_5_upper_stud" file="stewart_5_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_5_ball_head" file="stewart_5_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_5_nut_head" file="stewart_5_nut_head.stl" inertia="shell" />
+    <mesh name="stewart_6_upper_stud" file="stewart_6_upper_stud.stl" inertia="shell" />
+    <mesh name="stewart_6_ball_head" file="stewart_6_ball_head.stl" inertia="shell" />
+    <mesh name="stewart_6_nut_head" file="stewart_6_nut_head.stl" inertia="shell" />
+    <mesh name="head_visor" file="head_visor.stl" inertia="shell" />
+    <mesh name="head_eye_L" file="head_eye_L.stl" inertia="shell" />
+    <mesh name="head_eye_R" file="head_eye_R.stl" inertia="shell" />
+    <mesh name="brow_rgb_L" file="brow_rgb_L.stl" inertia="shell" />
+    <mesh name="brow_rgb_R" file="brow_rgb_R.stl" inertia="shell" />
+    <mesh name="head_touch_crown" file="head_touch_crown.stl" inertia="shell" />
+    <mesh name="head_imu" file="head_imu.stl" inertia="shell" />
+    <mesh name="head_plate" file="head_plate.stl" inertia="shell" />
+    <mesh name="head" file="head.stl" inertia="shell" />
+    <mesh name="head_rear_cap" file="head_rear_cap.stl" inertia="shell" />
+    <mesh name="drive_antenna_L" file="drive_antenna_L.stl" inertia="shell" />
+    <mesh name="antenna_L_horn" file="antenna_L_horn.stl" inertia="shell" />
+    <mesh name="antenna_L_linkage_pin" file="antenna_L_linkage_pin.stl" inertia="shell" />
+    <mesh name="drive_antenna_R" file="drive_antenna_R.stl" inertia="shell" />
+    <mesh name="antenna_R_horn" file="antenna_R_horn.stl" inertia="shell" />
+    <mesh name="antenna_R_linkage_pin" file="antenna_R_linkage_pin.stl" inertia="shell" />
+    <mesh name="head_camera_seat_L" file="head_camera_seat_L.stl" inertia="shell" />
+    <mesh name="head_camera_seat_R" file="head_camera_seat_R.stl" inertia="shell" />
+    <mesh name="antenna_L_spring" file="antenna_L_spring.stl" inertia="shell" />
+    <mesh name="spring_L" file="spring_L.stl" inertia="shell" />
+    <mesh name="antenna_R_spring" file="antenna_R_spring.stl" inertia="shell" />
+    <mesh name="spring_R" file="spring_R.stl" inertia="shell" />
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" size="1.5 1.5 .02" rgba=".8 .84 .88 1" contype="1" conaffinity="2" />
+    <light pos=".8 -.6 1.6" dir="-.6 .5 -1" />
+    <body name="pelvis" pos="0 0 0.195">
+      <freejoint name="floating_base" />
+      <inertial pos="-0.0048965612013293 0.00010456511067596 -0.0038494653587419" mass="1.2213435933875" fullinertia="0.0017731643256782 0.0036940128607846 0.0045657491864208 1.2099096750827e-05 -4.8480247241519e-07 -2.4128876592247e-06" />
+      <geom name="pelvis" type="mesh" mesh="pelvis" pos="-0.001324573422 0 -4.3073720000009e-05" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="pelvis_charge_port" type="mesh" mesh="pelvis_charge_port" pos="-0.10141112700895 0.017999330771075 0.016" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+      <geom name="pelvis_pcb1_standoffs" type="mesh" mesh="pelvis_pcb1_standoffs" pos="-0.024 0 0.01305" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+      <geom name="pelvis_battery_door" type="mesh" mesh="pelvis_battery_door" pos="-0.014 0 -0.03425" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+      <geom name="battery_4s1p_lifepo4" type="mesh" mesh="battery_4s1p_lifepo4" pos="-0.014 0 -0.0125" rgba="0.16 0.34 0.56 1" contype="0" conaffinity="0" group="1" />
+      <geom name="pelvis_pcb_board1" type="mesh" mesh="pelvis_pcb_board1" pos="-0.02399978128799 0 0.0181" rgba="0.11 0.26 0.2 1" contype="0" conaffinity="0" group="1" />
+      <geom name="cliff_tof_FL" type="mesh" mesh="cliff_tof_FL" pos="0.09755781006651 0.04149354271795 -0.0132512875127" rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="cliff_tof_FR" type="mesh" mesh="cliff_tof_FR" pos="0.09755781006651 -0.04149354271795 -0.0132512875127" rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="cliff_tof_RL" type="mesh" mesh="cliff_tof_RL" pos="-0.1067266203016 0.02529621853923 -0.0162512875127" rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="cliff_tof_RR" type="mesh" mesh="cliff_tof_RR" pos="-0.1067266203016 -0.02529621853923 -0.0162512875127" rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="drive_kickstand_pitch" type="mesh" mesh="drive_kickstand_pitch" pos="0.08175 0 -0.02" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="drive_hip_pitch_L" type="mesh" mesh="drive_hip_pitch_L" pos="0 0.0725 0.01125" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="drive_hip_pitch_R" type="mesh" mesh="drive_hip_pitch_R" pos="0 -0.0725 0.01125" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+      <geom name="loom_hip_L" type="mesh" mesh="loom_hip_L" pos="0.002657537699555 0.052175 -0.02045338466575" rgba="1 0.70196078431373 0.27843137254902 0.94" contype="0" conaffinity="0" group="1" />
+      <geom name="loom_hip_R" type="mesh" mesh="loom_hip_R" pos="0.002657537699555 -0.052175 -0.02045338466575" rgba="1 0.70196078431373 0.27843137254902 0.94" contype="0" conaffinity="0" group="1" />
+      <body name="torso" pos="0 0 0.03605">
+        <inertial pos="0.0022680535178109 -2.1926222880294e-08 0.066445155320634" mass="0.87389630182641" fullinertia="0.0050971894233068 0.002527015351942 0.0053399107340833 -1.0139741117768e-07 4.5248421930536e-06 2.6136894006305e-07" />
+        <geom name="torso_waist_aero_ribs" type="mesh" mesh="torso_waist_aero_ribs" pos="-0.08 0 0.01895" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_optical_band" type="mesh" mesh="torso_optical_band" pos="0 0 0.029" rgba="0.058823529411765 0.074509803921569 0.098039215686275 0.72" contype="0" conaffinity="0" group="1" />
+        <geom name="waist_lidar_ld19" type="mesh" mesh="waist_lidar_ld19" pos="0 0 0.018925" rgba="0.058823529411765 0.074509803921569 0.098039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_collar_dish" type="mesh" mesh="torso_collar_dish" pos="0 0 0.11355" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_tummy_led" type="mesh" mesh="torso_tummy_led" pos="0.09155529723752 0 0.065" rgba="1 0.70196078431373 0.27843137254902 0.94" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_speaker" type="mesh" mesh="torso_speaker" pos="0.06605 0 0.0965" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="mic_inmp441_F" type="mesh" mesh="mic_inmp441_F" pos="0.05955 0 0.1102" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="mic_inmp441_L" type="mesh" mesh="mic_inmp441_L" pos="0 0.06095 0.1102" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="mic_inmp441_R" type="mesh" mesh="mic_inmp441_R" pos="0 -0.06095 0.1102" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="mic_inmp441_B" type="mesh" mesh="mic_inmp441_B" pos="-0.05955 0 0.1102" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_pcb2_standoffs" type="mesh" mesh="torso_pcb2_standoffs" pos="0.023 0 0.04155" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_pcb_board2" type="mesh" mesh="torso_pcb_board2" pos="0.02299978128799 0 0.0466" rgba="0.11 0.26 0.2 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_waist_skirt" type="mesh" mesh="torso_waist_skirt" pos="0 0 0.011" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso" type="mesh" mesh="torso" pos="0.03619275313583 0 0.078" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+        <geom name="torso_rear_service_shell" type="mesh" mesh="torso_rear_service_shell" pos="-0.057716665473745 5.0022208597511e-15 0.078075" rgba="0.92549019607843 0.93725490196078 0.95686274509804 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_1" type="mesh" mesh="drive_stewart_1" pos="0.020510797183175 0.018468004735503 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_2" type="mesh" mesh="drive_stewart_2" pos="0.0057383626665705 0.027087012183655 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_3" type="mesh" mesh="drive_stewart_3" pos="-0.02627001194443 0.0085288690447465 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_4" type="mesh" mesh="drive_stewart_4" pos="-0.02627001194443 -0.0085288690447465 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_5" type="mesh" mesh="drive_stewart_5" pos="0.0057383626665705 -0.027087012183655 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_stewart_6" type="mesh" mesh="drive_stewart_6" pos="0.020510797183175 -0.018468004735503 0.1145" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="stewart_grommet" type="mesh" mesh="stewart_grommet" pos="6.2069220299987e-07 0 0.109" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="stewart_umbilical" type="mesh" mesh="stewart_umbilical" pos="2.5533419999668e-08 3.7156240000336e-08 0.13565" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="carry_arch" type="mesh" mesh="carry_arch" pos="-0.0305 0 0.08" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_shoulder_pitch_L" type="mesh" mesh="drive_shoulder_pitch_L" pos="0.004 0.129 0.07675" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="shoulder_pitch_L_cowl" type="mesh" mesh="shoulder_pitch_L_cowl" pos="0.004 0.129 0.076825" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="shoulder_mount_L" type="mesh" mesh="shoulder_mount_L" pos="0.004 0.10235 0.0745" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_shoulder_pitch_R" type="mesh" mesh="drive_shoulder_pitch_R" pos="0.004 -0.129 0.07675" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="shoulder_pitch_R_cowl" type="mesh" mesh="shoulder_pitch_R_cowl" pos="0.004 -0.129 0.076825" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="shoulder_mount_R" type="mesh" mesh="shoulder_mount_R" pos="0.004 -0.10235 0.0745" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <body name="shoulder_L" pos="0.004 0.129 0.088">
+          <joint name="shoulder_pitch_L" type="hinge" axis="0 1 0" damping="0.035" armature="0.002" range="-0.5 3.8" />
+          <inertial pos="-0.039623580921989 0.001275061820329 0.025491603828901" mass="0.09198690902141" fullinertia="3.6640456865713e-05 6.1948392672872e-05 5.2168013422454e-05 -4.0908646121763e-06 1.3708674919562e-05 2.5098272027117e-06" />
+          <geom name="shoulder_pitch_L_horn" type="mesh" mesh="shoulder_pitch_L_horn" pos="1.4996684449819e-15 0.0195 -5.5511151231258e-17" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_L_linkage_pin" type="mesh" mesh="shoulder_pitch_L_linkage_pin" pos="1.9949319973733e-16 0.02325 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_L_pivot_pin" type="mesh" mesh="shoulder_pitch_L_pivot_pin" pos="-2.0036056147532e-16 -0.0214 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_L_cap" type="mesh" mesh="shoulder_pitch_L_cap" pos="-1.0009354456386e-15 0.02985 0" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_shoulder_roll_L" type="mesh" mesh="drive_shoulder_roll_L" pos="-0.049536615087305 0 0.0321976127328" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_roll_L_cowl" type="mesh" mesh="shoulder_roll_L_cowl" pos="-0.049484816811435 0 0.03225162788355" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_L" type="mesh" mesh="shoulder_L" pos="-0.01911442441049 0.002 0.0085968772861" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <body name="upper_arm_L" pos="-0.041721708419642 0 0.040290185486622">
+            <joint name="shoulder_roll_L" type="hinge" axis="-0.71933980033865 0 0.694658370459" damping="0.035" armature="0.002" range="-0.7 0.7" />
+            <inertial pos="-0.033393138634419 0.0049931221949428 0.032007393145499" mass="0.11057859420973" fullinertia="0.00014720494344834 0.00023300219048974 0.00017044648111872 -3.5230288869219e-06 0.00010627439521767 5.7084466300607e-06" />
+            <geom name="shoulder_roll_L_horn" type="mesh" mesh="shoulder_roll_L_horn" pos="-0.014530663966838 0 0.014032099083278" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_L_linkage_pin" type="mesh" mesh="shoulder_roll_L_linkage_pin" pos="-0.017592973320948 0 0.017049981863628" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_L_pivot_pin" type="mesh" mesh="shoulder_roll_L_pivot_pin" pos="0.016227461771802 0 -0.015728896888222" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_L_cap" type="mesh" mesh="shoulder_roll_L_cap" pos="-0.020340771645763 6.0461709999737e-07 0.019623389410878" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="drive_elbow_pitch_L" type="mesh" mesh="drive_elbow_pitch_L" pos="-0.052331970474618 0 0.050536396450878" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+            <geom name="elbow_pitch_L_cowl" type="mesh" mesh="elbow_pitch_L_cowl" pos="-0.052385920959653 0 0.050588495828678" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+            <geom name="upper_arm_L" type="mesh" mesh="upper_arm_L" pos="-0.0083776079273082 0.00599128859405 0.0080738656764781" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="loom_arm_L" type="mesh" mesh="loom_arm_L" pos="-0.0071149570557082 -0.02486523748995 -0.013392480989672" rgba="1 0.70196078431373 0.27843137254902 0.94" contype="0" conaffinity="0" group="1" />
+            <body name="forearm_L" pos="-0.060424543228447 0 0.058351303118556">
+              <joint name="elbow_pitch_L" type="hinge" axis="0 1 0" damping="0.035" armature="0.002" range="-0.28 2.5" />
+              <inertial pos="-0.038910200659933 0.0011992482732824 -0.047141245975284" mass="0.098464383788352" fullinertia="0.000103152231019 0.00011230895090905 7.5302484641004e-05 -4.2440951623315e-06 -4.3913263993759e-05 -5.1336998053837e-06" />
+              <geom name="elbow_pitch_L_horn" type="mesh" mesh="elbow_pitch_L_horn" pos="-2.152444888992e-14 0.0195 2.2370993946197e-14" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_L_linkage_pin" type="mesh" mesh="elbow_pitch_L_linkage_pin" pos="-1.5265566588596e-15 0.02325 2.2370993946197e-14" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_L_pivot_pin" type="mesh" mesh="elbow_pitch_L_pivot_pin" pos="-1.1532441668294e-14 -0.0214 -2.7644553313166e-14" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_L_cap" type="mesh" mesh="elbow_pitch_L_cap" pos="-2.152444888992e-14 0.02985 -2.7644553313166e-14" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="forearm_L" type="mesh" mesh="forearm_L" pos="-0.029685368713292 0.002 -0.030970022612128" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="drive_gripper_L" type="mesh" mesh="drive_gripper_L" pos="-0.052398303648612 0 -0.052788898214978" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_L_horn" type="mesh" mesh="gripper_L_horn" pos="-0.045162403396512 0 -0.063795452968478" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_L_linkage_pin" type="mesh" mesh="gripper_L_linkage_pin" pos="-0.041931544940062 0 -0.066612399827728" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_L_coupler" type="mesh" mesh="gripper_L_coupler" pos="-0.041315530887312 0 -0.066910588904128" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="grasp_L" type="mesh" mesh="grasp_L" pos="-0.048270148053712 0 -0.072148378115428" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_L_pivot_pin" type="mesh" mesh="gripper_L_pivot_pin" pos="-0.064047050259962 0 -0.048502967465928" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="knuckle_L" type="mesh" mesh="knuckle_L" pos="-0.064832639031912 0 -0.042719771958178" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+              <geom name="finger_L_1_pin" type="mesh" mesh="finger_L_1_pin" pos="-0.052681316035612 0.0245 -0.087302227581828" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="finger_L_2_pin" type="mesh" mesh="finger_L_2_pin" pos="-0.052681316035612 -0.0245 -0.087302227581828" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <body name="jaw_L_1" pos="-0.052681316035636 0 -0.087302227581852">
+                <joint name="gripper_L" type="slide" axis="0 1 0" damping="0.5" armature="0.002" range="0 0.025" />
+                <inertial pos="-0.0055658845816226 0.0091689754893899 -0.0085959107490128" mass="0.0057071681680382" fullinertia="1.6444093634524e-06 1.4023446110179e-06 1.1753627894487e-06 2.2262536414386e-07 -5.5136236899755e-07 4.6781683090881e-07" />
+                <geom name="finger_L_1_rack" type="mesh" mesh="finger_L_1_rack" pos="0.0047417633457744 -0.01025 0.010287472210974" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_L_1" type="mesh" mesh="finger_L_1" pos="-0.0059953550244755 0.0135 -0.011785931625976" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_L_1_pad" type="mesh" mesh="finger_L_1_pad" pos="-0.012290756680176 0.0085 -0.018355851934176" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              </body>
+              <body name="jaw_L_2" pos="-0.052681316035636 0 -0.087302227581852">
+                <joint name="gripper_L__opposed" type="slide" axis="-0 -1 -0" damping="0.5" armature="0.002" range="0 0.025" />
+                <inertial pos="-0.00038604821374136 -0.0096413873142942 -0.0028500294918196" mass="0.0066542469443661" fullinertia="3.1441407672878e-06 3.7745515293733e-06 2.077888506762e-06 -4.8696726856564e-07 -1.6871699260319e-06 -8.0523178387164e-07" />
+                <geom name="finger_L_2_rack" type="mesh" mesh="finger_L_2_rack" pos="0.020002782828724 0.01025 0.029133261776324" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_L_2" type="mesh" mesh="finger_L_2" pos="0.0018711498636745 -0.0135 -0.0020716071077758" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_L_2_pad" type="mesh" mesh="finger_L_2_pad" pos="-0.012290756680176 -0.0085 -0.018355851934176" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="shoulder_R" pos="0.004 -0.129 0.088">
+          <joint name="shoulder_pitch_R" type="hinge" axis="0 1 0" damping="0.035" armature="0.002" range="-0.5 3.8" />
+          <inertial pos="-0.039624871514859 -0.0012744676022561 0.025492472135863" mass="0.091990398604355" fullinertia="3.6639920383867e-05 6.1947185310693e-05 5.2166077745771e-05 4.0889444023978e-06 1.3706682152045e-05 -2.5085953982959e-06" />
+          <geom name="shoulder_pitch_R_horn" type="mesh" mesh="shoulder_pitch_R_horn" pos="1.4996684449819e-15 -0.0195 -5.5511151231258e-17" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_R_linkage_pin" type="mesh" mesh="shoulder_pitch_R_linkage_pin" pos="1.9949319973733e-16 -0.02325 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_R_pivot_pin" type="mesh" mesh="shoulder_pitch_R_pivot_pin" pos="-2.0036056147532e-16 0.0214 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_pitch_R_cap" type="mesh" mesh="shoulder_pitch_R_cap" pos="-1.0009354456386e-15 -0.02985 0" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_shoulder_roll_R" type="mesh" mesh="drive_shoulder_roll_R" pos="-0.049536615087305 0 0.0321976127328" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_roll_R_cowl" type="mesh" mesh="shoulder_roll_R_cowl" pos="-0.049484816811435 0 0.03225162788355" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shoulder_R" type="mesh" mesh="shoulder_R" pos="-0.01911442441049 -0.002 0.0085968772861" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <body name="upper_arm_R" pos="-0.041721708419642 0 0.040290185486622">
+            <joint name="shoulder_roll_R" type="hinge" axis="0.71933980033865 -0 -0.694658370459" damping="0.035" armature="0.002" range="-0.7 0.7" />
+            <inertial pos="-0.033393140140175 -0.0049930207565561 0.032007367992667" mass="0.11057286771464" fullinertia="0.00014719930095766 0.00023299279314374 0.00017044061720025 3.5218341912439e-06 0.00010627035954614 -5.7072877900185e-06" />
+            <geom name="shoulder_roll_R_horn" type="mesh" mesh="shoulder_roll_R_horn" pos="-0.014530663966838 0 0.014032099083278" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_R_linkage_pin" type="mesh" mesh="shoulder_roll_R_linkage_pin" pos="-0.017592973320948 0 0.017049981863628" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_R_pivot_pin" type="mesh" mesh="shoulder_roll_R_pivot_pin" pos="0.016227461771802 0 -0.015728896888222" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="shoulder_roll_R_cap" type="mesh" mesh="shoulder_roll_R_cap" pos="-0.020340771645763 -6.0461709999737e-07 0.019623389410878" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="drive_elbow_pitch_R" type="mesh" mesh="drive_elbow_pitch_R" pos="-0.052331970474618 0 0.050536396450878" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+            <geom name="elbow_pitch_R_cowl" type="mesh" mesh="elbow_pitch_R_cowl" pos="-0.052385920959653 0 0.050588495828678" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+            <geom name="upper_arm_R" type="mesh" mesh="upper_arm_R" pos="-0.0083776079273082 -0.00599128859405 0.0080738656764781" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="loom_arm_R" type="mesh" mesh="loom_arm_R" pos="-0.0071149570557082 0.02486523748995 -0.013392480989672" rgba="1 0.70196078431373 0.27843137254902 0.94" contype="0" conaffinity="0" group="1" />
+            <body name="forearm_R" pos="-0.060424543228447 0 0.058351303118556">
+              <joint name="elbow_pitch_R" type="hinge" axis="0 1 0" damping="0.035" armature="0.002" range="-0.28 2.5" />
+              <inertial pos="-0.038910119301567 -0.0011991312071467 -0.047141245239609" mass="0.098464562741323" fullinertia="0.0001031517901175 0.00011230839320218 7.5301974301458e-05 4.243635623567e-06 -4.3913114542533e-05 5.133154380227e-06" />
+              <geom name="elbow_pitch_R_horn" type="mesh" mesh="elbow_pitch_R_horn" pos="-2.152444888992e-14 -0.0195 2.2370993946197e-14" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_R_linkage_pin" type="mesh" mesh="elbow_pitch_R_linkage_pin" pos="-1.5265566588596e-15 -0.02325 2.2370993946197e-14" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_R_pivot_pin" type="mesh" mesh="elbow_pitch_R_pivot_pin" pos="-1.1532441668294e-14 0.0214 -2.7644553313166e-14" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="elbow_pitch_R_cap" type="mesh" mesh="elbow_pitch_R_cap" pos="-2.152444888992e-14 -0.02985 -2.7644553313166e-14" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="forearm_R" type="mesh" mesh="forearm_R" pos="-0.029685368713292 -0.002 -0.030970022612128" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="drive_gripper_R" type="mesh" mesh="drive_gripper_R" pos="-0.052398303648612 0 -0.052788898214978" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_R_horn" type="mesh" mesh="gripper_R_horn" pos="-0.045162403396512 0 -0.063795452968478" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_R_linkage_pin" type="mesh" mesh="gripper_R_linkage_pin" pos="-0.041931544940062 0 -0.066612399827728" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_R_coupler" type="mesh" mesh="gripper_R_coupler" pos="-0.041315530887312 0 -0.066910588904128" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+              <geom name="grasp_R" type="mesh" mesh="grasp_R" pos="-0.048270148053712 0 -0.072148378115428" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+              <geom name="gripper_R_pivot_pin" type="mesh" mesh="gripper_R_pivot_pin" pos="-0.064047050259962 0 -0.048502967465928" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="knuckle_R" type="mesh" mesh="knuckle_R" pos="-0.064832639031912 0 -0.042719771958178" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+              <geom name="finger_R_1_pin" type="mesh" mesh="finger_R_1_pin" pos="-0.052681316035612 -0.0245 -0.087302227581828" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <geom name="finger_R_2_pin" type="mesh" mesh="finger_R_2_pin" pos="-0.052681316035612 0.0245 -0.087302227581828" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+              <body name="jaw_R_1" pos="-0.052681316035636 0 -0.087302227581852">
+                <joint name="gripper_R" type="slide" axis="-0 -1 -0" damping="0.5" armature="0.002" range="0 0.025" />
+                <inertial pos="-0.0055645367481565 -0.0091673238298324 -0.0085934375269622" mass="0.0057062435776853" fullinertia="1.6445403745202e-06 1.4022547138931e-06 1.1754526135833e-06 -2.2267581170072e-07 -5.5132401914856e-07 -4.6792223898351e-07" />
+                <geom name="finger_R_1_rack" type="mesh" mesh="finger_R_1_rack" pos="0.0047417633457744 0.01025 0.010287472210974" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_R_1" type="mesh" mesh="finger_R_1" pos="-0.0059953550244755 -0.0135 -0.011785931625976" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_R_1_pad" type="mesh" mesh="finger_R_1_pad" pos="-0.012290756680176 -0.0085 -0.018355851934176" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              </body>
+              <body name="jaw_R_2" pos="-0.052681316035636 0 -0.087302227581852">
+                <joint name="gripper_R__opposed" type="slide" axis="0 1 0" damping="0.5" armature="0.002" range="0 0.025" />
+                <inertial pos="-0.0003917898971785 0.0096447522588642 -0.0028588249893462" mass="0.0066467010940665" fullinertia="3.1389152923866e-06 3.7690331923476e-06 2.0745737926664e-06 4.8595353022276e-07 -1.6847220845112e-06 8.0354466392754e-07" />
+                <geom name="finger_R_2_rack" type="mesh" mesh="finger_R_2_rack" pos="0.020002782828724 -0.01025 0.029133261776324" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_R_2" type="mesh" mesh="finger_R_2" pos="0.0018711498636745 0.0135 -0.0020716071077758" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+                <geom name="finger_R_2_pad" type="mesh" mesh="finger_R_2_pad" pos="-0.012290756680176 0.0085 -0.018355851934176" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="stewart_1_crank" pos="0.027199100612473 0.024490180192734 0.1145">
+          <joint name="stewart_1" type="hinge" axis="-0.74314482547739 -0.66913060635886 -0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="0.011576195614691 -0.0069295643526557 -0.00098092076784023" mass="0.0026634551279864" fullinertia="8.6428239810737e-08 2.1892255829136e-07 2.8496386821497e-07 1.0030767367329e-07 1.0639230266164e-08 -1.227233037311e-08" />
+          <geom name="stewart_1_horn" type="mesh" mesh="stewart_1_horn" pos="0.0071074468260974 -0.0061278629313437 -0.0015366349129" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_1_linkage_pin" type="mesh" mesh="stewart_1_linkage_pin" pos="0.020295752322777 -0.011117557365807 -0.0017105077395" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_1_ball_base" type="mesh" mesh="stewart_1_ball_base" pos="0.020704394302142 -0.010889402453219 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_1_nut_base" type="mesh" mesh="stewart_1_nut_base" pos="0.024335912858682 -0.0086979512284442 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_1_rod" pos="0.020704487118674 -0.010889402453216 -0.0015346424223707">
+            <joint name="stewart_1_spherical" type="ball" damping=".00003" />
+            <inertial pos="-0.0055161750302216 -0.0022038728319138 0.021517321192794" mass="0.003619265623611" fullinertia="6.9647572284812e-07 7.3265255874546e-07 6.218821429841e-08 -1.6425077539407e-08 1.742040953809e-07 6.9766367237311e-08" />
+            <geom name="stewart_1_tie_rod" type="mesh" mesh="stewart_1_tie_rod" pos="-0.0057269606091519 -0.0021502048751485 0.021513076872571" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="stewart_2_crank" pos="0.00760956788393 0.035800202186857 0.1145">
+          <joint name="stewart_2" type="hinge" axis="0.20791169081776 0.97814760073381 0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="-0.011789276578333 0.0065604973050886 -0.0009809207692642" mass="0.0026634551294249" fullinertia="9.8929985090056e-08 2.0642081313789e-07 2.8496386831272e-07 1.0752555966513e-07 -1.5947765032413e-08 3.0776785007933e-09" />
+          <geom name="stewart_2_horn" type="mesh" mesh="stewart_2_horn" pos="-0.009254224975935 0.0026689611309677 -0.00153661133165" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_linkage_pin" type="mesh" mesh="stewart_2_linkage_pin" pos="-0.01972700118079 0.012017865083643 -0.00171030026245" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_ball_base" type="mesh" mesh="stewart_2_ball_base" pos="-0.019782742715853 0.012485907242778 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_nut_base" type="mesh" mesh="stewart_2_nut_base" pos="-0.019846428111706 0.016432359309053 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_2_rod" pos="-0.019782742715855 0.012485910590492 -0.0015346424223707">
+            <joint name="stewart_2_spherical" type="ball" damping=".00003" />
+            <inertial pos="0.00084947765625008 -0.005879084123861 0.02151732119278" mass="0.003619265623611" fullinertia="7.3783288426575e-07 6.9129539743669e-07 6.2188214189558e-08 7.4524903882098e-09 -2.6682600241986e-08 1.8574835563543e-07" />
+            <geom name="stewart_2_tie_rod" type="mesh" mesh="stewart_2_tie_rod" pos="0.00078782800613193 -0.0058324992534088 0.021521565549771" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="stewart_3_crank" pos="-0.034808668496403 0.011310021994123 0.1145">
+          <joint name="stewart_3" type="hinge" axis="0.95105651629515 -0.30901699437495 -0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="0.00021308095921355 0.013490061657828 -0.00098092076784023" mass="0.0026634551279864" fullinertia="2.7266797226678e-07 3.2682825835317e-08 2.8496386821496e-07 7.2178859940137e-09 5.3085347336619e-09 1.535000887376e-08" />
+          <geom name="stewart_3_horn" type="mesh" mesh="stewart_3_horn" pos="0.0012179525337026 0.0098456001174289 -0.0015366349129" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_linkage_pin" type="mesh" mesh="stewart_3_linkage_pin" pos="-0.00051978064375238 0.023135679237607 -0.0017105077395" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_ball_base" type="mesh" mesh="stewart_3_ball_base" pos="-0.00092180857578738 0.023375313043707 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_nut_base" type="mesh" mesh="stewart_3_nut_base" pos="-0.0045093704363874 0.025677070609797 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_3_rod" pos="-0.00092174440281937 0.023375313043708 -0.0015346424223708">
+            <joint name="stewart_3_spherical" type="ball" damping=".00003" />
+            <inertial pos="0.0046666973742585 -0.0036752112919364 0.021517321192794" mass="0.003619265623611" fullinertia="7.0938381536287e-07 7.1974446623071e-07 6.2188214298409e-08 2.3877568227522e-08 -1.4752149404772e-07 1.1598198842449e-07" />
+            <geom name="stewart_3_tie_rod" type="mesh" mesh="stewart_3_tie_rod" pos="0.004420965313022 -0.0036813449576008 0.021513076872571" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="stewart_4_crank" pos="-0.034808668496403 -0.011310021994123 0.1145">
+          <joint name="stewart_4" type="hinge" axis="-0.95105651629515 -0.30901699437495 0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="0.00021308096103519 -0.013490061660853 -0.00098092076914796" mass="0.002663455128996" fullinertia="2.7266797233608e-07 3.2682825870271e-08 2.8496386829302e-07 -7.2178859595088e-09 5.3085347483285e-09 -1.5350008899655e-08" />
+          <geom name="stewart_4_horn" type="mesh" mesh="stewart_4_horn" pos="0.0012181797330426 -0.0098456001174289 -0.0015364721896501" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_linkage_pin" type="mesh" mesh="stewart_4_linkage_pin" pos="-0.00051966852450237 -0.023135414023537 -0.00171030026245" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_ball_base" type="mesh" mesh="stewart_4_ball_base" pos="-0.00092168022985237 -0.023375313043712 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_nut_base" type="mesh" mesh="stewart_4_nut_base" pos="-0.0045093076496074 -0.025677070609797 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_4_rod" pos="-0.00092174440281937 -0.023375313043708 -0.0015346424223707">
+            <joint name="stewart_4_spherical" type="ball" damping=".00003" />
+            <inertial pos="0.0046666973753788 0.0036752112899812 0.021517321192885" mass="0.003619265623611" fullinertia="7.0919484173896e-07 7.1992864776541e-07 6.2193006387615e-08 -2.3765433581091e-08 -1.4749966272358e-07 -1.1603776593257e-07" />
+            <geom name="stewart_4_tie_rod" type="mesh" mesh="stewart_4_tie_rod" pos="0.004892485834212 0.0036359739844358 0.021520322576021" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="stewart_5_crank" pos="0.00760956788393 -0.035800202186857 0.1145">
+          <joint name="stewart_5" type="hinge" axis="-0.20791169081776 0.97814760073381 -0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="-0.011789276577894 -0.0065604973050101 -0.00098092076906636" mass="0.0026634551288711" fullinertia="9.892998508888e-08 2.0642081312726e-07 2.8496386830377e-07 -1.075255596648e-07 -1.5947765030129e-08 -3.0776785001785e-09" />
+          <geom name="stewart_5_horn" type="mesh" mesh="stewart_5_horn" pos="-0.00925424499039 -0.0026689611309677 -0.00153679568505" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_linkage_pin" type="mesh" mesh="stewart_5_linkage_pin" pos="-0.01972703480818 -0.012017870932578 -0.0017105077395" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_ball_base" type="mesh" mesh="stewart_5_ball_base" pos="-0.019782742715855 -0.012485913938208 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_nut_base" type="mesh" mesh="stewart_5_nut_base" pos="-0.019846428111706 -0.016432367614538 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_5_rod" pos="-0.019782742715855 -0.012485910590492 -0.0015346424223708">
+            <joint name="stewart_5_spherical" type="ball" damping=".00003" />
+            <inertial pos="0.00084947765571544 0.0058790841238427 0.021517321192806" mass="0.003619265623611" fullinertia="7.3783086451214e-07 6.9129685448395e-07 6.2188776895897e-08 -7.4313082400483e-09 -2.6688309187654e-08 -1.8574959002396e-07" />
+            <geom name="stewart_5_tie_rod" type="mesh" mesh="stewart_5_tie_rod" pos="0.00090246180503743 0.0059175132333838 0.021513154672121" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="stewart_6_crank" pos="0.027199100612473 -0.024490180192734 0.1145">
+          <joint name="stewart_6" type="hinge" axis="0.74314482547739 -0.66913060635886 0" damping="0.01" armature="0.00025" range="-1.239183768916 1.3788101090755" />
+          <inertial pos="0.0115761956164 0.0069295643557459 -0.00098092076914802" mass="0.002663455128996" fullinertia="8.6428239884185e-08 2.1892255832218e-07 2.8496386829302e-07 -1.003076737054e-07 1.0639230281251e-08 1.2272330398759e-08" />
+          <geom name="stewart_6_horn" type="mesh" mesh="stewart_6_horn" pos="0.0071074468260974 0.0061280180962537 -0.0015364721896501" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_linkage_pin" type="mesh" mesh="stewart_6_linkage_pin" pos="0.020295914486377 0.011117799879117 -0.00171030026245" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_ball_base" type="mesh" mesh="stewart_6_ball_base" pos="0.020704579935202 0.010889402453219 -0.0015346424224" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_nut_base" type="mesh" mesh="stewart_6_nut_base" pos="0.024336003670302 0.0086979512284442 0.00015266873214992" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="stewart_6_rod" pos="0.020704487118674 0.010889402453216 -0.0015346424223708">
+            <joint name="stewart_6_spherical" type="ball" damping=".00003" />
+            <inertial pos="-0.0055161750286482 0.0022038728346999 0.021517321192912" mass="0.003619265623611" fullinertia="6.9672990195173e-07 7.3239236491908e-07 6.219422902118e-08 1.6576661883575e-08 1.742537303406e-07 -6.9700858252943e-08" />
+            <geom name="stewart_6_tie_rod" type="mesh" mesh="stewart_6_tie_rod" pos="-0.0052817950470119 0.002210677382269 0.021519451466421" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+          </body>
+        </body>
+        <body name="head_plate" pos="0 0 0.164">
+          <joint name="passive_head_x" type="slide" axis="1 0 0" damping=".5" />
+          <joint name="passive_head_y" type="slide" axis="0 1 0" damping=".5" />
+          <joint name="passive_head_z" type="slide" axis="0 0 1" damping=".5" />
+          <joint name="passive_head_rotation" type="ball" damping=".002" />
+          <inertial pos="0.0048847731144743 0.00014452243283572 0.047291559774881" mass="0.21748881756073" fullinertia="0.00055459137113365 0.00048148350445479 0.00052668560565418 1.4263263517559e-07 -8.0487491818083e-06 1.3160256120578e-06" />
+          <geom name="stewart_1_upper_stud" type="mesh" mesh="stewart_1_upper_stud" pos="0.03647100343333 0.0088991375063665 -0.0083152668499" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_1_ball_head" type="mesh" mesh="stewart_1_ball_head" pos="0.03687117126303 0.0091930320327855 -0.008" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_1_nut_head" type="mesh" mesh="stewart_1_nut_head" pos="0.04044723818569 0.012013941738007 -0.0074309011624" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_upper_stud" type="mesh" mesh="stewart_2_upper_stud" pos="-0.01079879245218 0.036034475802 -0.0083152668499" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_ball_head" type="mesh" mesh="stewart_2_ball_head" pos="-0.010474205025307 0.036527963340815 -0.008" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_2_nut_head" type="mesh" mesh="stewart_2_nut_head" pos="-0.0099520858934955 0.040610204643795 -0.0074309011624" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_upper_stud" type="mesh" mesh="stewart_3_upper_stud" pos="-0.025942501947185 0.0271353671486 -0.0083152668499" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_ball_head" type="mesh" mesh="stewart_3_ball_head" pos="-0.026397074175625 0.02733491241287 -0.008" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_3_nut_head" type="mesh" mesh="stewart_3_nut_head" pos="-0.03025796962632 0.02925146014683 -0.0074309011624" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_upper_stud" type="mesh" mesh="stewart_4_upper_stud" pos="-0.025992320924215 -0.027086759865485 -0.0081569505689" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_ball_head" type="mesh" mesh="stewart_4_ball_head" pos="-0.02639712492375 -0.02733491241287 -0.008" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_4_nut_head" type="mesh" mesh="stewart_4_nut_head" pos="-0.029917892517195 -0.029715851324165 -0.0064932745386" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_upper_stud" type="mesh" mesh="stewart_5_upper_stud" pos="-0.010803497557992 -0.03605716844546 -0.0081602348135" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_ball_head" type="mesh" mesh="stewart_5_ball_head" pos="-0.010474219521048 -0.036527947568045 -0.0080000000000001" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_5_nut_head" type="mesh" mesh="stewart_5_nut_head" pos="-0.0099761104999805 -0.04049110578193 -0.0064617457906" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_upper_stud" type="mesh" mesh="stewart_6_upper_stud" pos="0.03644142631603 -0.0089899604122525 -0.00815482721495" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_ball_head" type="mesh" mesh="stewart_6_ball_head" pos="0.036871248022455 -0.009193032032789 -0.008" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="stewart_6_nut_head" type="mesh" mesh="stewart_6_nut_head" pos="0.0405658602994 -0.011143580224725 -0.0065136587365" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_visor" type="mesh" mesh="head_visor" pos="0.046471882235415 0 0.049" rgba="0.058823529411765 0.074509803921569 0.098039215686275 0.38" contype="0" conaffinity="0" group="1" />
+          <geom name="head_eye_L" type="mesh" mesh="head_eye_L" pos="0.050500846571025 0.0265 0.04800004446675" rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" contype="0" conaffinity="0" group="1" />
+          <geom name="head_eye_R" type="mesh" mesh="head_eye_R" pos="0.050504730854375 -0.0265 0.0480000388422" rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" contype="0" conaffinity="0" group="1" />
+          <geom name="brow_rgb_L" type="mesh" mesh="brow_rgb_L" pos="0.04235 0.03 0.0685" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="brow_rgb_R" type="mesh" mesh="brow_rgb_R" pos="0.04235 -0.03 0.0685" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_touch_crown" type="mesh" mesh="head_touch_crown" pos="0 0 0.09825" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_imu" type="mesh" mesh="head_imu" pos="0 0.016 0.00465" rgba="0.11 0.26 0.2 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_plate" type="mesh" mesh="head_plate" pos="0 0 -0.00666296220875" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head" type="mesh" mesh="head" pos="0.01932590981959 0 0.05" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_rear_cap" type="mesh" mesh="head_rear_cap" pos="-0.03711000203259 7.1283460500382e-07 0.05" rgba="0.92549019607843 0.93725490196078 0.95686274509804 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_antenna_L" type="mesh" mesh="drive_antenna_L" pos="-0.004 0.032 0.08825" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="antenna_L_horn" type="mesh" mesh="antenna_L_horn" pos="-0.004 0.032 0.10310505991765" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="antenna_L_linkage_pin" type="mesh" mesh="antenna_L_linkage_pin" pos="-0.004 0.03226089004586 0.1033668601183" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_antenna_R" type="mesh" mesh="drive_antenna_R" pos="-0.004 -0.032 0.08825" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="antenna_R_horn" type="mesh" mesh="antenna_R_horn" pos="-0.004 -0.032 0.10310505991765" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="antenna_R_linkage_pin" type="mesh" mesh="antenna_R_linkage_pin" pos="-0.004 -0.03173910995414 0.1039331398817" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_camera_seat_L" type="mesh" mesh="head_camera_seat_L" pos="0.02525 0.0295 0.0375" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="head_camera_seat_R" type="mesh" mesh="head_camera_seat_R" pos="0.02525 -0.0295 0.0375" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <body name="spring_L" pos="-0.004 0.032 0.10365">
+            <joint name="antenna_L" type="hinge" axis="0 -0.99452189536827 0.10452846326765" damping="0.001" armature="2e-05" range="-0.4 1.3" />
+            <inertial pos="-0.006457472736244 0.0018545186390521 0.017644568894757" mass="0.0038045149669559" fullinertia="3.742192660078e-07 4.1761798918208e-07 6.9204174240981e-08 1.3547089708964e-08 1.2889188162822e-07 -3.7028842015509e-08" />
+            <geom name="antenna_L_spring" type="mesh" mesh="antenna_L_spring" pos="-0.003920620167259 0.00135058860193 0.0099006782284999" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+            <geom name="spring_L" type="mesh" mesh="spring_L" pos="-0.010396322521323 0.002985531519395 0.027223484013" rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" contype="0" conaffinity="0" group="1" />
+          </body>
+          <body name="spring_R" pos="-0.004 -0.032 0.10365">
+            <joint name="antenna_R" type="hinge" axis="0 -0.99452189536827 -0.10452846326765" damping="0.001" armature="2e-05" range="-0.4 1.3" />
+            <inertial pos="-0.006457472736244 -0.0018545191953544 0.017644568836287" mass="0.0038045149669559" fullinertia="3.742192660078e-07 4.1761799761959e-07 6.9204165803473e-08 -1.3547075746256e-08 1.2889188309575e-07 3.7028802320155e-08" />
+            <geom name="antenna_R_spring" type="mesh" mesh="antenna_R_spring" pos="-0.003920620167259 -0.00135058860193 0.0099006782284999" rgba="0.8156862745098 0.84313725490196 0.87058823529412 1" contype="0" conaffinity="0" group="1" />
+            <geom name="spring_R" type="mesh" mesh="spring_R" pos="-0.010396322521323 -0.002985531519395 0.027223484013" rgba="0.21960784313725 0.74117647058824 0.97254901960784 0.98" contype="0" conaffinity="0" group="1" />
+          </body>
+          <geom name="contact_head_plate_6" type="sphere" euler="0 0 0" size="0.05" pos="0 0 0.05" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+        </body>
+        <geom name="contact_torso_5" type="sphere" euler="0 0 0" size="0.066" pos="0 0 0.065" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+      </body>
+      <body name="thigh_L" pos="0 0.0725 0">
+        <joint name="hip_pitch_L" type="hinge" axis="0 1 0" damping="0.035" armature="0.005" range="-2.8 1.95" />
+        <inertial pos="-0.064372837109119 0.011363533680959 -0.048280654102131" mass="0.13888507767615" fullinertia="0.0001245999860883 0.00024546148955818 0.0001713882815006 -1.340976419873e-05 -9.9108384394407e-05 -1.3920818059367e-05" />
+        <geom name="hip_pitch_L_output_horn" type="mesh" mesh="hip_pitch_L_output_horn" pos="0 0.0197 0" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+        <geom name="hip_pitch_L_linkage_pin" type="mesh" mesh="hip_pitch_L_linkage_pin" pos="0 0.022625 0" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="hip_pitch_L_inner_pivot_pin" type="mesh" mesh="hip_pitch_L_inner_pivot_pin" pos="0 -0.02045 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_L" type="mesh" mesh="thigh_L" pos="-0.0236654120159 0.0046 -0.0191843412232" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+        <geom name="knee_pitch_L_servo_cowl" type="mesh" mesh="knee_pitch_L_servo_cowl" pos="-0.07749948277013 0.0095 -0.05852229451895" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_knee_pitch_L" type="mesh" mesh="drive_knee_pitch_L" pos="-0.08231564511109 0.0095 -0.06315217391305" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="knee_pitch_L_idler_bearing" type="mesh" mesh="knee_pitch_L_idler_bearing" pos="-0.09124143795447 -0.01025 -0.07" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_L_collector" type="mesh" mesh="thigh_L_collector" pos="-0.02558508005864 0.02785 0.0245610705241" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_L_wire" type="mesh" mesh="thigh_L_wire" pos="-0.08938254944823 0.02785 -0.02072780744645" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_L_clip" type="mesh" mesh="thigh_L_clip" pos="-0.019107600815425 0.0238 0.0211432159096" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <body name="shank_L" pos="-0.091241437954473 0.0095 -0.07">
+          <joint name="knee_pitch_L" type="hinge" axis="0 1 0" damping="0.035" armature="0.004" range="-1.32 1.86" />
+          <inertial pos="0.062080009654018 0.04720870746275 -0.047774987281271" mass="0.36341696511268" fullinertia="0.00052960379086762 0.0010235129697077 0.00076586694955285 -6.4988185642687e-05 0.00041337035257128 3.7250007025682e-05" />
+          <geom name="knee_pitch_L_shield" type="mesh" mesh="knee_pitch_L_shield" pos="-2.171873791923e-14 0.082 -2.7755575615629e-17" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_L_output_horn" type="mesh" mesh="knee_pitch_L_output_horn" pos="2.3286927941513e-14 0.0211 -2.7755575615629e-17" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_L_linkage_pin" type="mesh" mesh="knee_pitch_L_linkage_pin" pos="-1.7069679003612e-15 0.022425 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_L_inner_pivot_pin" type="mesh" mesh="knee_pitch_L_inner_pivot_pin" pos="-1.7069679003612e-15 -0.02355 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L" type="mesh" mesh="shank_L" pos="0.043218569658363 0.0266 -0.03269020475922" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <geom name="wheel_L_fender" type="mesh" mesh="wheel_L_fender" pos="0.064700103671573 0.050175 -0.03125639619805" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_wheel_L" type="mesh" mesh="drive_wheel_L" pos="0.091241437954473 0.045025 -0.07" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_bearing" type="mesh" mesh="shank_L_bearing" pos="0.091241437954473 0.0735 -0.07" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_retainer" type="mesh" mesh="shank_L_retainer" pos="0.091241437954473 0.08 -0.07" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_fasteners" type="mesh" mesh="shank_L_fasteners" pos="0.045699991083633 0.05325 -0.03507918155594" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_collector" type="mesh" mesh="shank_L_collector" pos="0.065656357895833 0.01835 -0.09456107052411" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_wire" type="mesh" mesh="shank_L_wire" pos="0.0018588885062433 0.01835 -0.049272192553545" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_clip" type="mesh" mesh="shank_L_clip" pos="0.073524195555264 0.024 -0.08980733335505" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_L_stator_adapter" type="mesh" mesh="shank_L_stator_adapter" pos="0.091241437954473 0.03145 -0.07" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="wheel_L_body" pos="0.091241437954473 0.0495 -0.07">
+            <joint name="wheel_L" type="hinge" axis="0 1 0" damping="0.035" armature="0.0004" />
+            <inertial pos="6.3622757089367e-16 0.0029131246855951 6.3143934525556e-16" mass="0.22152432587279" fullinertia="0.00018418930338702 0.00032290279721205 0.00018418930338702 3.3246593732362e-19 -1.3945347041288e-18 -2.4503056661829e-18" />
+            <geom name="wheel_L_hub" type="mesh" mesh="wheel_L_hub" pos="0 0 -2.7755575615629e-17" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_L_wheel" type="mesh" mesh="wheel_L_wheel" pos="0 0 -1.6507628597395e-14" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_L_body" type="mesh" mesh="wheel_L_body" pos="0 0.01585 -2.7755575615629e-17" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_L_axle" type="mesh" mesh="wheel_L_axle" pos="0 0.02325 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="contact_wheel_L_body_0" type="cylinder" euler="-1.5707963267949 0 0" size="0.055 0.016" pos="0 0 0" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          </body>
+          <geom name="contact_shank_L_7" type="box" euler="0 -0.91638076454572 0" size="0.022 0.004225 0.0475" pos="0.06942283322623 0.026125 -0.053260869565217" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_8" type="box" euler="0 -0.91638076454572 0" size="0.022 0.0055 0.0475" pos="0.06942283322623 0.0755 -0.053260869565217" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_9" type="box" euler="0 -0.91638076454572 0" size="0.024 0.02955 0.0315" pos="0.006743932370548 0.05145 -0.0051739130434783" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_10" type="box" euler="0 -1.2980886311708 0" size="0.0040925869222792 0.019825 0.0013" pos="0.030280680800872 0.050175 -0.052950774584761" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_11" type="box" euler="0 -1.1715522604012 0" size="0.0040925869222792 0.019825 0.0013" pos="0.032919659793845 0.050175 -0.045393899289353" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_12" type="box" euler="0 -1.0450158896316 0" size="0.0040925869222792 0.019825 0.0013" pos="0.036491209889144 0.050175 -0.038230478020681" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_13" type="box" euler="0 -0.91847951886202 0" size="0.0040925869222792 0.019825 0.0013" pos="0.040938221641301 0.050175 -0.031575054605761" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_14" type="box" euler="0 -0.79194314809243 0" size="0.0040925869222792 0.019825 0.0013" pos="0.046189586884851 0.050175 -0.025534049934803" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_15" type="box" euler="0 -0.66540677732284 0" size="0.0040925869222792 0.019825 0.0013" pos="0.052161335761048 0.050175 -0.020204060280467" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_16" type="box" euler="0 -0.53887040655325 0" size="0.0040925869222792 0.019825 0.0013" pos="0.058757979404361 0.050175 -0.015670312713737" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_17" type="box" euler="0 -0.41233403578366 0" size="0.0040925869222792 0.019825 0.0013" pos="0.065874036819044 0.050175 -0.012005302314485" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_18" type="box" euler="0 -0.28579766501407 0" size="0.0040925869222792 0.019825 0.0013" pos="0.073395721530873 0.050175 -0.0092676329678445" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_19" type="box" euler="0 -0.15926129424448 0" size="0.0040925869222792 0.019825 0.0013" pos="0.081202761044318 0.050175 -0.0075010802821879" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_20" type="box" euler="0 -0.032724923474894 0" size="0.0040925869222792 0.019825 0.0013" pos="0.089170320011855 0.050175 -0.0067338916127461" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_L_21" type="box" euler="0 0.093811447294695 0" size="0.0040925869222792 0.019825 0.0013" pos="0.097170996363732 0.050175 -0.0069783343835536" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+        </body>
+      </body>
+      <body name="thigh_R" pos="0 -0.0725 0">
+        <joint name="hip_pitch_R" type="hinge" axis="0 1 0" damping="0.035" armature="0.005" range="-2.8 1.95" />
+        <inertial pos="-0.064376960694622 -0.011362875840943 -0.048284189734904" mass="0.13892898080516" fullinertia="0.00012462608924797 0.00024550261346249 0.00017142017770406 1.341129129469e-05 -9.9121018140481e-05 1.3922074253688e-05" />
+        <geom name="hip_pitch_R_output_horn" type="mesh" mesh="hip_pitch_R_output_horn" pos="0 -0.0197 0" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+        <geom name="hip_pitch_R_linkage_pin" type="mesh" mesh="hip_pitch_R_linkage_pin" pos="0 -0.022625 0" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="hip_pitch_R_inner_pivot_pin" type="mesh" mesh="hip_pitch_R_inner_pivot_pin" pos="0 0.02045 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_R" type="mesh" mesh="thigh_R" pos="-0.0236654120159 -0.0046 -0.0191843412232" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+        <geom name="knee_pitch_R_servo_cowl" type="mesh" mesh="knee_pitch_R_servo_cowl" pos="-0.07749948277013 -0.0095 -0.05852229451895" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="drive_knee_pitch_R" type="mesh" mesh="drive_knee_pitch_R" pos="-0.08231564511109 -0.0095 -0.06315217391305" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="knee_pitch_R_idler_bearing" type="mesh" mesh="knee_pitch_R_idler_bearing" pos="-0.09124143795447 0.01025 -0.07" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_R_collector" type="mesh" mesh="thigh_R_collector" pos="-0.02558508005864 -0.02785 0.0245610705241" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_R_wire" type="mesh" mesh="thigh_R_wire" pos="-0.08938254944823 -0.02785 -0.02072780744645" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="thigh_R_clip" type="mesh" mesh="thigh_R_clip" pos="-0.019107470961515 -0.0238 0.0211436921701" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <body name="shank_R" pos="-0.091241437954473 -0.0095 -0.07">
+          <joint name="knee_pitch_R" type="hinge" axis="0 1 0" damping="0.035" armature="0.004" range="-1.32 1.86" />
+          <inertial pos="0.062082068207637 -0.04720850812433 -0.047776705189546" mass="0.36339990492939" fullinertia="0.00052956846623698 0.0010234371150059 0.00076580762944988 6.4987579756677e-05 0.00041333664832381 -3.7248980527487e-05" />
+          <geom name="knee_pitch_R_shield" type="mesh" mesh="knee_pitch_R_shield" pos="-2.171873791923e-14 -0.082 -2.7755575615629e-17" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_R_output_horn" type="mesh" mesh="knee_pitch_R_output_horn" pos="2.3286927941513e-14 -0.0211 -2.7755575615629e-17" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_R_linkage_pin" type="mesh" mesh="knee_pitch_R_linkage_pin" pos="-1.7069679003612e-15 -0.022425 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="knee_pitch_R_inner_pivot_pin" type="mesh" mesh="knee_pitch_R_inner_pivot_pin" pos="-1.7069679003612e-15 0.02355 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R" type="mesh" mesh="shank_R" pos="0.043218569658363 -0.0266 -0.03269020475922" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+          <geom name="wheel_R_fender" type="mesh" mesh="wheel_R_fender" pos="0.064700103671573 -0.050175 -0.03125639619805" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+          <geom name="drive_wheel_R" type="mesh" mesh="drive_wheel_R" pos="0.091241437954473 -0.045025 -0.07" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_bearing" type="mesh" mesh="shank_R_bearing" pos="0.091241437954473 -0.0735 -0.07" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_retainer" type="mesh" mesh="shank_R_retainer" pos="0.091241437954473 -0.08 -0.07" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_fasteners" type="mesh" mesh="shank_R_fasteners" pos="0.045699991083633 -0.05325 -0.03507918155594" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_collector" type="mesh" mesh="shank_R_collector" pos="0.065656357895833 -0.01835 -0.09456107052411" rgba="0.74 0.43 0.19 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_wire" type="mesh" mesh="shank_R_wire" pos="0.0018588885062433 -0.01835 -0.049272192553545" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_clip" type="mesh" mesh="shank_R_clip" pos="0.073524325409174 -0.024 -0.08980828587614" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+          <geom name="shank_R_stator_adapter" type="mesh" mesh="shank_R_stator_adapter" pos="0.091241437954473 -0.03145 -0.07" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+          <body name="wheel_R_body" pos="0.091241437954473 -0.0495 -0.07">
+            <joint name="wheel_R" type="hinge" axis="0 1 0" damping="0.035" armature="0.0004" />
+            <inertial pos="6.3601539458776e-16 -0.0029131246855951 6.3143934525556e-16" mass="0.22152432587279" fullinertia="0.00018418930338702 0.00032290279721205 0.00018418930338702 -2.2649962697027e-19 -1.3417902292331e-18 2.2172428864821e-18" />
+            <geom name="wheel_R_hub" type="mesh" mesh="wheel_R_hub" pos="0 0 -2.7755575615629e-17" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_R_wheel" type="mesh" mesh="wheel_R_wheel" pos="0 0 -1.6507628597395e-14" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_R_body" type="mesh" mesh="wheel_R_body" pos="0 -0.01585 -2.7755575615629e-17" rgba="0.94901960784314 0.95686274509804 0.96862745098039 1" contype="0" conaffinity="0" group="1" />
+            <geom name="wheel_R_axle" type="mesh" mesh="wheel_R_axle" pos="0 -0.02325 -2.7755575615629e-17" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+            <geom name="contact_wheel_R_body_1" type="cylinder" euler="-1.5707963267949 0 0" size="0.055 0.016" pos="0 0 0" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          </body>
+          <geom name="contact_shank_R_22" type="box" euler="0 -0.91638076454572 0" size="0.022 0.004225 0.0475" pos="0.06942283322623 -0.026125 -0.053260869565217" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_23" type="box" euler="0 -0.91638076454572 0" size="0.022 0.0055 0.0475" pos="0.06942283322623 -0.0755 -0.053260869565217" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_24" type="box" euler="0 -0.91638076454572 0" size="0.024 0.02955 0.0315" pos="0.006743932370548 -0.05145 -0.0051739130434783" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_25" type="box" euler="0 -1.2980886311708 0" size="0.0040925869222792 0.019825 0.0013" pos="0.030280680800872 -0.050175 -0.052950774584761" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_26" type="box" euler="0 -1.1715522604012 0" size="0.0040925869222792 0.019825 0.0013" pos="0.032919659793845 -0.050175 -0.045393899289353" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_27" type="box" euler="0 -1.0450158896316 0" size="0.0040925869222792 0.019825 0.0013" pos="0.036491209889144 -0.050175 -0.038230478020681" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_28" type="box" euler="0 -0.91847951886202 0" size="0.0040925869222792 0.019825 0.0013" pos="0.040938221641301 -0.050175 -0.031575054605761" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_29" type="box" euler="0 -0.79194314809243 0" size="0.0040925869222792 0.019825 0.0013" pos="0.046189586884851 -0.050175 -0.025534049934803" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_30" type="box" euler="0 -0.66540677732284 0" size="0.0040925869222792 0.019825 0.0013" pos="0.052161335761048 -0.050175 -0.020204060280467" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_31" type="box" euler="0 -0.53887040655325 0" size="0.0040925869222792 0.019825 0.0013" pos="0.058757979404361 -0.050175 -0.015670312713737" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_32" type="box" euler="0 -0.41233403578366 0" size="0.0040925869222792 0.019825 0.0013" pos="0.065874036819044 -0.050175 -0.012005302314485" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_33" type="box" euler="0 -0.28579766501407 0" size="0.0040925869222792 0.019825 0.0013" pos="0.073395721530873 -0.050175 -0.0092676329678445" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_34" type="box" euler="0 -0.15926129424448 0" size="0.0040925869222792 0.019825 0.0013" pos="0.081202761044318 -0.050175 -0.0075010802821879" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_35" type="box" euler="0 -0.032724923474894 0" size="0.0040925869222792 0.019825 0.0013" pos="0.089170320011855 -0.050175 -0.0067338916127461" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+          <geom name="contact_shank_R_36" type="box" euler="0 0.093811447294695 0" size="0.0040925869222792 0.019825 0.0013" pos="0.097170996363732 -0.050175 -0.0069783343835536" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+        </body>
+      </body>
+      <body name="parking_stand" pos="0.093 0 -0.02">
+        <joint name="kickstand_pitch" type="hinge" axis="0 1 0" damping="0.035" armature="0.002" range="-1.7204226669544 0.01" />
+        <inertial pos="-0.057687580041472 0.0021939495223286 -0.013971288024177" mass="0.019334148151339" fullinertia="1.1964319054871e-05 6.1838923222388e-05 6.979455088271e-05 -2.4470001407397e-06 -8.0044278866669e-06 -5.9263612266102e-07" />
+        <geom name="kickstand_pitch_horn" type="mesh" mesh="kickstand_pitch_horn" pos="0 0.0197 0" rgba="0.79 0.82 0.86 1" contype="0" conaffinity="0" group="1" />
+        <geom name="kickstand_pitch_linkage_pin" type="mesh" mesh="kickstand_pitch_linkage_pin" pos="0 0.022625 0" rgba="0.84 0.67 0.25 1" contype="0" conaffinity="0" group="1" />
+        <geom name="kickstand_inner_pivot_pin" type="mesh" mesh="kickstand_inner_pivot_pin" pos="0 -0.02255 0" rgba="0.86 0.89 0.93 1" contype="0" conaffinity="0" group="1" />
+        <geom name="kickstand_pitch_kickstand" type="mesh" mesh="kickstand_pitch_kickstand" pos="-0.061614470978085 0 -0.0085007876515" rgba="0.17647058823529 0.19607843137255 0.23137254901961 1" contype="0" conaffinity="0" group="1" />
+        <geom name="parking_stand" type="mesh" mesh="parking_stand" pos="-0.13250394195617 0 -0.022" rgba="0.13725490196078 0.15294117647059 0.18039215686275 1" contype="0" conaffinity="0" group="1" />
+        <geom name="contact_parking_stand_2" type="sphere" euler="0 0 0" size="0.004" pos="-0.1302678696812 -0.028 -0.02155669240384" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+        <geom name="contact_parking_stand_3" type="sphere" euler="0 0 0" size="0.004" pos="-0.1302678696812 0.028 -0.02155669240384" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+      </body>
+      <geom name="contact_pelvis_4" type="box" euler="0 0 0" size="0.088 0.042 0.034" pos="0 0 0" friction="1.1 .002 .001" solref=".008 1" solimp=".98 .999 .0001" rgba="0 0 0 0" group="3" contype="2" conaffinity="1" />
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="gripper_L__opposed_coupling" joint1="gripper_L__opposed" joint2="gripper_L" polycoef="0 1 0 0 0" solref=".004 1" />
+    <joint name="gripper_R__opposed_coupling" joint1="gripper_R__opposed" joint2="gripper_R" polycoef="0 1 0 0 0" solref=".004 1" />
+    <connect name="ball_head_1" body1="stewart_1_rod" body2="head_plate" anchor="-0.011032350132659 -0.0044077457067307 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <connect name="ball_head_2" body1="stewart_2_rod" body2="head_plate" anchor="0.001698955310879 -0.011758168331693 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <connect name="ball_head_3" body1="stewart_3_rod" body2="head_plate" anchor="0.0093333948217801 -0.007350422624962 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <connect name="ball_head_4" body1="stewart_4_rod" body2="head_plate" anchor="0.0093333948217801 0.007350422624962 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <connect name="ball_head_5" body1="stewart_5_rod" body2="head_plate" anchor="0.001698955310879 0.011758168331693 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <connect name="ball_head_6" body1="stewart_6_rod" body2="head_plate" anchor="-0.011032350132659 0.0044077457067307 0.043034642422371" solref=".004 1" solimp=".99 .999 .0001" />
+    <joint name="park_latch" joint1="kickstand_pitch" active="false" polycoef="-1.7104226669544 0 0 0 0" solref=".004 1" solimp=".99 .999 .001" />
+  </equality>
+  <actuator>
+    <motor name="drive_hip_pitch_L" joint="hip_pitch_L" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_knee_pitch_L" joint="knee_pitch_L" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_wheel_L" joint="wheel_L" gear="1" ctrlrange="-1.5 1.5" forcerange="-1.5 1.5" />
+    <motor name="drive_hip_pitch_R" joint="hip_pitch_R" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_knee_pitch_R" joint="knee_pitch_R" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_wheel_R" joint="wheel_R" gear="1" ctrlrange="-1.5 1.5" forcerange="-1.5 1.5" />
+    <motor name="drive_kickstand_pitch" joint="kickstand_pitch" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_shoulder_pitch_L" joint="shoulder_pitch_L" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_shoulder_roll_L" joint="shoulder_roll_L" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_elbow_pitch_L" joint="elbow_pitch_L" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_gripper_L" joint="gripper_L" gear="1" ctrlrange="-20 20" forcerange="-20 20" />
+    <motor name="drive_shoulder_pitch_R" joint="shoulder_pitch_R" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_shoulder_roll_R" joint="shoulder_roll_R" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_elbow_pitch_R" joint="elbow_pitch_R" gear="1" ctrlrange="-2.941995 2.941995" forcerange="-2.941995 2.941995" />
+    <motor name="drive_gripper_R" joint="gripper_R" gear="1" ctrlrange="-20 20" forcerange="-20 20" />
+    <motor name="drive_stewart_1" joint="stewart_1" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_stewart_2" joint="stewart_2" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_stewart_3" joint="stewart_3" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_stewart_4" joint="stewart_4" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_stewart_5" joint="stewart_5" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_stewart_6" joint="stewart_6" gear="1" ctrlrange="-0.4 0.4" forcerange="-0.4 0.4" />
+    <motor name="drive_antenna_L" joint="antenna_L" gear="1" ctrlrange="-0.18 0.18" forcerange="-0.18 0.18" />
+    <motor name="drive_antenna_R" joint="antenna_R" gear="1" ctrlrange="-0.18 0.18" forcerange="-0.18 0.18" />
+  </actuator>
+  <keyframe>
+    <key name="standing_neutral" qpos="0 0 0.195 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0" />
+    <key name="parked_0w_kickstand" qpos="0 0 0.15 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0.6870143309775 -0.30874144749598 0 0.6870143309775 -0.30874144749598 0 -1.7104226669544" />
+  </keyframe>
+</mujoco>

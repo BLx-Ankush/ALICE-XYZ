@@ -1,0 +1,39 @@
+ALICE Board1 / stand_split / behavioral load line, switched dump
+.option method=gear maxord=1 reltol=1e-5 abstol=1e-9 vntol=1e-6 itl4=100
+Bpack 0 m I=(10.2-v(m))/0.05206060470791986
+* Current-mode averaged synchronous converter. 1.5 uH, 1.5 mOhm sense.
+Bmod cmd 0 V=max(0,min(0.99,(11.6+1.6*(11.6-v(sc))-.055*i(Lservo))/max(v(m),1)))
+Rloop cmd duty 1k
+Cloop duty 0 12n
+Bhigh pwm 0 V=v(m)*v(duty)
+Bdraw m 0 I=v(duty)*i(Lservo)+.020
+Lservo pwm lx 1.5u
+Rloss lx sc 0.007481906678947053
+Rleads sc s 0.006938918567741366
+Rhub m wheel 0.01394062969823472
+Iwheel wheel 0 PWL(0 0 0.001 0 0.00101 7.0 0.10101 7.0 0.10102000000000001 0)
+Iservo s 0 PWL(0 0 0.001 0 0.00101 7.0 0.10101 7.0 0.10102000000000001 0)
+Rbulk m c1 .004
+C1 c1 0 1000u
+Rleg sc c2 .005714286
+C2 c2 0 700u
+Btvs m 0 I=max(v(m)-16.7,0)/.125
+Bcmp sense 0 V=2.5*(1+tanh((v(m)+.051*v(g)-15.3775)/.012))
+Bdriver 0 g I=(v(sense)-v(g))/(100+280*v(sense))
+Cg g 0 10n
+Bdump m 0 I=1*v(m)/2.023735102794494*.5*(1+tanh((v(g)-2.35)/.32))
+Bdiode iso 0 V=max(v(m)-.4,0)
+Breg 0 logic I=max(0,min(2,(min(5,v(iso)-.65)-v(logic))/.05))
+Binput m 0 I=v(logic)*max(0,min(2,(min(5,v(iso)-.65)-v(logic))/.05))/.90/max(1,v(iso))
+Rfeedback logic 0 100meg
+Ilogic logic 0 DC .1
+Bldo logic mcu I=max(0,min(1,(min(3.3,v(logic)-.36)-v(mcu))/.030))
+Imcu mcu 0 DC .3
+Cmcu mcu 0 20u
+Rleak mcu 0 100meg
+Rhold logic cap .008
+Chold cap 0 500u
+Cout logic 0 44u
+.nodeset v(m)=10.2 v(s)=10.2 v(g)=0 v(logic)=4.98 v(mcu)=3.291 v(sc)=10.097999999999999 v(duty)=0.99
+.tran 2e-06 0.10300000000000001 0 2e-06
+.end

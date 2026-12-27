@@ -1,0 +1,100 @@
+{
+  "assembly_sha256": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "camera": "OrthographicCamera {\n  viewportMapping ADJUST_CAMERA\n  position 130.39673 126.88132 194.72838\n  orientation 0.69420993 0.56705141 0.44331157  1.8797712\n  nearDistance -94.986359\n  farDistance 325.04001\n  aspectRatio 1\n  focalDistance 1\n  height 592.21448\n\n}\n",
+  "sides": {
+    "L": {
+      "passed": true,
+      "spans_mm": [
+        114.99999999999999,
+        115.00000000000001
+      ],
+      "axis_error_mm": 5.123796534383003e-14,
+      "tire_overflow_mm3": 0.0,
+      "waist_web_mm": [
+        4.6000000000000085,
+        3.75,
+        4.6000000000000085
+      ],
+      "waist_flange_mm": [
+        3.9283898589003403,
+        3.9283898589013546,
+        3.9283898589003403,
+        3.9283898589003456
+      ],
+      "matched_4_bolt_PCD_mm": [
+        34,
+        32
+      ],
+      "spin_clearance_mm": 3.1500000000000057,
+      "side_gaps_mm": [
+        3.1500000000000057,
+        4.5
+      ],
+      "fender_radial_mm": 6.999999999999989,
+      "lean_pelvis_gaps_mm": {
+        "fork": 16.045365727293575,
+        "fender": 71.67071511389898,
+        "bearing": 133.50806256683245
+      },
+      "fork_fender_overlap_mm3": 0.0,
+      "clevis_split_ok": true,
+      "split_volume_error_mm3": 1.673470251262188e-10,
+      "lean_rear_tof_gap_mm": 34.23271864125643,
+      "lead_split_gap_mm": 0.0,
+      "lead_split_overlap_mm3": 0.0,
+      "cable_arc_on_solid": true,
+      "cable_centerline_radius_mm": 63.35382979936263,
+      "cable_length_mm": 349.9999999999999
+    },
+    "R": {
+      "passed": true,
+      "spans_mm": [
+        114.99999999999999,
+        115.00000000000001
+      ],
+      "axis_error_mm": 5.123796534383003e-14,
+      "tire_overflow_mm3": 0.0,
+      "waist_web_mm": [
+        4.6000000000000085,
+        3.75,
+        4.6000000000000085
+      ],
+      "waist_flange_mm": [
+        3.9283898589003403,
+        3.9283898589013546,
+        3.9283898589003403,
+        3.9283898589003456
+      ],
+      "matched_4_bolt_PCD_mm": [
+        34,
+        32
+      ],
+      "spin_clearance_mm": 3.1500000000000057,
+      "side_gaps_mm": [
+        3.1500000000000057,
+        4.5
+      ],
+      "fender_radial_mm": 6.999999999999989,
+      "lean_pelvis_gaps_mm": {
+        "fork": 16.0453657272937,
+        "fender": 71.670715113899,
+        "bearing": 133.50806256683245
+      },
+      "fork_fender_overlap_mm3": 0.0,
+      "clevis_split_ok": true,
+      "split_volume_error_mm3": 1.382431946694851e-10,
+      "lean_rear_tof_gap_mm": 34.23271864125643,
+      "lead_split_gap_mm": 0.0,
+      "lead_split_overlap_mm3": 0.0,
+      "cable_arc_on_solid": true,
+      "cable_centerline_radius_mm": 63.35382979936263,
+      "cable_length_mm": 349.9999999999999
+    }
+  },
+  "lean_deg": -24.64,
+  "passed": true,
+  "assumptions": [
+    "Finished 110 mm tread swept continuously about the axle.",
+    "Flexible protected loop with swiveling overmolds. Connector internals and fatigue untested."
+  ]
+}

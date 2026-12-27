@@ -1,0 +1,3051 @@
+{
+  "assembly": "785d9b8e3afdeef519b5fa4eb89da5501a9eaff7c5f899e5c933485bc9677111",
+  "length_variation_mm": {
+    "loom_arm_L": 2.9683064894925337e-09,
+    "loom_arm_R": 3.209549959137803e-09,
+    "loom_hip_L": 1.4210854715202004e-13,
+    "loom_hip_R": 2.5579538487363607e-13
+  },
+  "records": [
+    {
+      "pose": "standing_neutral",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999986629,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.999999998663,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811095,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 183,
+      "bend_mm": {
+        "L": 63.35382979936263,
+        "R": 63.35382979936263
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": "fold_to_carry_pod",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999866293,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 59,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999866304,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 58,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811095,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 195,
+      "bend_mm": {
+        "L": 38.65983062758593,
+        "R": 38.65983062758593
+      },
+      "split_gap_mm": {
+        "L": 7.105427357601002e-15,
+        "R": 7.105427357601002e-15
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": "forward_arm_grasp_250g",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999895965,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999976,
+            12.299999999992679,
+            12.299999999999983
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 26,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999895965,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999976,
+            12.299999999992679,
+            12.299999999999983
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 26,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 17,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811078,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 17,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 130,
+      "bend_mm": {
+        "L": 63.35382979936254,
+        "R": 63.35382979936254
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": "parked_0w_kickstand",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999986629,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.999999998663,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 11,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 11,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 167,
+      "bend_mm": {
+        "L": 55.87810076584532,
+        "R": 55.87810076584532
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": "stair_step_160mm",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999986628,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999866293,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811095,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 15,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811073,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 176,
+      "bend_mm": {
+        "L": 21.99999999999992,
+        "R": 116.21876724702196
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 1.4210854715202004e-14
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": "slope_horizon_level",
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999866304,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999866316,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999997853,
+            12.300000000000008,
+            12.299999999999955
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811095,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.2732199181108,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 182,
+      "bend_mm": {
+        "L": 50.0524041779693,
+        "R": 78.46024502104349
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 0,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000014813,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999811401,
+            12.300000000000098,
+            12.299999999999972
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 54,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999836774,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000018,
+            12.299999999999189,
+            12.30000000000001
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 31,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811104,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 148,
+      "bend_mm": {
+        "L": 59.781463133475256,
+        "R": 64.05737257813966
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 1,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999865173,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999999,
+            12.30000000000016,
+            12.300000000000002
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000015773,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000049,
+            12.299999999999873,
+            12.299999999999986
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 44,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 142,
+      "bend_mm": {
+        "L": 65.1811004367063,
+        "R": 65.68466203026222
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 2,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000034464,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000631,
+            12.299999999999892,
+            12.29999999999996
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000002528,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000045,
+            12.300000000000015,
+            12.30000000000011
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.2732199181108,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 155,
+      "bend_mm": {
+        "L": 58.093428053184866,
+        "R": 59.81946875247325
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 3,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000047345,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000018,
+            12.299999999998699,
+            12.299999999999992
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 24,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999995159,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999967,
+            12.300000000000173,
+            12.300000000000002
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 53,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811095,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 140,
+      "bend_mm": {
+        "L": 56.55199697007836,
+        "R": 60.09757859761456
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 4,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999868066,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999976,
+            12.299999999997745,
+            12.30000000000004
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 23,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999912416,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999998,
+            12.29999999999996,
+            12.299999999999983
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 43,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811104,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 130,
+      "bend_mm": {
+        "L": 58.618288285861745,
+        "R": 57.89352557543529
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 5,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000042905,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000013,
+            12.300000000000589,
+            12.30000000000004
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 34,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999960426,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999994,
+            12.300000000000022,
+            12.30000000000001
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 39,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811104,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 137,
+      "bend_mm": {
+        "L": 61.3989027765853,
+        "R": 61.7051515327446
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 6,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999972067,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999996,
+            12.3000000000001,
+            12.300000000000006
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000008913,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.3000000000001,
+            12.300000000000066,
+            12.300000000000022
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 54,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 153,
+      "bend_mm": {
+        "L": 58.49220654195693,
+        "R": 57.766870036152234
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 7,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000049334,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000056,
+            12.300000000000143,
+            12.300000000000013
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999991038,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000027,
+            12.300000000001413,
+            12.300000000000058
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 20,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811107,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 119,
+      "bend_mm": {
+        "L": 57.456124835456755,
+        "R": 52.85011984724129
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 8,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999893026,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999998222,
+            12.300000000000063,
+            12.300000000000017
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000045804,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000011,
+            12.299999999999978,
+            12.300000000000068
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 157,
+      "bend_mm": {
+        "L": 53.24927578332169,
+        "R": 51.711567757336105
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 9,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999954696,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999998,
+            12.300000000000065,
+            12.299999999999997
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000008879,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999756,
+            12.29999999999999,
+            12.300000000000024
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 54,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.2732199181108,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 157,
+      "bend_mm": {
+        "L": 52.77802248225498,
+        "R": 56.66192048418506
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 10,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999999705,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999946,
+            12.30000000000004,
+            12.299999999999986
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 41,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999926797,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000079,
+            12.299999999999972,
+            12.299999999999923
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 44,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 148,
+      "bend_mm": {
+        "L": 53.3438913035322,
+        "R": 56.61639883206482
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 11,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999983596,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999992,
+            12.299999999999821,
+            12.299999999999933
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000012154,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000079933,
+            12.300000000000091,
+            12.299999999999994
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811087,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 156,
+      "bend_mm": {
+        "L": 56.150147384475716,
+        "R": 56.26277099975475
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 12,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999987489,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000123,
+            12.299999999999937,
+            12.3
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 55,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999966997,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999736,
+            12.29999999999995,
+            12.3
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 53,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811104,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 14,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 14,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 177,
+      "bend_mm": {
+        "L": 49.885898121231385,
+        "R": 55.81598764324182
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 13,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.999999999217,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.30000000000021,
+            12.299999999999976,
+            12.299999999999935
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999869925,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000022,
+            12.300000000000798,
+            12.300000000000006
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 34,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.273219918111,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 155,
+      "bend_mm": {
+        "L": 52.72178811029632,
+        "R": 51.05638185687544
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 14,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999993315,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000042,
+            12.300000000000077,
+            12.300000000000072
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000129694,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000024,
+            12.300000000000356,
+            12.300000000000104
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 34,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 135,
+      "bend_mm": {
+        "L": 49.87078209299961,
+        "R": 52.30122722026211
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 15,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000119473,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.29999999999997,
+            12.299999999999894,
+            12.29999999999995
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000005754,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000145,
+            12.300000000000066,
+            12.29999999999992
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 43,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.273219918111,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 146,
+      "bend_mm": {
+        "L": 49.22674019003882,
+        "R": 50.140009378640734
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 2.842170943040401e-14
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 16,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999909704,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000098,
+            12.29999999999987,
+            12.300000000000082
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000000125,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000026,
+            12.300000000035697,
+            12.299999999999967
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 20,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 120,
+      "bend_mm": {
+        "L": 51.54788326857539,
+        "R": 51.89069561184017
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 17,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999998397,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000146,
+            12.299999999999976,
+            12.300000000000033
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 55,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999975313,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000003612,
+            12.29999999999994,
+            12.30000000000001
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 52,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.273219918111,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 175,
+      "bend_mm": {
+        "L": 48.89569403606614,
+        "R": 47.42649244588453
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 18,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.000000001025,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999969,
+            12.300000000000372,
+            12.300000000000022
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000013894,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999992,
+            12.300000000001166,
+            12.299999999999988
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 23,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 127,
+      "bend_mm": {
+        "L": 48.74631486749733,
+        "R": 48.08643193908807
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 19,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.0000000006128,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000054,
+            12.30000000000003,
+            12.30000000000012
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 37,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.000000001527,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000042,
+            12.300000000000049,
+            12.300000000000031
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 50,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.273219918111,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 154,
+      "bend_mm": {
+        "L": 50.00780140973073,
+        "R": 45.135082982408036
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 20,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000127267,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000015,
+            12.300000000000061,
+            12.30000000000005
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 35,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000084464,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.30000000000002,
+            12.299999999997901,
+            12.299999999999946
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 18,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 120,
+      "bend_mm": {
+        "L": 48.378534207970404,
+        "R": 49.47241989993593
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 21,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999990838,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000301,
+            12.299999999999976,
+            12.299999999999999
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 55,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999987671,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999997,
+            12.300000000000024,
+            12.300000000000026
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 55,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 178,
+      "bend_mm": {
+        "L": 46.82905105777128,
+        "R": 44.082602549939494
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 22,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000036823,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000002,
+            12.2999999999996,
+            12.300000000000056
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 36,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000072833,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000026,
+            12.299999999999788,
+            12.300000000000011
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 34,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 140,
+      "bend_mm": {
+        "L": 44.03400106021648,
+        "R": 47.34051916670354
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 23,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000051733,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.299999999999915,
+            12.300000000000038,
+            12.30000000000001
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 56,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.9999999998866,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000018,
+            12.299999999999931,
+            12.300000000000052
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 39,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811104,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811093,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 13,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 166,
+      "bend_mm": {
+        "L": 42.86096829551696,
+        "R": 45.017138839395614
+      },
+      "split_gap_mm": {
+        "L": 2.842170943040401e-14,
+        "R": 0.0
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "pose": 24,
+      "limbs": {
+        "loom_arm_L": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 437.99999999830436,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000104,
+            12.299999999999885,
+            12.300000000000011
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_L"
+          ],
+          "boolean_tests": 57,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_arm_R": {
+          "lead_mm": 3.8,
+          "protected_od_mm": 4.4,
+          "centerline_mm": 438.00000000139335,
+          "radii_mm": [
+            12.299999999999947,
+            12.300000000000006,
+            12.300000000000095,
+            12.300000000000082,
+            12.300000000000065
+          ],
+          "terminals": [
+            "torso_pcb_board2",
+            "torso",
+            "forearm_R"
+          ],
+          "boolean_tests": 46,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_L": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811098,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_L"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        },
+        "loom_hip_R": {
+          "lead_mm": 5.5,
+          "protected_od_mm": 6.0,
+          "centerline_mm": 248.27321991811084,
+          "radii_mm": [
+            15.25,
+            15.25,
+            15.25,
+            15.25,
+            15.25
+          ],
+          "terminals": [
+            "pelvis_pcb_board1",
+            "pelvis",
+            "thigh_R"
+          ],
+          "boolean_tests": 12,
+          "intersections_mm3": [],
+          "passed": true
+        }
+      },
+      "checked": 172,
+      "bend_mm": {
+        "L": 42.89339797671009,
+        "R": 45.42203742835967
+      },
+      "split_gap_mm": {
+        "L": 0.0,
+        "R": 2.842170943040401e-14
+      },
+      "peak_overlap_mm3": 0.0,
+      "collisions": [],
+      "total_overlap_mm3": 0.0,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "method": "Direct OCCT common volumes of all candidate pairs against both adaptive arm, hip and knee jackets, clips and boots. Length from swept volume less frustum excess. Same geometry as the full-body sweep."
+}

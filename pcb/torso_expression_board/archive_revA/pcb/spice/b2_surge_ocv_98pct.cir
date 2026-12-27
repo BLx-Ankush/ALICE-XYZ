@@ -1,0 +1,56 @@
+ALICE Board 02 surge_ocv_98pct / averaged closed-loop network
+.option method=gear maxord=2 reltol=3e-6 abstol=1e-9 vntol=1e-7 itl4=200
+Vbat bat 0 PWL(0 10.2 0.002 10.2 0.00201 10.2 0.10201 10.2 0.10202 10.2 0.10402 10.2)
+Vlift lift 0 PWL(0 0.3 0.002 0.3 0.00201 10 0.10201 10 0.10202 0.3 0.10402 0.3)
+Venable en 0 PWL(0 1 0.002 1 0.00201 1 0.10201 1 0.10202 1 0.10402 1)
+Bsource src 0 V=v(bat)-0.06673878472360371*.25
+Rh src x 0.08153478472360372
+Lt x j 240n
+Ct j 0 600u
+Ibias j 0 0.025
+* Channel s
+Bvins ins 0 V=max(0,v(j)-0-0.000985458911601911*v(ds)*i(Ls)/1.0)
+Bcmds cmds 0 V=min(0.98,max(0,(11.6*v(en)+1.6*(11.6*v(en)-v(os))-0.055*i(Ls)+0.0*v(en))/max(1,v(ins))))
+Rctls cmds ds 1k
+Cctls ds 0 1.2e-08
+Bsws pwms 0 V=v(ds)*v(ins)
+Bdraws j 0 I=v(ds)*i(Ls)/1.0
+Ls pwms ys 1.5e-06
+Rcus ys os 0.007698769426448808
+Resrs os cs 0.005714285714285714
+Couts cs 0 0.0007
+Bloads os 0 I=v(lift)
+* Channel a
+Bvina ina 0 V=max(0,v(j)-0-0.009383643378351646*v(da)*i(La)/0.965)
+Bcmda cmda 0 V=min(0.95,max(0,(6.00172*v(en)+1.6*(6.00172*v(en)-v(oa))-0.32*i(La)+0.03864825206594768*v(en))/max(1,v(ina))))
+Rctla cmda da 1k
+Cctla da 0 4e-09
+Bswa pwma 0 V=v(da)*v(ina)
+Bdrawa j 0 I=v(da)*i(La)/0.965
+La pwma ya 1e-05
+Rcua ya oa 0.06648252065947674
+Resra oa ca 0.015
+Couta ca 0 0.000244
+Bloada oa 0 I=0.1*v(en)
+* Channel f
+Bvinf inf 0 V=max(0,v(j)-0.4-0.08138441398324339*v(df)*i(Lf)/0.965)
+Bcmdf cmdf 0 V=min(0.95,max(0,(5.00044*v(en)+1.6*(5.00044*v(en)-v(of))-0.32*i(Lf)+0.48258026147547106*v(en))/max(1,v(inf))))
+Rctlf cmdf df 1k
+Cctlf df 0 4e-09
+Bswf pwmf 0 V=v(df)*v(inf)
+Bdrawf j 0 I=v(df)*i(Lf)/0.965
+Lf pwmf yf 1e-05
+Rcuf yf of 0.06606420918037688
+Resrf of cf 0.01
+Coutf cf 0 0.000344
+Bloadf of 0 I=1.25*v(en)
+Bservo servo 0 V=v(os)-v(lift)*0.003778347535757616
+Bmicro micro 0 V=v(oa)-v(en)*0.0048990713616947155
+Blogic logic 0 V=v(of)-v(en)*0.02427056856099669
+Bldo 0 mcu I=max(0,min(1,(min(3.3*v(en),v(logic)-.36)-v(mcu))/.030))
+Bmcu mcu 0 I=0.425*min(v(en),max(0,v(mcu)/.4))
+Cmcu mcu 0 30u
+Rleak mcu 0 100meg
+Bmodule module 0 V=v(mcu)-v(en)*0.0034353751209514585
+.tran 2e-06 0.10402 0 2e-06
+.end

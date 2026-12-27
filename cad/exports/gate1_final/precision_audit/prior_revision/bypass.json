@@ -1,0 +1,246 @@
+{
+  "assembly": "e1831b16cb09f1f02ca921308f7ae5ab492602e7a8b4e3fc9bead3009ad1f4f5",
+  "results": {
+    "L": {
+      "knee_center_mm": [
+        -91.2414379544733,
+        105.6,
+        125.00000000000001
+      ],
+      "shaft_od_mm": 4.0,
+      "head_od_mm": 10.0,
+      "clear_bore_mm": 10.8,
+      "bore_id_mm": 2.6,
+      "radial_bypass_capacity_mm": 0.40000000000000036,
+      "diameter_needed_mm": 5.0,
+      "axial_tests": [
+        {
+          "offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 41.99209820420804,
+            "knee_pitch_L_output_horn": 4.963842056378034
+          }
+        },
+        {
+          "offset_mm": [
+            2.050609665440988,
+            0.0,
+            2.050609665440988
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.5130967719862,
+            "knee_pitch_L_output_horn": 13.817991665745733
+          }
+        },
+        {
+          "offset_mm": [
+            1.7757378587636624e-16,
+            0.0,
+            2.9000000000000004
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771982404,
+            "knee_pitch_L_output_horn": 13.817991665745229
+          }
+        },
+        {
+          "offset_mm": [
+            -2.0506096654409878,
+            0.0,
+            2.050609665440988
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771985225,
+            "knee_pitch_L_output_horn": 13.817991665745602
+          }
+        },
+        {
+          "offset_mm": [
+            -2.9000000000000004,
+            0.0,
+            3.551475717527325e-16
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771981,
+            "knee_pitch_L_output_horn": 13.817991665745785
+          }
+        },
+        {
+          "offset_mm": [
+            -2.0506096654409887,
+            0.0,
+            -2.0506096654409878
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771984685,
+            "knee_pitch_L_output_horn": 13.817991665747275
+          }
+        },
+        {
+          "offset_mm": [
+            -5.327213576290987e-16,
+            0.0,
+            -2.9000000000000004
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771984685,
+            "knee_pitch_L_output_horn": 13.81799166574542
+          }
+        },
+        {
+          "offset_mm": [
+            2.0506096654409878,
+            0.0,
+            -2.0506096654409887
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.51309677198,
+            "knee_pitch_L_output_horn": 13.817991665744938
+          }
+        },
+        {
+          "offset_mm": [
+            2.9000000000000004,
+            0.0,
+            -7.10295143505465e-16
+          ],
+          "overlap_mm3": {
+            "knee_pitch_L_linkage_pin": 44.513096771982134,
+            "knee_pitch_L_output_horn": 13.817991665745694
+          }
+        }
+      ],
+      "wire_diameters_mm": [
+        2.3,
+        2.3
+      ],
+      "external_loop_verified": false,
+      "existing_passage_clear": false
+    },
+    "R": {
+      "knee_center_mm": [
+        -91.2414379544733,
+        -105.6,
+        125.00000000000001
+      ],
+      "shaft_od_mm": 4.0,
+      "head_od_mm": 10.0,
+      "clear_bore_mm": 10.8,
+      "bore_id_mm": 2.6,
+      "radial_bypass_capacity_mm": 0.40000000000000036,
+      "diameter_needed_mm": 5.0,
+      "axial_tests": [
+        {
+          "offset_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 41.99209820420804,
+            "knee_pitch_R_output_horn": 4.963842056378036
+          }
+        },
+        {
+          "offset_mm": [
+            2.050609665440988,
+            0.0,
+            2.050609665440988
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.51309677198488,
+            "knee_pitch_R_output_horn": 13.817991665745806
+          }
+        },
+        {
+          "offset_mm": [
+            1.7757378587636624e-16,
+            0.0,
+            2.9000000000000004
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.513096771983356,
+            "knee_pitch_R_output_horn": 13.817991665745303
+          }
+        },
+        {
+          "offset_mm": [
+            -2.0506096654409878,
+            0.0,
+            2.050609665440988
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.5130967719893,
+            "knee_pitch_R_output_horn": 13.81799166574416
+          }
+        },
+        {
+          "offset_mm": [
+            -2.9000000000000004,
+            0.0,
+            3.551475717527325e-16
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.51309677198104,
+            "knee_pitch_R_output_horn": 13.817991665745788
+          }
+        },
+        {
+          "offset_mm": [
+            -2.0506096654409887,
+            0.0,
+            -2.0506096654409878
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.51309677198595,
+            "knee_pitch_R_output_horn": 13.81799166574569
+          }
+        },
+        {
+          "offset_mm": [
+            -5.327213576290987e-16,
+            0.0,
+            -2.9000000000000004
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.513096771983676,
+            "knee_pitch_R_output_horn": 13.817991665745378
+          }
+        },
+        {
+          "offset_mm": [
+            2.0506096654409878,
+            0.0,
+            -2.0506096654409887
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.51309677198126,
+            "knee_pitch_R_output_horn": 13.817991665744906
+          }
+        },
+        {
+          "offset_mm": [
+            2.9000000000000004,
+            0.0,
+            -7.10295143505465e-16
+          ],
+          "overlap_mm3": {
+            "knee_pitch_R_linkage_pin": 44.51309677198214,
+            "knee_pitch_R_output_horn": 13.817991665745694
+          }
+        }
+      ],
+      "wire_diameters_mm": [
+        2.3,
+        2.3
+      ],
+      "external_loop_verified": false,
+      "existing_passage_clear": false
+    }
+  },
+  "scope": "Concentric passage and offset limits within existing bore. No claim on a new external loop around the outside of the fork."
+}

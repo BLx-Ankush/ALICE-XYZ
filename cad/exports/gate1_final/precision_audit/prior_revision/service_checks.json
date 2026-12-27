@@ -1,0 +1,578 @@
+{
+  "assembly": "0662fb6bf7a976e7a6566e9bc0e7883f4a4c8f24e0c34c302a2f2755194939a5",
+  "prior": "e1831b16cb09f1f02ca921308f7ae5ab492602e7a8b4e3fc9bead3009ad1f4f5",
+  "changed": [
+    "knee_pitch_L_linkage_pin",
+    "knee_pitch_R_linkage_pin",
+    "shank_L_clip",
+    "shank_L_collector",
+    "shank_L_wire",
+    "shank_R_clip",
+    "shank_R_collector",
+    "shank_R_wire",
+    "thigh_L_clip",
+    "thigh_L_collector",
+    "thigh_L_wire",
+    "thigh_R_clip",
+    "thigh_R_collector",
+    "thigh_R_wire"
+  ],
+  "records": [
+    {
+      "pose": "standing_neutral",
+      "checked": 50,
+      "bend_mm": {
+        "L": 63.35382979936272,
+        "R": 63.35382979936272
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": "fold_to_carry_pod",
+      "checked": 62,
+      "bend_mm": {
+        "L": 38.65983062758594,
+        "R": 38.65983062758594
+      },
+      "peak_overlap_mm3": 100.96977278403624,
+      "total_overlap_mm3": 201.9395451253772,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          100.96977234134098
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          100.96977278403624
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": "stair_step_160mm",
+      "checked": 46,
+      "bend_mm": {
+        "L": 50.4086106003163,
+        "R": 116.21876724702233
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": "parked_0w_kickstand",
+      "checked": 48,
+      "bend_mm": {
+        "L": 55.87810076584539,
+        "R": 55.87810076584539
+      },
+      "peak_overlap_mm3": 101.13290249735202,
+      "total_overlap_mm3": 202.2658040797931,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          101.13290158244106
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          101.13290249735202
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": "forward_arm_grasp_250g",
+      "checked": 50,
+      "bend_mm": {
+        "L": 63.35382979936272,
+        "R": 63.35382979936272
+      },
+      "peak_overlap_mm3": 20.231676817957954,
+      "total_overlap_mm3": 40.463352221976464,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          20.231675404018507
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          20.231676817957954
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": "slope_horizon_level",
+      "checked": 51,
+      "bend_mm": {
+        "L": 50.052404177969315,
+        "R": 78.46024502104373
+      },
+      "peak_overlap_mm3": 5.567169579358405,
+      "total_overlap_mm3": 5.567169579358405,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          5.567169579358405
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 0,
+      "checked": 51,
+      "bend_mm": {
+        "L": 59.781463133475334,
+        "R": 64.05737257813968
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 1,
+      "checked": 49,
+      "bend_mm": {
+        "L": 65.18110043670629,
+        "R": 65.68466203026216
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 2,
+      "checked": 50,
+      "bend_mm": {
+        "L": 58.09342805318492,
+        "R": 59.81946875247326
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 3,
+      "checked": 51,
+      "bend_mm": {
+        "L": 56.55199697007841,
+        "R": 60.097578597614515
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 4,
+      "checked": 50,
+      "bend_mm": {
+        "L": 58.61828828586176,
+        "R": 57.8935255754353
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 5,
+      "checked": 50,
+      "bend_mm": {
+        "L": 61.39890277658542,
+        "R": 61.70515153274459
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 6,
+      "checked": 50,
+      "bend_mm": {
+        "L": 58.49220654195697,
+        "R": 57.76687003615228
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 7,
+      "checked": 51,
+      "bend_mm": {
+        "L": 57.45612483545681,
+        "R": 52.85011984724136
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 8,
+      "checked": 53,
+      "bend_mm": {
+        "L": 53.24927578332177,
+        "R": 51.711567757336205
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 9,
+      "checked": 52,
+      "bend_mm": {
+        "L": 52.77802248225507,
+        "R": 56.66192048418517
+      },
+      "peak_overlap_mm3": 9.64375736493411,
+      "total_overlap_mm3": 9.64451919205274,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          9.64375736493411
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          0.0007618271186305367
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 10,
+      "checked": 51,
+      "bend_mm": {
+        "L": 53.34389130353218,
+        "R": 56.616398832064824
+      },
+      "peak_overlap_mm3": 0.23155229744593891,
+      "total_overlap_mm3": 0.23155229744593891,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          0.23155229744593891
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 11,
+      "checked": 51,
+      "bend_mm": {
+        "L": 56.150147384475666,
+        "R": 56.26277099975481
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 12,
+      "checked": 53,
+      "bend_mm": {
+        "L": 49.88589812123138,
+        "R": 55.81598764324173
+      },
+      "peak_overlap_mm3": 0.0007041672344739131,
+      "total_overlap_mm3": 0.0007041672344739131,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_R_clip",
+          0.0007041672344739131
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 13,
+      "checked": 53,
+      "bend_mm": {
+        "L": 52.72178811029631,
+        "R": 51.056381856875504
+      },
+      "peak_overlap_mm3": 0,
+      "total_overlap_mm3": 0.0,
+      "collisions": [],
+      "passed": true
+    },
+    {
+      "pose": 14,
+      "checked": 53,
+      "bend_mm": {
+        "L": 49.87078209299964,
+        "R": 52.30122722026217
+      },
+      "peak_overlap_mm3": 4.107327788004271,
+      "total_overlap_mm3": 4.3127810650523575,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          0.20545327704808655
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          4.107327788004271
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 15,
+      "checked": 55,
+      "bend_mm": {
+        "L": 49.226740190038804,
+        "R": 50.14000937864076
+      },
+      "peak_overlap_mm3": 18.13254872161103,
+      "total_overlap_mm3": 18.513127852471204,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          18.13254872161103
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          0.3805791308601729
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 16,
+      "checked": 54,
+      "bend_mm": {
+        "L": 51.5478832685754,
+        "R": 51.89069561184016
+      },
+      "peak_overlap_mm3": 0.8380567402216337,
+      "total_overlap_mm3": 1.23278216088066,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          0.39472542065902627
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          0.8380567402216337
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 17,
+      "checked": 56,
+      "bend_mm": {
+        "L": 48.89569403606615,
+        "R": 47.426492445884485
+      },
+      "peak_overlap_mm3": 7.97124272685154,
+      "total_overlap_mm3": 8.331687662017043,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          0.36044493516550313
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          7.97124272685154
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 18,
+      "checked": 56,
+      "bend_mm": {
+        "L": 48.74631486749728,
+        "R": 48.086431939088044
+      },
+      "peak_overlap_mm3": 24.420228293298795,
+      "total_overlap_mm3": 37.252537046387,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          12.832308753088203
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          24.420228293298795
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 19,
+      "checked": 55,
+      "bend_mm": {
+        "L": 50.00780140973078,
+        "R": 45.135082982408086
+      },
+      "peak_overlap_mm3": 61.48943822735827,
+      "total_overlap_mm3": 80.23136530877929,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          18.741927081421018
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          61.48943822735827
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 20,
+      "checked": 55,
+      "bend_mm": {
+        "L": 48.3785342079704,
+        "R": 49.472419899935986
+      },
+      "peak_overlap_mm3": 23.63140400512316,
+      "total_overlap_mm3": 44.62969031448968,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          23.63140400512316
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          20.99828630936652
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 21,
+      "checked": 56,
+      "bend_mm": {
+        "L": 46.82905105777129,
+        "R": 44.0826025499395
+      },
+      "peak_overlap_mm3": 48.38733164832596,
+      "total_overlap_mm3": 73.1570975800531,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          48.38733164832596
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          24.76976593172714
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 22,
+      "checked": 56,
+      "bend_mm": {
+        "L": 44.034001060216525,
+        "R": 47.34051916670351
+      },
+      "peak_overlap_mm3": 22.478536824090476,
+      "total_overlap_mm3": 26.22275407523641,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          22.478536824090476
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          3.7442172511459337
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 23,
+      "checked": 57,
+      "bend_mm": {
+        "L": 42.86096829551695,
+        "R": 45.01713883939565
+      },
+      "peak_overlap_mm3": 43.19614729350598,
+      "total_overlap_mm3": 76.4072451450852,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          33.211097851579225
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          43.19614729350598
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "pose": 24,
+      "checked": 57,
+      "bend_mm": {
+        "L": 42.89339797671013,
+        "R": 45.42203742835968
+      },
+      "peak_overlap_mm3": 55.52399665959995,
+      "total_overlap_mm3": 106.93272309841338,
+      "collisions": [
+        [
+          "pelvis",
+          "thigh_L_clip",
+          51.408726438813424
+        ],
+        [
+          "pelvis",
+          "thigh_R_clip",
+          55.52399665959995
+        ]
+      ],
+      "passed": false
+    }
+  ],
+  "passed": false
+}

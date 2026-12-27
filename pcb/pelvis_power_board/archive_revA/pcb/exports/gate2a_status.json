@@ -1,0 +1,258 @@
+{
+  "project": "ALICE / Board 1 / Rev A",
+  "gate": "2A",
+  "status": "HOLD",
+  "release_ready": false,
+  "fabrication_authorized": false,
+  "energization_authorized": false,
+  "frozen_gate1": {
+    "verified": 361,
+    "changed": 0,
+    "manifest_sha256": "4030edaf6f4826644bea49188742ce2a289552bb74ffefbaff9d5d8f4dd1d3a5"
+  },
+  "kicad": {
+    "version": "10.0.9",
+    "erc": 0,
+    "drc": 0,
+    "unrouted": 0,
+    "parity": 0,
+    "erc_exit": 0,
+    "drc_exit": 0,
+    "footprints": 84,
+    "gerbers_and_drills": [
+      "alice_pelvis_power-B_Cu.gbl",
+      "alice_pelvis_power-B_Mask.gbs",
+      "alice_pelvis_power-B_Silkscreen.gbo",
+      "alice_pelvis_power-Edge_Cuts.gm1",
+      "alice_pelvis_power-F_Cu.gtl",
+      "alice_pelvis_power-F_Mask.gts",
+      "alice_pelvis_power-F_Paste.gtp",
+      "alice_pelvis_power-F_Silkscreen.gto",
+      "alice_pelvis_power-job.gbrjob",
+      "alice_pelvis_power-NPTH.drl",
+      "alice_pelvis_power-PTH.drl"
+    ],
+    "step_proxies": [
+      "Fuse_2920_7451Metric",
+      "L_6.3x6.3_H3",
+      "Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical",
+      "Molex_Micro-Fit_3.0_43650-0415_1x04_P3.00mm_Vertical",
+      "Molex_Micro-Fit_3.0_43650-0715_1x07_P3.00mm_Vertical"
+    ]
+  },
+  "placement": {
+    "rectangle_mm": [
+      85,
+      60
+    ],
+    "overall_mm": [
+      91.4,
+      66.4
+    ],
+    "mounting_grid_mm": [
+      85,
+      60
+    ],
+    "hole_mm": 3.2,
+    "thickness_nominal_mm": 1.6,
+    "devkit": {
+      "width_mm": 25.4,
+      "length_mm": 62.74,
+      "row_mm": 22.86,
+      "coordinate_origin_xy_mm": [
+        7.55,
+        19.23
+      ]
+    },
+    "hip": {
+      "L": {
+        "endpoint_mm": [
+          18.75,
+          11.0,
+          211.4
+        ],
+        "STS_center_y_error_mm": 0.0,
+        "hub_center_y_error_mm": 2.3999999999999986
+      },
+      "R": {
+        "endpoint_mm": [
+          18.75,
+          -11.0,
+          211.4
+        ],
+        "STS_center_y_error_mm": 0.0,
+        "hub_center_y_error_mm": 2.3999999999999986
+      }
+    }
+  },
+  "fit": {
+    "passed": false,
+    "cad_readonly": true,
+    "max_axis_error_mm": 7.105427357601002e-15,
+    "tail_min_mm": 2.194999999999993,
+    "physical": {
+      "standing_neutral": {
+        "pelvis": 8580.005215,
+        "pelvis_charge_port": 0.0,
+        "pelvis_pcb1_standoffs": 0.0,
+        "pelvis_battery_door": 0.0,
+        "battery_4s1p_lifepo4": 0.0,
+        "drive_kickstand_pitch": 0.0,
+        "kickstand_pitch_horn": 0.0,
+        "kickstand_pitch_linkage_pin": 0.0,
+        "kickstand_inner_pivot_pin": 0.0,
+        "kickstand_pitch_kickstand": 0.0,
+        "loom_hip_L": 0.0,
+        "loom_hip_R": 0.0
+      },
+      "fold_to_carry_pod": {
+        "pelvis": 8580.005215,
+        "pelvis_charge_port": 0.0,
+        "pelvis_pcb1_standoffs": 0.0,
+        "pelvis_battery_door": 0.0,
+        "battery_4s1p_lifepo4": 0.0,
+        "drive_kickstand_pitch": 0.0,
+        "kickstand_pitch_horn": 0.0,
+        "kickstand_pitch_linkage_pin": 0.0,
+        "kickstand_inner_pivot_pin": 0.0,
+        "kickstand_pitch_kickstand": 0.0,
+        "loom_hip_L": 0.0,
+        "loom_hip_R": 0.0
+      }
+    },
+    "USB_service_shell_mm3": {
+      "standing_neutral": 6210.353274,
+      "fold_to_carry_pod": 6210.353274
+    },
+    "module_conflicts": {
+      "S3_PCB": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "S3_shield": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "S3_antenna": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "S3_spacer_0": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "S3_spacer_1": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "USB_B_0": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      },
+      "USB_B_1": {
+        "mm3": 0.0,
+        "by_item_mm3": {}
+      }
+    },
+    "USB_path_clear": false
+  },
+  "power": {
+    "modeled_corners_passed": true,
+    "crosschecked": true,
+    "split_surge": {
+      "bus_peak_V": 10.187400823172448,
+      "wheel_peak_V": 10.187400823172448,
+      "servo_min_V": 9.294372505727008,
+      "servo_peak_V": 10.187400823172446,
+      "logic_min_V": 4.979999997509994,
+      "dump_J": 7.780576330673809e-13,
+      "dump_peak_W": 8.816375138470005e-12,
+      "tvs_J": 0.0
+    },
+    "servo_only_surge": {
+      "bus_peak_V": 10.187400823172448,
+      "wheel_peak_V": 10.187400823172448,
+      "servo_min_V": 9.182423907866871,
+      "servo_peak_V": 10.187400823172446,
+      "logic_min_V": 4.979999997509995,
+      "dump_J": 7.780574429390237e-13,
+      "dump_peak_W": 8.816375138470005e-12,
+      "tvs_J": 0.0
+    },
+    "braking_accept": {
+      "bus_peak_V": 14.9536637344482,
+      "wheel_peak_V": 15.07909625515598,
+      "servo_min_V": 14.59131055375354,
+      "servo_peak_V": 14.953663734448195,
+      "logic_min_V": 4.979999997509996,
+      "dump_J": 8.14100521300956e-13,
+      "dump_peak_W": 1.8995839625154053e-11,
+      "tvs_J": 0.0
+    },
+    "braking_block": {
+      "bus_peak_V": 15.377118453043954,
+      "wheel_peak_V": 15.502550973751733,
+      "servo_min_V": 14.591310553752432,
+      "servo_peak_V": 15.336972841910999,
+      "logic_min_V": 4.97999999750992,
+      "dump_J": 3.214913902957048,
+      "dump_peak_W": 112.78039434874474,
+      "tvs_J": 0.0
+    },
+    "unprotected_diagnostic": {
+      "bus_peak_V": 17.496317175468736,
+      "wheel_peak_V": 17.621749696176515,
+      "servo_min_V": 14.59131072139574,
+      "servo_peak_V": 17.496317175468715,
+      "logic_min_V": 4.979999997509973,
+      "dump_J": 0.0,
+      "dump_peak_W": 0.0,
+      "tvs_J": 4.394019007581141
+    },
+    "physical_measurements": false,
+    "servo_12p6V_limit_passed": false
+  },
+  "holds": [
+    "Installed assembly interferes with frozen lid in both poses.",
+    "Rear USB service corridors obstructed. Native DevKitC-1 v1.1 uses Micro-B.",
+    "Unregulated leg rail can exceed 12.6 V. Confirm exact servo rating and provide suitable voltage conditioning.",
+    "Qualify external dump, component ratings, branch protection, charging, startup straps, and actual harness / adapters before any build."
+  ],
+  "assumptions": [
+    "3.2 mm stock M3 NPTH versus 3.3 mm frozen placeholder bores. Centers and outer geometry preserved.",
+    "Plug and module envelopes are provisional. No mating tails beyond frozen hip routes or external dump body included.",
+    "Cable-facing edge placement uses vertical plugs. Exit alignment does not demonstrate completed harness routing.",
+    "No production BOM or bench qualification. See PINOUT_BOARD1.md."
+  ],
+  "sha256": {
+    "cad/ALICE_Gate2A_With_Board1.FCStd": "ceb5516c1661dc4b46be2ee8ecb83644d783675286a7851465cfd4001b82f8f1",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pcb": "d7d15d264c55ad272624105cd03dc5dd289743e25837d07bba13db175f7561f1",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_sch": "b45aadcb5f5fc1caab5af94d74e0486678f854c69a935c1b28a2289a6366431f",
+    "pcb/pelvis_power_board/alice_pelvis_power.kicad_pro": "0b4af2f90a66a702ffc66018c33f8028c46e40b4a1e511fb3278a62d1953de38",
+    "pcb/pelvis_power_board/PINOUT_BOARD1.md": "2150d11904688941c6d7bb22daf43f05d043f2914e6dce12c72edab1c23d7010",
+    "pcb/exports/board1_bom_review.csv": "e3bf58493d2aba1f6eb06591c98bb60ee8ae859cd383e7aec4b5c28e073fd4c5",
+    "pcb/exports/board1_bottom.svg": "93f8b08138a6ad88aa798e88cdaacc733aaa90e28544f6e01c69748ef7a191e8",
+    "pcb/exports/board1_copper.json": "109c334112d4d0035681871e65b49ca483aebbecf458326afbd77a7b52b8227b",
+    "pcb/exports/board1_drc.json": "0d4c63c5a624a1ad783f0522cdf1682424683c15b0fbe9b27f53cf65be1a4872",
+    "pcb/exports/board1_erc.json": "ca9b7f65be6f720ceccb83c673fd9c068d8016ca617f0b6bf10f78d775113cdf",
+    "pcb/exports/board1_fit.json": "183a52f75219621e36007d100e82d2b5cffcfdaae343098f0a2b35732f52da0d",
+    "pcb/exports/board1_frozen_interfaces.json": "c1e24d665485068e5a6175ac52ce18c09b9969605bf5366f6269774b883a704a",
+    "pcb/exports/board1_pelvis.step": "eeca4a1dee365fabeabf365e33e38f8b4ec222884309763d67f709ec462d97df",
+    "pcb/exports/board1_pelvis_3d_installed.png": "8cbc4b4f9598d21c7945a675d65ee3ffbe7bb785fb121f91f6a77c5a10a9c4a3",
+    "pcb/exports/board1_pelvis_gerbers.zip": "dfe7e848778c2c2c04a44f65c9af2e8975cc69a0999a80683a4b87d1494c71ee",
+    "pcb/exports/board1_power_transient_report.json": "75ed148690fb413b33af76ce9c9d75f446201d0c1c4cbdc5eb4ebea0709ac00e",
+    "pcb/exports/board1_schematic.pdf": "61841dfd7119082ce244c8507ef18c60a12a2901d0286ea1eeebf0651b1e10c4",
+    "pcb/exports/board1_step_models.json": "cc3fb96eb88437ff9d3186b424a508470574ac55e2d9139db771739ed1fa95f5",
+    "pcb/exports/board1_top.svg": "f6cb8c873743b18424b5d226226c22dfe15fe8308118151c9e40d19962eaf41c",
+    "pcb/exports/brake_accept.csv": "942661b271d36e1071e1a7f05bfcb7de1a8aba14738e56c7ff5b42427079ebd2",
+    "pcb/exports/brake_block.csv": "d28553af5ef25bd1c3a93e3b7b27d982e0ec54a871f68052bf2418553d3c9f28",
+    "pcb/exports/passive_only_diagnostic.csv": "dc3816683ee4026820ad49e9082c3ddc0886caf85f0be48d57c7680481445167",
+    "pcb/exports/stand_all_servo.csv": "483d845908fbdc527eba6938f59567ac036493cada19a84e30ad2179b107b13f",
+    "pcb/exports/stand_split.csv": "8537ba30f732e9e171b4c068961eb83c867f8d171ac51ea7cf6a8f3e339d7c9c",
+    "pcb/spice/brake_accept.cir": "b7d119cdb9ad0b5a3d56edb7081462cdc884f6a17f3654dc606273595282fa83",
+    "pcb/spice/brake_block.cir": "0239147445e58e0966dfc37cde538e72f0c79725b47f91cdc4a719ee80a63177",
+    "pcb/spice/passive_only_diagnostic.cir": "9631ce44db003f5a1fb638e07817b2ddd4c675e380ed804cd6125630b069df59",
+    "pcb/spice/stand_all_servo.cir": "885ca7c12521fde27dce7faa2b38bd83f44a88cab42284e037f13287e1238b06",
+    "pcb/spice/stand_split.cir": "1010306152c472409907d6697f23427810d94de37d78d14c3ad6f36d0edcc02c"
+  }
+}

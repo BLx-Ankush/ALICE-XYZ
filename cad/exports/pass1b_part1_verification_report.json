@@ -1,0 +1,2333 @@
+{
+  "project": "ALICE",
+  "version": "1.1",
+  "stage": "G1_Pass_1B_Part1_Body_And_Head_15DOF",
+  "overall_pass": true,
+  "freecad_version": [
+    "26",
+    "3",
+    "0"
+  ],
+  "tolerances": {
+    "volume_mm3": 0.001,
+    "concentric_mm": 0.02,
+    "seating_mm": 0.01
+  },
+  "fcstd_validity": {
+    "pelvis_subasm": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Pelvis_And_Legs.FCStd",
+      "solid_count": 50,
+      "invalid_solids": [],
+      "all_valid": true
+    },
+    "torso_subasm": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Torso_Core.FCStd",
+      "solid_count": 15,
+      "invalid_solids": [],
+      "all_valid": true
+    },
+    "head_subasm": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\subassemblies\\ALICE_Stewart_Neck_And_Head.FCStd",
+      "solid_count": 76,
+      "invalid_solids": [],
+      "all_valid": true
+    },
+    "combined_1b1": {
+      "file": "D:\\MODELS STORAGE\\ALICE\\cad\\ALICE_Pass1B_Part1_Body_And_Head.FCStd",
+      "solid_count": 141,
+      "invalid_solids": [],
+      "all_valid": true
+    }
+  },
+  "axial_mating_continuity": {
+    "total_checks": 100,
+    "failed_count": 0,
+    "max_distance_mm": 0.5,
+    "all_passed": true,
+    "failures": [],
+    "checks": [
+      {
+        "a": "pelvis",
+        "b": "drive_hip_pitch_L",
+        "group": "hip_pitch_L",
+        "min_distance_mm": 0.03,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_hip_pitch_L",
+        "b": "hip_pitch_L_output_horn",
+        "group": "hip_pitch_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_L_output_horn",
+        "b": "hip_pitch_L_linkage_pin",
+        "group": "hip_pitch_L",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_L_linkage_pin",
+        "b": "thigh_L",
+        "group": "hip_pitch_L",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_L",
+        "b": "drive_knee_pitch_L",
+        "group": "knee_pitch_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_knee_pitch_L",
+        "b": "knee_pitch_L_output_horn",
+        "group": "knee_pitch_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_L_output_horn",
+        "b": "knee_pitch_L_linkage_pin",
+        "group": "knee_pitch_L",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_L_linkage_pin",
+        "b": "shank_L",
+        "group": "knee_pitch_L",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "shank_L",
+        "b": "drive_wheel_L",
+        "group": "wheel_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_wheel_L",
+        "b": "wheel_L_hub",
+        "group": "wheel_L",
+        "min_distance_mm": 0.25,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "wheel_L_hub",
+        "b": "wheel_L_wheel",
+        "group": "wheel_L",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "wheel_L_wheel",
+        "b": "wheel_L_body",
+        "group": "wheel_L",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "drive_hip_pitch_R",
+        "group": "hip_pitch_R",
+        "min_distance_mm": 0.03,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_hip_pitch_R",
+        "b": "hip_pitch_R_output_horn",
+        "group": "hip_pitch_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_R_output_horn",
+        "b": "hip_pitch_R_linkage_pin",
+        "group": "hip_pitch_R",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_R_linkage_pin",
+        "b": "thigh_R",
+        "group": "hip_pitch_R",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_R",
+        "b": "drive_knee_pitch_R",
+        "group": "knee_pitch_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_knee_pitch_R",
+        "b": "knee_pitch_R_output_horn",
+        "group": "knee_pitch_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_R_output_horn",
+        "b": "knee_pitch_R_linkage_pin",
+        "group": "knee_pitch_R",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_R_linkage_pin",
+        "b": "shank_R",
+        "group": "knee_pitch_R",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "shank_R",
+        "b": "drive_wheel_R",
+        "group": "wheel_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_wheel_R",
+        "b": "wheel_R_hub",
+        "group": "wheel_R",
+        "min_distance_mm": 0.25,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "wheel_R_hub",
+        "b": "wheel_R_wheel",
+        "group": "wheel_R",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "wheel_R_wheel",
+        "b": "wheel_R_body",
+        "group": "wheel_R",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "drive_kickstand_pitch",
+        "group": "kickstand_pitch",
+        "min_distance_mm": 0.5,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_kickstand_pitch",
+        "b": "kickstand_pitch_horn",
+        "group": "kickstand_pitch",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "kickstand_pitch_horn",
+        "b": "kickstand_pitch_linkage_pin",
+        "group": "kickstand_pitch",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "kickstand_pitch_linkage_pin",
+        "b": "kickstand_pitch_kickstand",
+        "group": "kickstand_pitch",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "kickstand_pitch_kickstand",
+        "b": "parking_stand",
+        "group": "kickstand_pitch",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_1",
+        "group": "stewart_1",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_1",
+        "b": "stewart_1_horn",
+        "group": "stewart_1",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_2",
+        "group": "stewart_2",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_2",
+        "b": "stewart_2_horn",
+        "group": "stewart_2",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_3",
+        "group": "stewart_3",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_3",
+        "b": "stewart_3_horn",
+        "group": "stewart_3",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_4",
+        "group": "stewart_4",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_4",
+        "b": "stewart_4_horn",
+        "group": "stewart_4",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_5",
+        "group": "stewart_5",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_5",
+        "b": "stewart_5_horn",
+        "group": "stewart_5",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "drive_stewart_6",
+        "group": "stewart_6",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_stewart_6",
+        "b": "stewart_6_horn",
+        "group": "stewart_6",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "drive_antenna_L",
+        "group": "antenna_L",
+        "min_distance_mm": 0.22,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_antenna_L",
+        "b": "antenna_L_horn",
+        "group": "antenna_L",
+        "min_distance_mm": 0.2,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_L_horn",
+        "b": "antenna_L_linkage_pin",
+        "group": "antenna_L",
+        "min_distance_mm": 0.2,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_L_linkage_pin",
+        "b": "antenna_L_spring",
+        "group": "antenna_L",
+        "min_distance_mm": 0.35,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_L_spring",
+        "b": "spring_L",
+        "group": "antenna_L",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "drive_antenna_R",
+        "group": "antenna_R",
+        "min_distance_mm": 0.22,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "drive_antenna_R",
+        "b": "antenna_R_horn",
+        "group": "antenna_R",
+        "min_distance_mm": 0.2,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_R_horn",
+        "b": "antenna_R_linkage_pin",
+        "group": "antenna_R",
+        "min_distance_mm": 0.2,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_R_linkage_pin",
+        "b": "antenna_R_spring",
+        "group": "antenna_R",
+        "min_distance_mm": 0.35,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "antenna_R_spring",
+        "b": "spring_R",
+        "group": "antenna_R",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "pelvis_battery_door",
+        "group": "pelvis_cots",
+        "min_distance_mm": 0.3,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "pelvis_pcb1_standoffs",
+        "group": "pelvis_cots",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis_pcb1_standoffs",
+        "b": "pelvis_pcb_board1",
+        "group": "pelvis_cots",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "pelvis_charge_port",
+        "group": "pelvis_cots",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "torso_waist_skirt",
+        "group": "waist_collar",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_waist_skirt",
+        "b": "torso_waist_aero_ribs",
+        "group": "waist_collar",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_rear_service_shell",
+        "b": "torso_waist_aero_ribs",
+        "group": "waist_collar",
+        "min_distance_mm": 0.2,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_waist_skirt",
+        "b": "torso_optical_band",
+        "group": "torso_lidar",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_waist_skirt",
+        "b": "waist_lidar_ld19",
+        "group": "torso_lidar",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_optical_band",
+        "group": "torso_lidar",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_rear_service_shell",
+        "b": "torso_optical_band",
+        "group": "torso_lidar",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_pcb2_standoffs",
+        "group": "torso_cots",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_pcb2_standoffs",
+        "b": "torso_pcb_board2",
+        "group": "torso_cots",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_collar_dish",
+        "group": "torso_cots",
+        "min_distance_mm": 0.2494,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_rear_service_shell",
+        "group": "torso_split",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_tummy_led",
+        "group": "torso_cots",
+        "min_distance_mm": 0.3,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "torso_speaker",
+        "group": "torso_cots",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_collar_dish",
+        "b": "stewart_grommet",
+        "group": "stewart_umbilical",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.01
+        ],
+        "passed": true
+      },
+      {
+        "a": "stewart_grommet",
+        "b": "stewart_umbilical",
+        "group": "stewart_umbilical",
+        "min_distance_mm": 0.35,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head_plate",
+        "b": "head",
+        "group": "head_mount",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.01
+        ],
+        "passed": true
+      },
+      {
+        "a": "head_plate",
+        "b": "stewart_umbilical",
+        "group": "stewart_umbilical",
+        "min_distance_mm": 0.35,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "head_rear_cap",
+        "group": "head_split",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "head_visor",
+        "group": "head_cots",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head_visor",
+        "b": "head_eye_L",
+        "group": "head_cots",
+        "min_distance_mm": 0.0783,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head_visor",
+        "b": "head_eye_R",
+        "group": "head_cots",
+        "min_distance_mm": 0.0783,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "head_touch_crown",
+        "group": "head_cots",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "head",
+        "b": "head_imu",
+        "group": "head_cots",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_L",
+        "b": "knee_pitch_L_servo_cowl",
+        "group": "knee_cowl",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_R",
+        "b": "knee_pitch_R_servo_cowl",
+        "group": "knee_cowl",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_L",
+        "b": "knee_pitch_L_shield",
+        "group": "shield_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "thigh_R",
+        "b": "knee_pitch_R_shield",
+        "group": "shield_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "shank_L",
+        "b": "wheel_L_fender",
+        "group": "fender_L",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "shank_R",
+        "b": "wheel_R_fender",
+        "group": "fender_R",
+        "min_distance_mm": 0.15,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_L_inner_pivot_pin",
+        "b": "drive_hip_pitch_L",
+        "group": "double_shear_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_L_inner_pivot_pin",
+        "b": "thigh_L",
+        "group": "double_shear_L",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_L_inner_pivot_pin",
+        "b": "drive_knee_pitch_L",
+        "group": "double_shear_L",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_L_inner_pivot_pin",
+        "b": "shank_L",
+        "group": "double_shear_L",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_R_inner_pivot_pin",
+        "b": "drive_hip_pitch_R",
+        "group": "double_shear_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "hip_pitch_R_inner_pivot_pin",
+        "b": "thigh_R",
+        "group": "double_shear_R",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_R_inner_pivot_pin",
+        "b": "drive_knee_pitch_R",
+        "group": "double_shear_R",
+        "min_distance_mm": 0.05,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "knee_pitch_R_inner_pivot_pin",
+        "b": "shank_R",
+        "group": "double_shear_R",
+        "min_distance_mm": 0.1,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "cliff_tof_FL",
+        "group": "cliff_tof",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "cliff_tof_FR",
+        "group": "cliff_tof",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "cliff_tof_RL",
+        "group": "cliff_tof",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "pelvis",
+        "b": "cliff_tof_RR",
+        "group": "cliff_tof",
+        "min_distance_mm": 0.0,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "mic_inmp441_F",
+        "group": "collar_mic",
+        "min_distance_mm": 0.0923,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "mic_inmp441_L",
+        "group": "collar_mic",
+        "min_distance_mm": 0.1451,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso",
+        "b": "mic_inmp441_R",
+        "group": "collar_mic",
+        "min_distance_mm": 0.1451,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      },
+      {
+        "a": "torso_rear_service_shell",
+        "b": "mic_inmp441_B",
+        "group": "collar_mic",
+        "min_distance_mm": 0.0923,
+        "limit_mm": [
+          0.0,
+          0.5
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "crown_covered": true,
+  "mechanical_capture": {
+    "standing_neutral": {
+      "passed": true,
+      "joints": {
+        "stewart_1_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 6.162835484103035,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.772476473450155e-14,
+            "shoulder": 1.917077819430932e-14,
+            "inner_flat": 8.109998690278199e-16,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_1_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 8.73971901310445,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.7763568394002505e-15,
+            "shoulder": 0.0,
+            "inner_flat": 0.0,
+            "outer_flat": 5.686846072425275e-15
+          }
+        },
+        "stewart_2_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 11.99884857499022,
+          "seat_gaps_mm": {
+            "anchor_stud": 7.105427357601002e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.32410687763558e-15,
+            "shoulder": 1.995820973240132e-14,
+            "inner_flat": 2.356833093581507e-17,
+            "outer_flat": 6.6512851387442756e-15
+          }
+        },
+        "stewart_2_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 13.48917173450029,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 3.5064228847743485e-15,
+            "inner_flat": 1.93228258413064e-16,
+            "outer_flat": 1.93228258413064e-16
+          }
+        },
+        "stewart_3_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 6.162835484103095,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 0.0,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_3_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.706503147070311e-14,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 8.73971901310445,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 3.2298795530387644e-15,
+            "inner_flat": 9.969363635741486e-15,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_4_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 8.526637509584992,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 1.9981778063337133e-14,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_4_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 7.335908468917404,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 1.0130785099704553e-14,
+            "inner_flat": 3.568642771323675e-14,
+            "outer_flat": 3.8562637142309195e-14
+          }
+        },
+        "stewart_5_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 6.378302551304273,
+          "seat_gaps_mm": {
+            "anchor_stud": 7.105427357601002e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 4.7136661871630914e-17,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_5_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.728578676879116e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 5.176404646788932,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 9.858234850787604e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 7.373494719442054e-16
+          }
+        },
+        "stewart_6_base": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 7.392580778587052,
+          "seat_gaps_mm": {
+            "anchor_stud": 1.7763568394002505e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.944109290391274e-15,
+            "shoulder": 0.0,
+            "inner_flat": 0.0,
+            "outer_flat": 4.996318690810259e-15
+          }
+        },
+        "stewart_6_head": {
+          "limit_angles_tested_deg": [
+            -26,
+            26
+          ],
+          "center_error_mm": 5.695433295429594e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 5.8219411950580415,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 5.037636974236648e-15,
+            "inner_flat": 7.21847837777247e-16,
+            "outer_flat": 1.443695675554494e-15
+          }
+        }
+      },
+      "failures": {},
+      "cable_length_mm": 70.50000878726199
+    },
+    "excited_high_lift": {
+      "passed": true,
+      "joints": {
+        "stewart_1_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 16.217160577284837,
+          "seat_gaps_mm": {
+            "anchor_stud": 1.7763568394002505e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 0.0,
+            "inner_flat": 2.169704291884036e-14,
+            "outer_flat": 2.169704291884036e-14
+          }
+        },
+        "stewart_1_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 1.7763568394002505e-15,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 14.229288400154944,
+          "seat_gaps_mm": {
+            "anchor_stud": 8.881784197001252e-16,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 5.56763444531829e-15,
+            "inner_flat": 5.219731508541622e-16,
+            "outer_flat": 9.370170126639608e-15
+          }
+        },
+        "stewart_2_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 10.404554504238083,
+          "seat_gaps_mm": {
+            "anchor_stud": 7.32410687763558e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.464821375527116e-14,
+            "shoulder": 2.3147242712627106e-14,
+            "inner_flat": 1.7233310881156404e-14,
+            "outer_flat": 3.8769036760158377e-16
+          }
+        },
+        "stewart_2_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 7.723136944066659,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 3.3362677733031066e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 7.348895776911502e-15
+          }
+        },
+        "stewart_3_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 12.610430010680451,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.4210854715202004e-14,
+            "shoulder": 1.0025725677052328e-15,
+            "inner_flat": 5.166055742570576e-15,
+            "outer_flat": 6.168628310275808e-15
+          }
+        },
+        "stewart_3_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.695433295429594e-14,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 17.2655145023419,
+          "seat_gaps_mm": {
+            "anchor_stud": 5.0242958677880805e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.695433295429594e-14,
+            "shoulder": 1.177953371240012e-16,
+            "inner_flat": 1.9554802353145038e-15,
+            "outer_flat": 3.256215179548202e-15
+          }
+        },
+        "stewart_4_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 8.443970996609718,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.0048591735576161e-14,
+            "shoulder": 0.0,
+            "inner_flat": 6.168628310275808e-15,
+            "outer_flat": 6.168628310275808e-15
+          }
+        },
+        "stewart_4_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 2.8095100565795095,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.739584601870544e-14,
+            "shoulder": 8.042178034628478e-15,
+            "inner_flat": 1.4149909523576346e-14,
+            "outer_flat": 1.214774685940842e-15
+          }
+        },
+        "stewart_5_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 15.05000446781424,
+          "seat_gaps_mm": {
+            "anchor_stud": 1.7763568394002505e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 0.0,
+            "inner_flat": 6.689312566673868e-15,
+            "outer_flat": 6.689312566673868e-15
+          }
+        },
+        "stewart_5_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 12.375159930605934,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.7763568394002505e-15,
+            "shoulder": 9.3119956190435e-15,
+            "inner_flat": 1.2382279612850102e-16,
+            "outer_flat": 2.476455922570033e-16
+          }
+        },
+        "stewart_6_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 9.201404573164043,
+          "seat_gaps_mm": {
+            "anchor_stud": 1.7763568394002505e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.0048591735576161e-14,
+            "shoulder": 2.1697042918840347e-14,
+            "inner_flat": 2.4249498966285454e-14,
+            "outer_flat": 2.582878823064499e-14
+          }
+        },
+        "stewart_6_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.709267256288867e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 11.948689807285882,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 2.831170148679597e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 7.218478377772471e-16
+          }
+        }
+      },
+      "failures": {},
+      "cable_length_mm": 70.50000568981088
+    },
+    "curious_head_tilt": {
+      "passed": true,
+      "joints": {
+        "stewart_1_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 15.789529255170303,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 0.0,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_1_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 3.552713678800501e-15,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 15.365146712840318,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 9.459070114041798e-15,
+            "inner_flat": 1.2288818891390435e-14,
+            "outer_flat": 1.5897746671783946e-14
+          }
+        },
+        "stewart_2_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 8.985346534606673,
+          "seat_gaps_mm": {
+            "anchor_stud": 7.105427357601002e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 6.42717789239774e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_2_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 3.552713678800501e-15,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 19.458570030004708,
+          "seat_gaps_mm": {
+            "anchor_stud": 7.105427357601002e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 7.038197650721916e-15,
+            "inner_flat": 6.384059241634414e-15,
+            "outer_flat": 6.384059241634414e-15
+          }
+        },
+        "stewart_3_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.684341886080802e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 19.779671003826657,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.0048591735576161e-14,
+            "shoulder": 8.70480859276787e-16,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_3_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 18.547217333395757,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.4210854715202004e-14,
+            "shoulder": 2.4239708249772333e-17,
+            "inner_flat": 0.0,
+            "outer_flat": 2.4239708249772333e-17
+          }
+        },
+        "stewart_4_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 10.62325319268402,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 6.23498720201505e-14,
+            "shoulder": 2.8915870412888558e-15,
+            "inner_flat": 2.0948140582880985e-14,
+            "outer_flat": 2.591722816246211e-15
+          }
+        },
+        "stewart_4_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.695433295429594e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 14.173414915144349,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.0242958677880805e-15,
+            "shoulder": 1.2864709297844001e-14,
+            "inner_flat": 4.730833206197251e-15,
+            "outer_flat": 1.4581168067668044e-14
+          }
+        },
+        "stewart_5_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 16.456111570689792,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 1.991767602829961e-14,
+            "inner_flat": 0.0,
+            "outer_flat": 6.6553159099844786e-15
+          }
+        },
+        "stewart_5_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 4.5083804476868555e-15,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 22.379858695460417,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 1.1102230246251565e-15,
+            "shoulder": 1.2111858425550816e-15,
+            "inner_flat": 7.915969672999842e-16,
+            "outer_flat": 5.213744931509357e-17
+          }
+        },
+        "stewart_6_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 23.564602913818415,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.944109290391274e-15,
+            "shoulder": 2.503208930330262e-14,
+            "inner_flat": 5.075990585449491e-15,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_6_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 7.105427357601002e-15,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 22.85160882913959,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 6.860831347488272e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 2.7081668116576995e-15
+          }
+        }
+      },
+      "failures": {},
+      "cable_length_mm": 70.4999966953725
+    },
+    "slope_horizon_level": {
+      "passed": true,
+      "joints": {
+        "stewart_1_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 1.4210854715202004e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 12.834821997314798,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 1.2013593460282287e-14,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_1_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 1.432144669219779e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 8.187004161265929,
+          "seat_gaps_mm": {
+            "anchor_stud": 8.881784197001252e-16,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.329070518200751e-15,
+            "shoulder": 0.0,
+            "inner_flat": 5.695537780994397e-15,
+            "outer_flat": 2.0878926034166485e-15
+          }
+        },
+        "stewart_2_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 3.552713678800501e-15,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 11.45629280305247,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 0.0,
+            "inner_flat": 2.638926197541733e-14,
+            "outer_flat": 2.2059332468798882e-16
+          }
+        },
+        "stewart_2_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.728578676879116e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 12.290867691731803,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 3.5064228847743485e-15,
+            "inner_flat": 3.86456516826128e-16,
+            "outer_flat": 3.86456516826128e-16
+          }
+        },
+        "stewart_3_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 2.175715466851624,
+          "seat_gaps_mm": {
+            "anchor_stud": 1.2101430968414206e-14,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 3.4508971665596315e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 6.274358484653875e-16
+          }
+        },
+        "stewart_3_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 7.105427357601002e-15,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 21.88178145653427,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 9.689638659116296e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_4_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 8.65228931363073,
+          "seat_gaps_mm": {
+            "anchor_stud": 6.217248937900877e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.955433342649105e-14,
+            "shoulder": 2.6874004677388276e-14,
+            "inner_flat": 9.411537726980812e-16,
+            "outer_flat": 6.274358484653875e-16
+          }
+        },
+        "stewart_4_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 3.552713678800501e-15,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 12.996085939716433,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.32410687763558e-15,
+            "shoulder": 2.6264092485317833e-15,
+            "inner_flat": 3.28102182841643e-14,
+            "outer_flat": 3.5686427713236745e-14
+          }
+        },
+        "stewart_5_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 7.69395289243386,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 2.6609855300105317e-14,
+            "inner_flat": 0.0,
+            "outer_flat": 6.648568904582434e-15
+          }
+        },
+        "stewart_5_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.695433295429594e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 7.145832516642701,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.739584601870544e-14,
+            "shoulder": 9.889916552887704e-15,
+            "inner_flat": 0.0,
+            "outer_flat": 0.0
+          }
+        },
+        "stewart_6_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 10.354443520059105,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 2.4233920470021587e-14,
+            "inner_flat": 0.0,
+            "outer_flat": 1.0358509523448846e-15
+          }
+        },
+        "stewart_6_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 1.4210854715202004e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 14.99256840729248,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 5.329070518200751e-15,
+            "shoulder": 5.412337245047638e-15,
+            "inner_flat": 1.1494382352346153e-14,
+            "outer_flat": 1.3659925865677894e-14
+          }
+        }
+      },
+      "failures": {},
+      "cable_length_mm": 70.4999935839501
+    },
+    "fold_to_carry_pod": {
+      "passed": true,
+      "joints": {
+        "stewart_1_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 8.692468926909106,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 7.344035325557605e-15,
+            "inner_flat": 5.084088007766535e-16,
+            "outer_flat": 5.85217367548257e-16
+          }
+        },
+        "stewart_1_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.842170943040401e-14,
+          "radial_clearance_mm": 0.15000000000000036,
+          "swivel_deg": 7.260970484851149,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 0.0,
+            "inner_flat": 3.369742041351362e-15,
+            "outer_flat": 1.052638010277449e-15
+          }
+        },
+        "stewart_2_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 18.52796858543173,
+          "seat_gaps_mm": {
+            "anchor_stud": 2.220446049250313e-16,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 6.454541407653409e-15,
+            "inner_flat": 4.45980534018967e-16,
+            "outer_flat": 6.640190519025791e-15
+          }
+        },
+        "stewart_2_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.842170943040401e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 17.918677967846943,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 3.5064228847743485e-15,
+            "inner_flat": 3.1765137829382964e-15,
+            "outer_flat": 3.562970299764424e-15
+          }
+        },
+        "stewart_3_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 8.692468926909147,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.552713678800501e-15,
+            "shoulder": 5.85217367548252e-16,
+            "inner_flat": 5.852173675482519e-16,
+            "outer_flat": 5.85217367548252e-16
+          }
+        },
+        "stewart_3_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.842170943040401e-14,
+          "radial_clearance_mm": 0.1499999999999999,
+          "swivel_deg": 7.260970484851149,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 3.2298795530387644e-15,
+            "inner_flat": 1.3986248831259557e-16,
+            "outer_flat": 3.3697420413513604e-15
+          }
+        },
+        "stewart_4_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 16.2581943334233,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 1.7946235738845666e-15,
+            "inner_flat": 5.852173675482583e-16,
+            "outer_flat": 1.7946235738845666e-15
+          }
+        },
+        "stewart_4_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 5.695433295429594e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 15.23454524480844,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 1.2212453270876722e-15,
+            "inner_flat": 8.921606928309188e-15,
+            "outer_flat": 6.045397499236744e-15
+          }
+        },
+        "stewart_5_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.220446049250313e-16,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 9.075630602748467,
+          "seat_gaps_mm": {
+            "anchor_stud": 4.440892098500626e-16,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 2.220446049250313e-16,
+            "shoulder": 6.384922990888767e-15,
+            "inner_flat": 1.5737907794127457e-16,
+            "outer_flat": 3.0674370048968014e-16
+          }
+        },
+        "stewart_5_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.847716647714797e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 6.1548122376847125,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 3.182604911552452e-14,
+            "shoulder": 7.593522029453313e-16,
+            "inner_flat": 9.108294618788186e-15,
+            "outer_flat": 8.370945146843978e-15
+          }
+        },
+        "stewart_6_base": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 0.0,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 14.973373325345715,
+          "seat_gaps_mm": {
+            "anchor_stud": 3.552713678800501e-15,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 0.0,
+            "shoulder": 7.3440353255576e-15,
+            "inner_flat": 1.6788435358731626e-15,
+            "outer_flat": 5.084088007766573e-16
+          }
+        },
+        "stewart_6_head": {
+          "limit_angles_tested_deg": [],
+          "center_error_mm": 2.842170943040401e-14,
+          "radial_clearance_mm": 0.14999999999999947,
+          "swivel_deg": 14.031099794580689,
+          "seat_gaps_mm": {
+            "anchor_stud": 0.0,
+            "stud_ball": 0.0,
+            "ball_nut": 0.0,
+            "stud_nut": 7.105427357601002e-15,
+            "shoulder": 3.760880495917718e-15,
+            "inner_flat": 9.522756068331797e-15,
+            "outer_flat": 1.0244603906109045e-14
+          }
+        }
+      },
+      "failures": {},
+      "cable_length_mm": 70.49999770108697
+    }
+  },
+  "stewart_ik_poses": {
+    "standing_neutral": {
+      "alphas_deg": [
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0
+      ],
+      "rod_err_max_mm": 1.4210854715202004e-14,
+      "jacobian_rank": 6,
+      "jacobian_cond": 903.44,
+      "plate_center_torso_mm": [
+        0.0,
+        0.0,
+        164.0
+      ]
+    },
+    "excited_high_lift": {
+      "alphas_deg": [
+        47.342,
+        30.651,
+        26.549,
+        26.549,
+        30.651,
+        47.342
+      ],
+      "rod_err_max_mm": 2.1316282072803006e-14,
+      "jacobian_rank": 6,
+      "jacobian_cond": 415.92,
+      "plate_center_torso_mm": [
+        0.0,
+        0.0,
+        178.0
+      ]
+    },
+    "curious_head_tilt": {
+      "alphas_deg": [
+        15.83,
+        46.816,
+        32.044,
+        1.08,
+        -4.446,
+        18.995
+      ],
+      "rod_err_max_mm": 7.105427357601002e-15,
+      "jacobian_rank": 6,
+      "jacobian_cond": 1821.23,
+      "plate_center_torso_mm": [
+        0.0,
+        10.0,
+        166.0
+      ]
+    },
+    "slope_horizon_level": {
+      "alphas_deg": [
+        21.327,
+        -3.701,
+        -11.348,
+        -11.348,
+        -3.701,
+        21.327
+      ],
+      "rod_err_max_mm": 7.105427357601002e-15,
+      "jacobian_rank": 6,
+      "jacobian_cond": 698.11,
+      "plate_center_torso_mm": [
+        0.0,
+        0.0,
+        166.0
+      ]
+    },
+    "fold_to_carry_pod": {
+      "alphas_deg": [
+        -60.544,
+        -60.544,
+        -60.544,
+        -60.544,
+        -60.544,
+        -60.544
+      ],
+      "rod_err_max_mm": 7.105427357601002e-15,
+      "jacobian_rank": 6,
+      "jacobian_cond": 133.21,
+      "plate_center_torso_mm": [
+        0.0,
+        0.0,
+        146.0
+      ]
+    }
+  },
+  "pose_heights_mm": {
+    "standing_neutral": 530.47,
+    "excited_high_lift": 545.59,
+    "curious_head_tilt": 539.93,
+    "slope_horizon_level": 528.05,
+    "fold_to_carry_pod": 338.8
+  },
+  "pose_interferences": {
+    "standing_neutral": {
+      "pose": "standing_neutral",
+      "pairs_broadphase_checked": 380,
+      "max_rod_overlap_mm3": 0.0,
+      "max_cable_overlap_mm3": 0.0,
+      "max_common_volume_mm3": 0.000994,
+      "collision_count": 0,
+      "collisions": [],
+      "passed": true
+    },
+    "excited_high_lift": {
+      "pose": "excited_high_lift",
+      "pairs_broadphase_checked": 346,
+      "max_rod_overlap_mm3": 0.0,
+      "max_cable_overlap_mm3": 0.0,
+      "max_common_volume_mm3": 0.000994,
+      "collision_count": 0,
+      "collisions": [],
+      "passed": true
+    },
+    "curious_head_tilt": {
+      "pose": "curious_head_tilt",
+      "pairs_broadphase_checked": 452,
+      "max_rod_overlap_mm3": 0.0,
+      "max_cable_overlap_mm3": 0.0,
+      "max_common_volume_mm3": 0.000994,
+      "collision_count": 0,
+      "collisions": [],
+      "passed": true
+    },
+    "slope_horizon_level": {
+      "pose": "slope_horizon_level",
+      "pairs_broadphase_checked": 426,
+      "max_rod_overlap_mm3": 0.0,
+      "max_cable_overlap_mm3": 0.0,
+      "max_common_volume_mm3": 0.000994,
+      "collision_count": 0,
+      "collisions": [],
+      "passed": true
+    },
+    "fold_to_carry_pod": {
+      "pose": "fold_to_carry_pod",
+      "pairs_broadphase_checked": 370,
+      "max_rod_overlap_mm3": 0.0,
+      "max_cable_overlap_mm3": 0.0,
+      "max_common_volume_mm3": 0.000994,
+      "collision_count": 0,
+      "collisions": [],
+      "passed": true
+    }
+  },
+  "functional_checks": {
+    "standing_total_height_mm": 530.47,
+    "standing_window_mm": [
+      500.0,
+      550.0
+    ],
+    "standing_ok": true,
+    "folded_pod_total_height_mm": 338.8,
+    "folded_max_mm": 340.0,
+    "folded_ok": true,
+    "neutral_daylight_neck_gap_mm": 44.0,
+    "lidar_clear_fov_deg": 354.27,
+    "lidar_fov_ok": true,
+    "tof_sightlines": {
+      "all_clear": true,
+      "rays": [
+        {
+          "sensor": "cliff_tof_FL",
+          "floor_hit_xy_mm": [
+            344.4,
+            121.7
+          ],
+          "blocked_by": [],
+          "clear": true
+        },
+        {
+          "sensor": "cliff_tof_FR",
+          "floor_hit_xy_mm": [
+            344.4,
+            -121.7
+          ],
+          "blocked_by": [],
+          "clear": true
+        },
+        {
+          "sensor": "cliff_tof_RL",
+          "floor_hit_xy_mm": [
+            -344.4,
+            121.7
+          ],
+          "blocked_by": [],
+          "clear": true
+        },
+        {
+          "sensor": "cliff_tof_RR",
+          "floor_hit_xy_mm": [
+            -344.4,
+            -121.7
+          ],
+          "blocked_by": [],
+          "clear": true
+        }
+      ]
+    },
+    "tof_all_clear": true,
+    "stewart_rank6_all": true
+  }
+}

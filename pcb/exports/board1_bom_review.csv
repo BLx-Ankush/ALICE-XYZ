@@ -1,0 +1,141 @@
+﻿Ref,Value,Group,Symbol,Footprint,Layer,Populate,X_mm,Y_mm,deg,Pads 1..N
+F1,20A DC,POWER,Device:Fuse,Fuse:Fuse_2920_7451Metric,F,review,25.7,5.6,0,PACK | FUSED
+Q1,Q_REV IPD90P03P4L-04,POWER,Transistor_FET:Q_PMOS_GDS,Package_TO_SOT_SMD:TO-252-3_TabPin2,F,review,35.7,4.2,180,REV_GATE | FUSED | SAFE
+D1,12V,POWER,Device:D_Zener,Diode_SMD:D_SOD-323,F,review,43.5,7.65,-90,SAFE | REV_GATE
+R1,100k,POWER,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,43.35,12.7,-90,REV_GATE | GND
+R2,2m 1% Kelvin,POWER,Device:R,Resistor_SMD:R_2512_6332Metric,F,review,46.1,4.1,0,SAFE | +12V_MOTOR
+D2,D_TVS_REGEN SMCJ15A,POWER,Device:D_Zener,Diode_SMD:D_SMC,F,review,37.45,13.2,0,+12V_MOTOR | GND
+U1,INA226,SENSE,Sensor_Energy:INA226,Package_SO:TSSOP-10_3x3mm_P0.5mm,F,review,47,12.3,90,GND | GND | IBAT_ALERT_N | SDA | SCL | +3V3_MCU | GND | +12V_MOTOR | +12V_MOTOR | SAFE
+C4,100n,SENSE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,47.5,8.1,0,+3V3_MCU | GND
+R3,100k,SENSE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,35,18.2,0,+12V_MOTOR | VBAT_ADC
+R4,18k,SENSE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,38.6,18.2,0,VBAT_ADC | GND
+C5,10n,SENSE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,42.2,18.2,0,VBAT_ADC | GND
+R5,10k DNP,SENSE,Device:R,Resistor_SMD:R_0603_1608Metric,F,DNP,26.8,18,0,+3V3_MCU | IBAT_ALERT_N
+Q2,IRLR7843,BRAKE,Transistor_FET:Q_NMOS_GDS,Package_TO_SOT_SMD:TO-252-3_TabPin2,F,review,25.9,13.1,180,GATE | DUMP_LOW | GND
+U2,LMV331,BRAKE,Comparator:LMV331,Package_TO_SOT_SMD:SOT-23-5,F,review,31.4,23.3,0,TRIP | GND | VREF | DUMP_EN | +5V_PELVIS
+U3,LM4040A25,BRAKE,Reference_Voltage:LM4040DBZ-2.5,Package_TO_SOT_SMD:SOT-23,F,review,31.1,28.1,0,VREF | GND | NC
+R6,3k3,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,28,27.7,90,+5V_PELVIS | VREF
+R7,51k 0.1%,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,31.7,20.4,0,+12V_MOTOR | TRIP
+R8,10k 0.1%,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,35,22,90,TRIP | GND
+R9,1M,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,35,26,90,DUMP_EN | TRIP
+R10,1k5,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,28,23,90,+5V_PELVIS | DUMP_EN
+R11,22R,BRAKE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,31.5,17.7,0,DUMP_EN | GATE
+C6,100n,BRAKE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,31,30.9,0,+5V_PELVIS | GND
+C7,100n,BRAKE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,35,30.3,90,VREF | GND
+R13,1m,POWER,Device:R,Resistor_SMD:R_2512_6332Metric,F,review,52,35.05,0,+12V_MOTOR | +12V_TRUNK
+U4,SN65HVD230,CAN,Interface_CAN_LIN:SN65HVD230,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,B,review,47,28,0,CAN_TX | GND | +3V3_MCU | CAN_RX | NC | CAN_L | CAN_H | GND
+R14,120R R_TERM1,CAN,Device:R,Resistor_SMD:R_0603_1608Metric,B,review,49.6,32.2,0,CAN_H | CAN_L
+C8,100n,CAN,Device:C,Capacitor_SMD:C_0603_1608Metric,B,review,42.25,27.5,90,+3V3_MCU | GND
+C9,100n,CAN,Device:C,Capacitor_SMD:C_0603_1608Metric,B,review,56.35,36,0,+12V_TRUNK | GND
+C10,100n,SERVO,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,75.5,16.6,0,+11V6_SERVO_LEG | GND
+C11,100n,SERVO,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,74.8,43.5,0,+11V6_SERVO_LEG | GND
+C12,100n,SERVO,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,58.95,25.9,90,+11V6_SERVO_LEG | GND
+C13,100n,WHEEL,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,71.5,17.5,0,+12V_MOTOR | GND
+C14,100n,WHEEL,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,71,43.5,0,+12V_MOTOR | GND
+U5,74AHCT1G126,SERVO,74xGxx:74AHCT1G126,Package_TO_SOT_SMD:SOT-23-5,F,review,60,30.2,0,STS_TXEN | STS_TX | GND | STS_DATA | +5V_PELVIS
+U6,74LVC1G125,SERVO,74xGxx:74LVC1G125,Package_TO_SOT_SMD:SOT-23-5,F,review,60,34.9,0,STS_TXEN | STS_DATA | GND | STS_RX | +3V3_MCU
+C15,100n,SERVO,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,63.4,30.3,90,+5V_PELVIS | GND
+C16,100n,SERVO,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,63.4,34.6,90,+3V3_MCU | GND
+R15,4k7,SERVO,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,57,30,90,+5V_PELVIS | STS_DATA
+R16,47k,SERVO,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,56.8,33.6,90,STS_TXEN | GND
+D3,PESD5V0S1BA,SERVO,Device:D_TVS,Diode_SMD:D_SOD-323,F,review,67,29.5,0,STS_DATA | GND
+D4,SS34,BUCK,Device:D_Schottky,Diode_SMD:D_SMA,F,review,31.15,33.6,0,VIN_ISO | +12V_MOTOR
+U7,AP63205WU,BUCK,Regulator_Switching:AP63205WU,Package_TO_SOT_SMD:TSOT-23-6,F,review,35.5,39,0,+5V_PELVIS | VIN_ISO | VIN_ISO | GND | SW | BST
+L1,4u7 Isat 4A,BUCK,Device:L,Inductor_SMD:L_6.3x6.3_H3,F,review,39.4,45.2,0,SW | +5V_PELVIS
+C17,10u 35V,BUCK,Device:C,Capacitor_SMD:C_1206_3216Metric,F,review,36.8,34.4,90,VIN_ISO | GND
+C18,100n,BUCK,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,32.1,39,90,VIN_ISO | GND
+C19,100n,BUCK,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,39.8,36.35,90,BST | SW
+C20,22u 10V,BUCK,Device:C,Capacitor_SMD:C_0805_2012Metric,F,review,34.4,45.7,90,+5V_PELVIS | GND
+C21,22u 10V,BUCK,Device:C,Capacitor_SMD:C_0805_2012Metric,F,review,31.95,47,90,+5V_PELVIS | GND
+J10,ICM-42688-P SPI,SENSE,Connector_Generic:Conn_02x04_Odd_Even,Connector_PinHeader_1.27mm:PinHeader_2x04_P1.27mm_Vertical,F,review,42.1,34.5,0,+3V3_MCU | GND | SCK | MOSI | MISO | CS | INT1 | GND
+C22,100n,SENSE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,42.6,40.6,0,+3V3_MCU | GND
+C23,100n,RANGE,Device:C,Capacitor_SMD:C_0603_1608Metric,B,review,11,48,0,+3V3_MCU | GND
+C24,100n,RANGE,Device:C,Capacitor_SMD:C_0603_1608Metric,B,review,15,48,0,+3V3_MCU | GND
+C25,100n,RANGE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,28.7,48.6,0,+3V3_MCU | GND
+C26,100n,RANGE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,44.4,46,90,+3V3_MCU | GND
+R17,2k2,RANGE,Device:R,Resistor_SMD:R_0603_1608Metric,B,review,15,51,0,+3V3_MCU | SDA
+R18,2k2,RANGE,Device:R,Resistor_SMD:R_0603_1608Metric,B,review,18.4,51,0,+3V3_MCU | SCL
+C27,100n,SPINE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,8.15,18.3,90,+3V3_MCU | GND
+C28,100n,SPINE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,18.25,42.1,0,+5V_PELVIS | GND
+C30,100n,POWER,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,18.7,9.4,90,PACK | GND
+C31,100n,BRAKE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,18.7,13,90,+12V_MOTOR | GND
+H1,M3,SPINE,Mechanical:MountingHole,MountingHole:MountingHole_3.2mm_M3,F,review,0,0,0,
+H2,M3,SPINE,Mechanical:MountingHole,MountingHole:MountingHole_3.2mm_M3,F,review,85,0,0,
+H3,M3,SPINE,Mechanical:MountingHole,MountingHole:MountingHole_3.2mm_M3,F,review,85,60,0,
+H4,M3,SPINE,Mechanical:MountingHole,MountingHole:MountingHole_3.2mm_M3,F,review,0,60,0,
+J1,J_BAT 16AWG,POWER,Connector_Generic:Conn_01x02,Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,F,review,10,4.72,0,GND | PACK
+J2,J_CHG,POWER,Connector_Generic:Conn_01x02,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,F,review,14,12,90,PACK | GND
+J3,J_DUMP 2R pulse,BRAKE,Connector_Generic:Conn_01x02,Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,F,review,12.2,17.2,0,+12V_MOTOR | DUMP_LOW
+J4,7466303 +12V_TRUNK,CAN,Connector_Generic:Conn_01x01,Mounting_Wuerth:Mounting_Wuerth_WP-SMRA-M3_L7mm_7466303_Horizontal,F,review,55.5,42,-90,+12V_TRUNK
+J5,J_STS_LEG_L + HUB PWR,SERVO,Connector_Generic:Conn_01x05,Connector_Molex:Molex_Nano-Fit_105313-xx05_1x05_P2.50mm_Horizontal,F,review,70.42,3.1,0,+12V_MOTOR | GND | STS_DATA | GND | +11V6_SERVO_LEG
+J8,J_HUB_L_IO,WHEEL,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,54.65,5.12,180,WHEEL_L_PWM | WHEEL_L_DIR | WHEEL_L_BRAKE | WHEEL_L_ENC_A | WHEEL_L_ENC_B
+J6,J_STS_LEG_R + HUB PWR,SERVO,Connector_Generic:Conn_01x05,Connector_Molex:Molex_Nano-Fit_105313-xx05_1x05_P2.50mm_Horizontal,F,review,70.42,46.9,0,+11V6_SERVO_LEG | GND | STS_DATA | GND | +12V_MOTOR
+J9,J_HUB_R_IO,WHEEL,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,63.75,5.12,180,WHEEL_R_PWM | WHEEL_R_DIR | WHEEL_R_BRAKE | WHEEL_R_ENC_A | WHEEL_R_ENC_B
+J7,J_STS_KICK,SERVO,Connector_Generic:Conn_01x03,Connector_Molex:Molex_Nano-Fit_105313-xx03_1x03_P2.50mm_Horizontal,F,review,66.35,39,-90,+11V6_SERVO_LEG | GND | STS_DATA
+J11,J_TOF_FL,RANGE,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,11.6,53,0,+3V3_MCU | GND | SDA | SCL | XSHUT_FL
+J12,J_TOF_FR,RANGE,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,21.2,53,0,+3V3_MCU | GND | SDA | SCL | XSHUT_FR
+J13,J_TOF_RL,RANGE,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,30.799999999999997,53,0,+3V3_MCU | GND | SDA | SCL | XSHUT_RL
+J14,J_TOF_RR,RANGE,Connector_Generic:Conn_01x05,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,F,review,40.4,53,0,+3V3_MCU | GND | SDA | SCL | XSHUT_RR
+J15,J_SERVICE,SERVICE,Connector_Generic:Conn_01x06,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,F,review,81,30,90,+5V_USB_SENSE | USB_DM | USB_DP | GND | U0TXD | U0RXD
+U8,ESP32-S3-WROOM-1-N8,SPINE,RF_Module:ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,F,review,13.05,30,90,GND | +3V3_MCU | EN | CAN_TX | CAN_RX | WHEEL_L_PWM | WHEEL_L_DIR | WHEEL_L_BRAKE | STS_TXEN | STS_TX | STS_RX | SDA | USB_DM_SOC | USB_DP_SOC | VBAT_ADC | IBAT_ALERT_N | SCL | CS | MOSI | SCK | MISO | INT1 | XSHUT_FL | XSHUT_FR | XSHUT_RL | XSHUT_RR | BOOT0 | USB_PRESENT | NC | NC | WHEEL_L_ENC_A | WHEEL_L_ENC_B | WHEEL_R_PWM | WHEEL_R_DIR | WHEEL_R_BRAKE | U0RXD | U0TXD | WHEEL_R_ENC_B | WHEEL_R_ENC_A | GND | GND
+U9,AP7361C-33E,SPINE,Regulator_Linear:AP7361C-33E,Package_TO_SOT_SMD:SOT-223-3_TabPin2,F,review,12,44.7,0,+5V_PELVIS | GND | +3V3_MCU
+SW1,BOOT,SERVICE,Switch:SW_Push,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,F,review,22.8,42.5,0,BOOT0 | GND
+R19,10k,SPINE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,23,46.45,0,+3V3_MCU | BOOT0
+SW2,RESET,SERVICE,Switch:SW_Push,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,F,review,28.7,42.5,0,EN | GND
+R20,10k,SPINE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,26,46.25,0,+3V3_MCU | EN
+C32,1u,SPINE,Device:C,Capacitor_SMD:C_0603_1608Metric,B,review,28.4,36.7,90,EN | GND
+C33,10u,SPINE,Device:C,Capacitor_SMD:C_0805_2012Metric,F,review,18.2,46,90,+3V3_MCU | GND
+C34,10u,SPINE,Device:C,Capacitor_SMD:C_0805_2012Metric,B,review,15,43,90,+5V_PELVIS | GND
+C35,10u,SPINE,Device:C,Capacitor_SMD:C_0805_2012Metric,B,review,10,41,0,+3V3_MCU | GND
+R21,22R,SERVICE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,27.9,37.85,90,USB_DM_SOC | USB_DM
+D5,PESD5V0U1BA,SERVICE,Device:D_TVS,Diode_SMD:D_SOD-323,F,review,76,27.9,0,USB_DM | GND
+R22,22R,SERVICE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,30,37.85,90,USB_DP_SOC | USB_DP
+D6,PESD5V0U1BA,SERVICE,Device:D_TVS,Diode_SMD:D_SOD-323,F,review,76,29.9,0,USB_DP | GND
+D7,BAT54H,SERVICE,Device:D_Schottky,Diode_SMD:D_SOD-123,F,review,74.5,34.45,0,USB_SENSE_D | +5V_USB_SENSE
+R23,22k,SERVICE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,71,34,90,USB_SENSE_D | USB_DET
+R24,100k,SERVICE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,69.4,34,90,USB_DET | GND
+Q5,2N7002,SERVICE,Transistor_FET:Q_NMOS_GSD,Package_TO_SOT_SMD:SOT-23,F,review,66.2,33,0,USB_DET | GND | USB_PRESENT
+R25,10k,SERVICE,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,66.9,36.1,0,+3V3_MCU | USB_PRESENT
+U10,LTC3891FE,DRIVE,ALICE_B:LTC3891FE,Package_SO:TSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.15x3.35mm,F,review,46.3,23.5,0,SOFT | GND | DRV5 | GND | GND | RUN | +11V6_SERVO_LEG | LSENSE | FB11 | ITH | NC | TG | SW11 | BOOST11 | BG | DRV5 | GND | GND | +12V_MOTOR | GND | GND
+Q3,SiRA80DP,DRIVE,Transistor_FET:Q_NMOS_SSSGD_AvalancheRated,Package_SO:PowerPAK_SO-8_Single,F,review,54.56,12.55,90,SW11 | SW11 | SW11 | TG | +12V_MOTOR
+Q4,SiRA80DP,DRIVE,Transistor_FET:Q_NMOS_SSSGD_AvalancheRated,Package_SO:PowerPAK_SO-8_Single,F,review,54.56,19.95,90,GND | GND | GND | BG | SW11
+L2,XAL1060-152ME,DRIVE,Device:L,Inductor_SMD:L_Coilcraft_XAL1060-XXX,F,review,63.1,16.6,0,SW11 | LSENSE
+R26,1m5 1W,DRIVE,Device:R,Resistor_SMD:R_2512_6332Metric,F,review,65.2,25.1,0,LSENSE | +11V6_SERVO_LEG
+R27,135k 0.1%,LOOP,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,38.9,25,0,+11V6_SERVO_LEG | FB11
+R28,10k 0.1%,LOOP,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,38.9,27,0,FB11 | GND
+R29,22k,LOOP,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,43.1,28.3,0,ITH | COMP
+C36,3n3,LOOP,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,43.1,30.2,0,COMP | GND
+C37,100p,LOOP,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,46.4,28.4,0,ITH | GND
+C38,100n,LOOP,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,40,20.5,0,SOFT | GND
+R30,100k,LOOP,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,37,21.5,90,+12V_MOTOR | RUN
+R31,20k,LOOP,Device:R,Resistor_SMD:R_0603_1608Metric,F,review,40.2,22.6,0,RUN | GND
+C39,4u7,DRIVE,Device:C,Capacitor_SMD:C_0805_2012Metric,B,review,48.1,20,0,DRV5 | GND
+C40,100n,DRIVE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,51.4,27.9,0,BOOST11 | SW11
+D8,PMEG4010,DRIVE,Device:D_Schottky,Diode_SMD:D_SOD-123,F,review,55.6,25.8,0,BOOST11 | DRV5
+C41,1u 25V,DRIVE,Device:C,Capacitor_SMD:C_0603_1608Metric,F,review,46.5,18.3,0,+12V_MOTOR | GND
+C42,10u 25V,DRIVE,Device:C,Capacitor_SMD:C_1206_3216Metric,F,review,50.38,11.03,90,+12V_MOTOR | GND
+C43,10u 25V,DRIVE,Device:C,Capacitor_SMD:C_1206_3216Metric,B,review,56.4,15,0,+12V_MOTOR | GND
+C50,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,22.7,5,-90,+12V_MOTOR | GND
+C51,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,27.799999999999997,5,-90,+12V_MOTOR | GND
+C52,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,32.9,5,-90,+12V_MOTOR | GND
+C53,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,38.0,5,-90,+12V_MOTOR | GND
+C54,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,43.099999999999994,5,-90,+12V_MOTOR | GND
+C55,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,48.2,5,-90,+12V_MOTOR | GND
+C56,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,33.7,20,0,+12V_MOTOR | GND
+C57,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,24.3,14.8,0,+12V_MOTOR | GND
+C58,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,63.5,5,-90,+12V_MOTOR | GND
+C59,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,34.6,14.6,0,+12V_MOTOR | GND
+C60,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,64,12.4,180,+11V6_SERVO_LEG | GND
+C61,100u 25V,BANK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,65.4,17.5,180,+11V6_SERVO_LEG | GND
+C62,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,65.4,22.6,180,+11V6_SERVO_LEG | GND
+C63,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,65.4,27.7,180,+11V6_SERVO_LEG | GND
+C64,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,65.4,32.8,180,+11V6_SERVO_LEG | GND
+C65,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,56.1,26.7,180,+11V6_SERVO_LEG | GND
+C66,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,56.1,31.8,180,+11V6_SERVO_LEG | GND
+C67,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,23.5,46.5,90,+5V_PELVIS | GND
+C68,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,28.55,46.5,90,+5V_PELVIS | GND
+C69,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,33.6,46.5,90,+5V_PELVIS | GND
+C70,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,38.65,46.5,90,+5V_PELVIS | GND
+C71,100u 25V,BULK,Device:C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,B,review,43.7,46.5,90,+5V_PELVIS | GND
+J16,7466303 GND,CAN,Connector_Generic:Conn_01x01,Mounting_Wuerth:Mounting_Wuerth_WP-SMRA-M3_L7mm_7466303_Horizontal,F,review,48.5,42,-90,GND
+J17,CAN trunk,CAN,Connector_Generic:Conn_01x02,Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,F,review,52,52.3,0,CAN_H | CAN_L

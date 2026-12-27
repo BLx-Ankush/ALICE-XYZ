@@ -1,0 +1,27 @@
+ALICE Board1 / stand_split / behavioral load line, switched dump
+.option method=gear maxord=1 reltol=1e-5 abstol=1e-9 vntol=1e-6 itl4=100
+Bpack 0 m I=(10.2-v(m))/0.05571336023768975
+Rservo m s 0.015992656837162576
+Rhub m wheel 0.019297310878119794
+Iwheel wheel 0 PWL(0 0 0.001 0 0.00101 7.0 0.10101 7.0 0.10102000000000001 0)
+Iservo s 0 PWL(0 0 0.001 0 0.00101 7.0 0.10101 7.0 0.10102000000000001 0)
+Rbulk m c1 .030
+C1 c1 0 1000u
+Rleg s c2 .040
+C2 c2 0 680u
+Btvs m 0 I=max(v(m)-16.7,0)/.125
+Bcmp sense 0 V=2.5*(1+tanh((v(m)+.051*v(g)-15.3775)/.012))
+Bdriver 0 g I=(v(sense)-v(g))/(100+280*v(sense))
+Cg g 0 10n
+Bdump m 0 I=1*v(m)/2.028770758124991*.5*(1+tanh((v(g)-2.35)/.32))
+Bdiode iso 0 V=max(v(m)-.4,0)
+Breg 0 logic I=max(0,min(2,(min(5,v(iso)-.65)-v(logic))/.05))
+Binput m 0 I=v(logic)*max(0,min(2,(min(5,v(iso)-.65)-v(logic))/.05))/.90/max(1,v(iso))
+Rfeedback logic 0 100meg
+Ilogic logic 0 DC .4
+Rhold logic cap .060
+Chold cap 0 470u
+Cout logic 0 44u
+.nodeset v(m)=10.2 v(s)=10.2 v(g)=0 v(logic)=4.98
+.tran 5e-06 0.10300000000000001 0 5e-06
+.end

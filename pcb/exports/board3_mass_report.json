@@ -1,0 +1,92 @@
+{
+  "hub": {
+    "step_sha256": "16f79195a9b1dd943bbbc91953572adb2f5544ce8dd381787b5a3b69a380ffe9",
+    "g": {
+      "laminate": 2.046339270250848,
+      "full_copper": 0.7375872,
+      "mask_solder_plating": 0.5292,
+      "header": 1.2287130548000023,
+      "passive_or_IC": 0.8071802397453739
+    },
+    "total_g": 5.349019764796224,
+    "substrate_mm3": 1049.404753974794,
+    "component_mm3": {
+      "header": 438.8260910000008,
+      "passive_or_IC": 134.5300399575623
+    },
+    "solid_volumes_mm3": [
+      137.398,
+      89.037,
+      62.637,
+      62.637,
+      50.238,
+      50.238,
+      37.839,
+      37.839,
+      21.859,
+      2.89,
+      1.992,
+      1.992,
+      1.992,
+      1.992,
+      1.992,
+      1.992,
+      1.992,
+      0.93,
+      0.93,
+      0.93,
+      0.93,
+      0.93,
+      0.537,
+      0.537,
+      0.537,
+      0.537
+    ]
+  },
+  "crown": {
+    "step_sha256": "e2e05a62e9576098733e78900ed6667a1f2984ea452194c19027671fd6cd1d37",
+    "g": {
+      "laminate": 0.31941,
+      "full_copper": 0.112896,
+      "mask_solder_plating": 0.081,
+      "header": 0.1406664000000003,
+      "passive_or_IC": 0.0628054959217128
+    },
+    "total_g": 0.7167778959217131,
+    "substrate_mm3": 163.8,
+    "component_mm3": {
+      "header": 50.238000000000106,
+      "passive_or_IC": 10.4675826536188
+    },
+    "solid_volumes_mm3": [
+      50.238,
+      9.0,
+      0.93,
+      0.537
+    ]
+  },
+  "accessories_g": {
+    "bond_0": 0.009022104322395851,
+    "M2_0": 0.028849847267067793,
+    "bond_1": 0.009022104322395851,
+    "M2_1": 0.028849847267067793,
+    "bond_2": 0.009022104322395851,
+    "M2_2": 0.028849847267067793,
+    "bond_3": 0.009022104322395851,
+    "M2_3": 0.028849847267067793,
+    "removable_carrier": 3.2648622150604427,
+    "touch_bond": 0.023760000000000902,
+    "touch_spring_15mm": 0.10131636307827083,
+    "camera_flex_anchor": 0.062450745596189544,
+    "camera_flex_stack": 0.022457600000000317
+  },
+  "estimated_hub_pass": true,
+  "steel_screw_alternative_installed_g": 10.369476630994027,
+  "hub_plus_crown_g": 6.065797660717937,
+  "installed_estimate_g": 9.692132390810697,
+  "assumptions": [
+    "10 g budget applies to populated hub. This is a volume estimate, pending weighing.",
+    "Laminate 1.95 g/cm3. Full 35 um copper coverage per face, 0.45 mg/mm2 for finish and solder. Header solids 2.8 g/cm3 effective. Other packages 6 g/cm3 including polymer capacitor.",
+    "PA carrier, adhesive, strain relief and short flex coupon 1.1 g/cm3. Nylon M2 envelope 1.15, spring envelope 8.6. Excludes external plugs, wire runs, camera modules, displays, IMU and actuators."
+  ]
+}
