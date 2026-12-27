@@ -4,8 +4,21 @@
   "errors": 0,
   "platformio_core": "D:\\.platformio",
   "sha256": {
-    "firmware.bin": "b94d1217c85e532bb4bbc9c65c7490d7f47e2073cb5c2e632df4f26e97ac503a",
-    "firmware.elf": "d5e1fce8162f2452ed11f19afb3cc2d82bada88dcf48c7a85712f6da212c7d8e"
+    "firmware.bin": "8fde4fdda916c62c4c735bf91e6afad83249cf42d4ef870b37415889b4961d0d",
+    "firmware.elf": "8af06db09f91c0c9f0115563896ce7387efcd9e067318607c53b8bab229196de"
+  },
+  "sources": {
+    "firmware/pelvis_spine_fw/platformio.ini": "8be60807430380e2a234d3f1443b9d8e624a54acb2f07d8cd4607e20df98cd23",
+    "firmware/pelvis_spine_fw/src/main.cpp": "1a4952235060b58deb46c123523c83f553a84e6eb9fcb59fca864591c105b012",
+    "firmware/shared_protocol/allocation_audit.h": "e5e9716604cd5342dc3f7123813496a29ac24df3134914605aa49f935c5bfd78",
+    "firmware/shared_protocol/cliff.h": "03dc7c7414ef459016c94eb8c098bc8c1a590b460d7dc56ac8a170240b8367af",
+    "firmware/shared_protocol/io.h": "44fc53ef011bbbacab122562b89f4e0622d9a43afca15fadf4c7865aa5dd3654",
+    "firmware/shared_protocol/locomotion_policy_runner.h": "2ddc34065e0e13b68f137a2f2fb7f2cf0f00b00cab1189ef23f2c8bf43c40a1a",
+    "firmware/shared_protocol/policy_weights_loco.h": "fe209f800f730f53913a7493523669e74a6e8dc262f96aaaf025d390ebe28d46",
+    "firmware/shared_protocol/protocol.h": "9cffe19271a466e10b97216629a2ff849f179f5a0222e74d678d8464ed045057",
+    "firmware/shared_protocol/reflex.h": "655c2e98ab336d40a17ceb415e88b30ea05b5498e3b65508c1da7f6fa25fb483",
+    "firmware/shared_protocol/stewart_ik.h": "d69583e876b2dd9b68cf9351631d4a0a0f19015e88e0a0d7e03fd9caa6faeb6e",
+    "firmware/shared_protocol/upper_policy_runner.h": "3ac772aa9ce89bdbe6e65e757303a912c36d2b87862f78cb9110838a2d89da6b"
   },
   "pass": true
 }

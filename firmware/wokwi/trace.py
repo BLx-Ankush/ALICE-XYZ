@@ -81,8 +81,37 @@ def analyze(path,role):
                 edge=rise(c[brake],start) if start and prev==0 else None
                 elapsed.append(round(edge-start,3) if edge else None)
             result[label+'_to_brakes_us']=elapsed
-        result['kickstand_requested']=any(p[4:7]==[131,42,2] and p[19]==5 and (p[20]+256*p[21])<960 for t,p in msgs if len(p)==23)
-        result['torque_disabled']=any(p[2:7]==[254,4,3,40,0] for t,p in msgs)
+        left,right=([t for t,_ in c[i] if t>0] for i in (6,7))
+        start=rise(c[0])
+        if not start or min(len(left),len(right))<50:raise ValueError('missing staggered frame trace')
+        # The scene must persist for an entire integration after its onset.
+        ready=next(t for t in left if t>=start+16700-.01)
+        delay=round(ready-start,3)
+        result['optics']=dict(frame_us=round(left[1]-left[0],3),phase_us=round(right[0]-left[0],3),
+            max_clock_error_us=round(max(abs(t-left[0]-16700*i-8350*j)
+                for j,stream in enumerate([left,right]) for i,t in enumerate(stream)),4),
+            full_drop_frame_us=delay,frames=[len(left),len(right)])
+        if None in result['cliff_to_brakes_us']: raise ValueError('brake transition missing')
+        result['frame_to_brakes_us']=[round(t-delay,3) for t in result['cliff_to_brakes_us']]
+        # Piecewise exact point-mass test driven by the later physical GPIO edge.
+        # No deceleration until BOTH brake lines are held for a further 5 ms.
+        v=.35
+        a=.30*9.81
+        lag=max(result['cliff_to_brakes_us'])+5000
+        stop=lag+1e6*v/a
+        clearance=80-v*lag*.001-1000*v*v/(2*a)
+        held=all(b for i in (1,2) for t,b in c[i] if start+lag-5000<t<=start+stop)
+        result['cliff_stop']=dict(model='VCD brake pins + constant friction, flat ground',
+             speed_m_s=v,mu_min=.30,lookahead_mm=80,brake_lag_us=5000,pipeline_us=lag,
+             stop_us=round(stop,3),residual_m_s=round(max(0,v-a*(stop-lag)*1e-6),12) if held else None,
+             wheel_margin_mm=round(clearance,4),brakes_held=held)
+        park=next((t for t,p in msgs if t>=3.4e6 and len(p)==23 and p[4:7]==[131,42,2]
+                   and p[19]==5 and p[20]+256*p[21]<960),None)
+        off=next((t for t,p in msgs if park and t>park and p[2:7]==[254,4,3,40,0]),None)
+        result['kickstand_requested']=park is not None
+        result['park_to_torque_off_us']=round(off-park,3) if off else None
+        result['torque_disabled']=bool(off and 245000<=off-park<=260000 and
+            not any(t>off and p[4:7]==[131,42,2] for t,p in msgs))
     else:
         start=rise(c[1])
         result['fold_packets']=sum(1 for t,p in msgs if len(p)==56 and p[4:7]==[131,42,2]

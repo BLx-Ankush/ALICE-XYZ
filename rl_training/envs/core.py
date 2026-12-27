@@ -4,7 +4,8 @@ import gymnasium as gym
 import mujoco as mj
 import numpy as np
 
-from .plant import Actuators, RAY_MASK, WHEELS, arena
+from .plant import Actuators, WHEELS, arena
+from .optical import CliffObserver
 
 
 def rpy(mat):
@@ -15,6 +16,7 @@ def rpy(mat):
 class AliceBase(gym.Env):
     metadata = {"render_modes": []}
     payload = False
+    overspeed = False
     hz = 50
 
     def __init__(self, actions, terrain, *, randomize=True, duration=6.):
@@ -32,26 +34,15 @@ class AliceBase(gym.Env):
         self.head = self.model.body('head_plate').id
         self.action_space = gym.spaces.Box(-1., 1., shape=(actions,), dtype=np.float32)
         self.observation_space = gym.spaces.Box(-1e5, 1e5, shape=(12,), dtype=np.float32)
-        self.nominal = .195 + self.offsets[:, 2]
-        self.ray_hit = np.empty(1, np.int32)
+        self.cliff = CliffObserver()
         self.command = np.zeros(23)
-
-    def ranges(self):
-        d = self.data
-        rotation = d.xmat[self.pelvis].reshape(3, 3)
-        positions = d.xpos[self.pelvis] + self.offsets@rotation.T
-        ray = -rotation[:, 2].copy()
-        hits = np.array([mj.mj_ray(self.model, d, p, ray, RAY_MASK, True, -1,
-                                   self.ray_hit) for p in positions])
-        # Report drop from the flat-floor reference at these four distinct mounts.
-        return np.where(hits < 0., 1., hits - self.nominal)
 
     def sample(self):
         d = self.data
         self.base = rpy(d.xmat[self.pelvis])
         self.imu = self.base + self.np_random.normal(0, self.noise*.001, 3)
         self.gyro = d.qvel[3:6] + self.np_random.normal(0, self.noise*.005, 3)
-        self.drop = self.ranges() + self.np_random.normal(0, self.noise*.0008, 4)
+        self.drop = self.cliff.sample(self)
         self.vx = float(d.qvel[:3] @ d.xmat[self.pelvis].reshape(3, 3)[:, 0])
         self.axle = d.xpos[self.wheels].mean(axis=0)
         self.com = d.subtree_com[self.pelvis].copy()
@@ -87,6 +78,7 @@ class AliceBase(gym.Env):
         self.reset_task(options)
         mj.mj_forward(m, d)
         self.drive.reset(self.command, bus, scale)
+        self.cliff.reset()
         self.sample()
         return self.observe(), self.info()
 
@@ -98,15 +90,25 @@ class AliceBase(gym.Env):
     def tick(self):
         d = self.data
         self.update_servo()
-        if self.drop.max() > .035 or abs(self.imu[:2]).max() > .60:
+        if (self.drop.max() > .035 or abs(self.imu[:2]).max() > .60
+                or self.cliff.imu_trip or self.overspeed):
             if not self.brake:
                 self.brake_tick = self.ticks
             self.brake = True
+        hard_brake = self.brake
         if self.brake:
             # Local brake has priority over both delayed and incoming actions.
             self.command[WHEELS] = 0.
-            self.command[[0, 3]] = -.09 if self.drop[:2].max() > .035 else .09
-        self.applied = self.drive.apply(d, self.command, self.brake)
+            if self.ticks == self.brake_tick:
+                self.hold_pose = self.drive.queue[(self.drive.cursor-1) % 11, :6].copy()
+                self.hold_pose[WHEELS] = 0.
+            self.command[:6] = self.hold_pose
+            if self.ticks > self.brake_tick and abs(self.imu[:2]).max() < .60:
+                # A locked axle tips an inverted pendulum. After the immediate
+                # veto, only the local zero-speed balance controller has authority.
+                hard_brake = False
+                self.command[WHEELS] = np.clip(27*self.com_error+.56*self.gyro[1]+3.2*self.vx, -1., 1.)
+        self.applied = self.drive.apply(d, self.command, hard_brake)
         mj.mj_step(self.model, d)
         self.ticks += 1
         # mj_step leaves transforms at the start of the interval. Refresh before ray tests.
@@ -122,6 +124,7 @@ class AliceBase(gym.Env):
     def info(self):
         return dict(ticks=self.ticks, sim_s=self.ticks*.002, brake=self.brake,
                     brake_tick=self.brake_tick, drop_mm=self.drop*1000,
+                    tof_frame_us=self.cliff.completed.copy(), imu_trip=bool(self.cliff.imu_trip),
                     amps=self.drive.amps.copy(), regen_W=float(self.drive.regen_W),
                     com_error_m=self.com_error, loaded_voltage_V=self.drive.bus)
 

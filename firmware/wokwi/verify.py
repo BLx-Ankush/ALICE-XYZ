@@ -64,7 +64,7 @@ def evaluate(name,code,hashes):
     serial=re.sub(r'\n+\[ALICE [^\n]*\n+', '',log)
     expected=re.findall(r"wait-serial: '(.+)'",(pwd/'scenario.yaml').read_text())
     times=re.findall(('CLIFF BRAKE' if name=='pelvis' else 'MIC TURN')+r'\s+us=(\d+)',serial)
-    timing=bool(times and max(map(int,times)) < (10000 if name=='pelvis' else 50000))
+    timing=bool(times and max(map(int,times)) < (40000 if name=='pelvis' else 50000))
     passed=code==0 and all(key in serial for key in expected) and timing
     trace={}
     if vcd.exists():
@@ -75,8 +75,16 @@ def evaluate(name,code,hashes):
         except ValueError as exc:
             trace={'error':str(exc)}
     if name=='pelvis':
+        margin=re.search(r'MARGIN_X2=(\d+)',serial)
+        chip_margin=int(margin[1])/2 if margin else None
         proof=(trace.get('ping_ids')==list(range(1,6))
-               and all(v is not None and 0<v<10000 for k in ['cliff','pickup'] for v in trace[k+'_to_brakes_us'])
+               and margin and abs(int(margin[1])/2-trace['cliff_stop']['wheel_margin_mm'])<.7
+               and 'APPROACH_MM_S=350' in serial
+               and trace['optics']['max_clock_error_us']<1
+               and 16700<=trace['optics']['full_drop_frame_us']<=33400
+               and all(v is not None and 0<v<=4000 for k in ['frame','pickup'] for v in trace[k+'_to_brakes_us'])
+               and trace['cliff_stop']['pipeline_us']<=45000 and trace['cliff_stop']['brakes_held']
+               and trace['cliff_stop']['residual_m_s']<=1e-10 and trace['cliff_stop']['wheel_margin_mm']>0
                and trace['kickstand_requested'] and trace['torque_disabled'])
     else:
         proof=(trace.get('ping_ids')==list(range(11,27))
@@ -87,6 +95,8 @@ def evaluate(name,code,hashes):
     passed=bool(passed and proof)
     report=dict(cli_exit=code,serial_markers=expected,latency_us=list(map(int,times)),virtual_pass=passed,
         vcd_saved=vcd.is_file(),logic_analyzer=trace,sha256=hashes,serial_sha256=digest(pwd/'serial.log'))
+    if name=='pelvis':report['chip_stop']=dict(margin_mm=chip_margin,zero_speed='ZERO SPEED BEFORE EDGE' in serial,
+        method='2 kHz Wokwi integrator, both brake GPIOs, margin quantized in 0.5 mm steps')
     stats=re.search(r'TICKS=(\d+) ELAPSED_US=(\d+) MAX_US=(\d+)(?: MISSED=(\d+))?',serial)
     if stats:
         report.update(ticks=int(stats[1]),elapsed_us=int(stats[2]),max_interval_us=int(stats[3]),

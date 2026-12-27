@@ -8,6 +8,6 @@
     "FR",
     "RL",
     "RR",
-    "DROP"
+    "DROP", "LEFT", "RIGHT","BL","BR"
   ]
 }

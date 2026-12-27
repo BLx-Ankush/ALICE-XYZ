@@ -22,7 +22,9 @@ from stable_baselines3.common.env_checker import check_env
 
 from . import AliceLocomotionBalanceEnv as Loco, AliceWholeBodyArmGraspEnv as Arm
 from . import AliceStewartGazeStabilizerEnv as Gaze
-from .plant import ROOT, SOURCE, WHEELS, JAWS
+from .plant import ROOT, SOURCE, WHEELS, JAWS, PIT_EDGE
+from .optical import (MU, FRAME_US, PHASE_US, TICK_US, PIPELINE, LOOKAHEAD,
+                      SPEED, SHORT_RANGE_SPEED, safe_speed)
 from .tasks import stewart_command
 from .baselines import balance, level, lift
 
@@ -32,7 +34,7 @@ REPORT = {'python': platform.python_version(), 'mujoco': mj.__version__,
           'model_sha256': sha256(SOURCE.read_bytes()).hexdigest(),
           'physics_hz': 500, 'limitations': [
               'Simulated virtual plant. Sensor acquisition latency, electrical transients and physical motor constants require measurement.',
-              'The pit timing assumes ideal 500 Hz ranges. The jaw pads and two-handle load are contact proxies.',
+              'Pit test uses persistent 4/16 zone drops, simulated optics, IMU and active CoM balance recovery. Jaw pads and load are contact proxies.',
               'No trained policy or hardware qualification. The neutral Stewart pose is sensitive to load.']}
 
 
@@ -113,26 +115,95 @@ class Gate3(unittest.TestCase):
         REPORT['actuation'] = dict(wheel_fifo_ms=5, servo_fifo_ms=20, rail_limits_A=plant.rail_limits.tolist(),
             hip_stall_Nm=float(full[0]), sample_regen_W=watts, battery_full_regen_W=0., jaw_cap_N=10.)
 
+    def test_acquisition(self):
+        env = Loco(randomize=False)
+        env.reset(options={'speed': 3.})
+        c = env.cliff
+        self.assertEqual(c.rays.shape, (4, 16, 3))
+        self.assertFalse(c.completed.any())
+        for tick in range(1, 60):
+            env.tick()
+            for i, t in enumerate(c.completed):
+                phase = PHASE_US*(i % 2)
+                frames = (tick*TICK_US-phase)//FRAME_US
+                self.assertEqual(t, phase+frames*FRAME_US if frames > 0 else 0)
+            self.assertLessEqual(abs(env.speed), SPEED)
+        self.assertEqual(env.speed, SPEED)
+        self.assertTrue(c.inertial([0., 0., 9.81], .40, 7.))
+        c.reset()
+        for _ in range(4):
+            falling = c.inertial([0., 0., 0.], 0., 0.)
+        self.assertTrue(falling)
+        self.assertTrue(np.isclose(safe_speed(0.)**2/(2*MU*9.81)+PIPELINE*safe_speed(0.), LOOKAHEAD))
+        self.assertEqual(safe_speed(2.), 0.)
+        env.reset(options={'vx': .8})
+        env.tick()
+        self.assertTrue(env.brake)
+        REPORT['acquisition'] = dict(frame_us=FRAME_US, phase_us=PHASE_US,
+            imu_us=TICK_US, zones=16, quorum=4, nominal_lookahead_mm=LOOKAHEAD*1000,
+            budget_ms=PIPELINE*1000, friction=MU, command_cap_m_s=SPEED, fallback_cap_m_s=SHORT_RANGE_SPEED,
+            steady_bound_m_s=safe_speed(0.), overspeed_veto=True, pitch_and_drop_veto=True)
+
     def test_ledge(self):
         trials = REPORT['pit'] = {}
-        for label, sign, x in [('front', 1., .122), ('rear', -1., -.113)]:
-            env = Loco(terrain='pit', randomize=False)
-            env.reset(options={'x': x, 'vx': .35*sign})
-            self.assertLess(env.drop.max(), .001)
-            env.command[WHEELS] = sign
-            env.tick()
-            depth = float(env.drop.max()*1000)
-            self.assertTrue(179 < depth < 181)
-            env.tick()
+        for limited, (label, sign) in product((False, True), [('front', 1.), ('rear', -1.)]):
+            cap = SHORT_RANGE_SPEED if limited else SPEED
+            if limited:
+                label += '_80mm'
+            env = Loco(terrain='pit', randomize=False, duration=10.)
+            env.model.geom_friction[:, 0] = MU
+            env.reset(options={'speed': 2*SPEED*sign, 'limited_view': limited,
+                               'x': .90*sign if limited else 0.})
+            first = None
+            positions, speeds = [], []
+            for i in range(5000):
+                if i % 5 in (0, 2):
+                    env.set_target(balance(env.observe(), (2*i+1)//5))
+                if first is None and env.cliff.raw.max() > .035:
+                    first = i
+                    sighting = env.axle[0]*sign
+                    approach = env.vx*sign
+                    self.assertGreater(approach, .85*cap)
+                    self.assertEqual(env.speed, sign*cap)
+                    self.assertLessEqual(approach, safe_speed(approach))
+                    if limited:
+                        self.assertTrue(LOOKAHEAD-.001 <= PIT_EDGE-sighting <= LOOKAHEAD)
+                    else:
+                        self.assertGreater(PIT_EDGE-sighting, LOOKAHEAD)
+                previous = env.data.xpos[env.wheels, 0].copy()
+                env.tick()
+                wheels = env.data.xpos[env.wheels, 0]
+                positions.append(wheels*sign)
+                speeds.append([env.vx, *((wheels-previous)/.002),
+                               *(env.data.qvel[env.drive.v[WHEELS]]*.055)])
+                self.assertLess(abs(env.base[:2]).max(), .6)
+                self.assertGreater(env.data.qpos[2], .1)
+                if i == env.brake_tick:
+                    self.assertIsNotNone(first)
+                    torque = env.data.ctrl[WHEELS].copy()
+                    self.assertTrue((torque*sign < 0.).all())
+                    delay = (i-first)*TICK_US
+                    self.assertGreaterEqual(delay, FRAME_US)
+                    self.assertLessEqual(delay+TICK_US, PIPELINE*1e6)
+                    depth = float(env.drop.max()*1000)
+                    self.assertTrue(165 < depth < 185)
+                if env.brake and i-env.brake_tick == 1900:
+                    break
             self.assertTrue(env.brake)
-            self.assertTrue((env.data.ctrl[WHEELS]*sign < 0).all())
-            self.assertLess(env.ticks*2, 10)
-            self.assertGreater(.22-abs(env.axle[0]), .055)
-            self.assertEqual(env.brake_tick, 1)
-            trials[label] = dict(drop_mm=depth, time_to_first_ray_upper_bound_ms=2,
-                time_to_braking_torque_upper_bound_ms=env.ticks*2,
-                wheel_torque_Nm=env.data.ctrl[WHEELS].tolist(),
-                axle_margin_mm=1000*(.22-abs(env.axle[0])))
+            margin = PIT_EDGE-np.max(positions)
+            self.assertGreater(margin, 0.)
+            residual = np.abs(speeds[-250:]).max()
+            drift = np.ptp(positions[-250:], axis=0).max()
+            self.assertLess(residual, .0001)
+            self.assertLess(drift, .00005)
+            trials[label] = dict(drop_mm=depth, raw_tick=first, brake_tick=env.brake_tick,
+                command_cap_m_s=cap, masked_until_80mm=limited,
+                approach_m_s=approach, time_to_braking_torque_upper_bound_ms=(delay+TICK_US)/1000,
+                wheel_torque_Nm=torque.tolist(), sighting_margin_mm=1000*(PIT_EDGE-sighting),
+                peak_forward_excursion_mm=1000*(np.max(positions)-sighting),
+                axle_margin_mm=1000*margin, final_speed_m_s=env.vx,
+                peak_recovery_body_speed_m_s=float(np.max(np.abs(np.asarray(speeds)[env.brake_tick:,0]))),
+                settled_window_ms=500, settled_max_abs_speed_m_s=residual, settled_drift_mm=1000*drift)
 
     def test_traversal(self):
         result = REPORT['balance'] = {}

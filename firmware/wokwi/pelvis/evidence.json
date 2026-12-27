@@ -1,20 +1,22 @@
 {
   "cli_exit": 0,
   "serial_markers": [
+    "APPROACH_MM_S=350",
     "BOOT PELVIS OK",
     "CLIFF BRAKE",
+    "ZERO SPEED BEFORE EDGE",
     "PICKUP BRAKE",
     "HUNGRY LIFT=0",
     "PARK DEPLOY",
     "PELVIS PASS"
   ],
   "latency_us": [
-    2063
+    35979
   ],
   "virtual_pass": true,
   "vcd_saved": true,
   "logic_analyzer": {
-    "decoded_valid_commands": 1862,
+    "decoded_valid_commands": 1865,
     "ping_ids": [
       1,
       2,
@@ -23,40 +25,72 @@
       5
     ],
     "cliff_to_brakes_us": [
-      2037.367,
-      2058.092
+      35986.884,
+      35989.409
     ],
     "pickup_to_brakes_us": [
-      125.387,
-      131.733
+      212.875,
+      215.354
     ],
+    "optics": {
+      "frame_us": 16700.0,
+      "phase_us": 8350.0,
+      "max_clock_error_us": 0.0,
+      "full_drop_frame_us": 33350.0,
+      "frames": [
+        222,
+        222
+      ]
+    },
+    "frame_to_brakes_us": [
+      2636.884,
+      2639.409
+    ],
+    "cliff_stop": {
+      "model": "VCD brake pins + constant friction, flat ground",
+      "speed_m_s": 0.35,
+      "mu_min": 0.3,
+      "lookahead_mm": 80,
+      "brake_lag_us": 5000,
+      "pipeline_us": 40989.409,
+      "stop_us": 159915.675,
+      "residual_m_s": 0,
+      "wheel_margin_mm": 44.8416,
+      "brakes_held": true
+    },
     "kickstand_requested": true,
+    "park_to_torque_off_us": 254091.808,
     "torque_disabled": true,
-    "sha256": "519ea62aec07f23849297cf1552cdcfab5e291bb93e820ff23dcd7e485283ff8"
+    "sha256": "cd4ccf456bf486d01e916c5160f8961139aa4253196409c7d98af196c665e5ab"
   },
   "sha256": {
-    ".cache/platformio/build/pelvis_wokwi/firmware.bin": "b94d1217c85e532bb4bbc9c65c7490d7f47e2073cb5c2e632df4f26e97ac503a",
-    ".cache/platformio/build/pelvis_wokwi/firmware.elf": "d5e1fce8162f2452ed11f19afb3cc2d82bada88dcf48c7a85712f6da212c7d8e",
-    "firmware/wokwi/pelvis/diagram.json": "86a4f218816ad051cb6a6faf9104605793061b257aa84b1271bc76e551fb71d7",
+    ".cache/platformio/build/pelvis_wokwi/firmware.bin": "8fde4fdda916c62c4c735bf91e6afad83249cf42d4ef870b37415889b4961d0d",
+    ".cache/platformio/build/pelvis_wokwi/firmware.elf": "8af06db09f91c0c9f0115563896ce7387efcd9e067318607c53b8bab229196de",
+    "firmware/wokwi/pelvis/diagram.json": "45fb868ce8f95460084e1fadf0626f912df171ca0a429544e43ec99f7777eeaa",
     "firmware/wokwi/pelvis/wokwi.toml": "d443bd2bc56e2883d5270e2e2bdf05203eaee6670376519bfe36ec25326bd2db",
-    "firmware/wokwi/pelvis/scenario.yaml": "e5845057d97796402c0fd1bbc353e9ce662f1a9d3d5972c97de8c3109df78ac9",
+    "firmware/wokwi/pelvis/scenario.yaml": "daf27155ad8f5bc9e3dfd6f50ed6fd7486f031508e0a522ac33fd9f8c48be277",
     "firmware/wokwi/chips/ina226.chip.c": "e5e6e53329442f56a989ebd8d3b7bb0e85c50b2bccefbe7181c67ebd062392d1",
     "firmware/wokwi/chips/ina226.chip.json": "e63d19eaec0b8533e8b7953a0ec30064f9cd92d8ed140101dc83f6ac317f1f44",
     "firmware/wokwi/chips/ina226.chip.wasm": "4fc8075f64f912ac9a1dbc0609aa0484d093200f51575a67c80126e1ebbcbbdd",
     "firmware/wokwi/chips/sts_servo_bus.chip.c": "04c7b16528f78111324e67893b316fbf1e45591b02c3ed28e38b1d987dc7a9bd",
     "firmware/wokwi/chips/sts_servo_bus.chip.json": "879cab269fe75e195e5c8a896c995701474e7aaff7c349e8b61d32cd4d17a0c3",
     "firmware/wokwi/chips/sts_servo_bus.chip.wasm": "4711653ae1c1f7d19023eef246525d5b6e9ee767b15051c114a2d5167fa212fd",
-    "firmware/wokwi/chips/tof_cliff.chip.c": "4c801abc14919926d7dfe29d9a79a22b741ae6b41d8f417d50217a86a88649e2",
-    "firmware/wokwi/chips/tof_cliff.chip.json": "ba87120f5d255f44398f88e8a2bef72c9afe7f265230032e6b2d63d7ee13c1ac",
-    "firmware/wokwi/chips/tof_cliff.chip.wasm": "6df4f858db9c906cb3f15abbe9c0d73c9a6e5900db404fc1789ee33b093532e7",
+    "firmware/wokwi/chips/tof_cliff.chip.c": "5a203bf160dc065fa38c5d95b05d8a283982f34e830f81b869100dafffec3324",
+    "firmware/wokwi/chips/tof_cliff.chip.json": "5d7431bc8ae54bddf4e99eecf972a04fe3ad3665c023a7599f6cd1a5c0f52c49",
+    "firmware/wokwi/chips/tof_cliff.chip.wasm": "36be5e61e9d678798f1a83afe7d28fa8e7525b3e7c5f755704e74619a81addf7",
     "firmware/wokwi/chips/icm42688.chip.c": "6827f2ebbc263ea7ea08a47052870f66695ae959a9ae7bc6c8986da8321713d0",
     "firmware/wokwi/chips/icm42688.chip.json": "47307380c01769a41b5d66bf6f6a9f143bd63f8cca76c5f48c9f80a555bafd99",
     "firmware/wokwi/chips/icm42688.chip.wasm": "7d9ca4e0836ceb59d2f5b54ccc2ce49b93ce1c980d04e7e613b48cd0f51466aa"
   },
-  "serial_sha256": "dda8842fef554e9f3369df02dc5d5b88e45e338425666874117ed6760f0adddc",
-  "ticks": 1828,
-  "elapsed_us": 3656059,
-  "max_interval_us": 2079,
-  "frequency_hz": 499.9919,
+  "serial_sha256": "268b589074ff7ead164b0e6b68649595bc9131f0cb01aac6d3816e5c0227950c",
+  "chip_stop": {
+    "margin_mm": 45.0,
+    "zero_speed": true,
+    "method": "2 kHz Wokwi integrator, both brake GPIOs, margin quantized in 0.5 mm steps"
+  },
+  "ticks": 1831,
+  "elapsed_us": 3661977,
+  "max_interval_us": 2348,
+  "frequency_hz": 500.0031,
   "missed": 0
 }

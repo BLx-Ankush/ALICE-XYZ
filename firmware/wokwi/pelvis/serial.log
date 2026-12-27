@@ -22,12 +22,16 @@ STS 2=1
 STS 3=1
 STS 4=1
 STS 5=1
+APPROACH_MM_S=350
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "APPROACH_MM_S=350"
 BOOT PELVIS OK
 [ALICE pelvis safety and reflex fixtures] Expected text matched: "BOOT PELVIS OK"
-SAMPLE_TO_BRAKE=1381
+SAMPLE_TO_BRAKE=950
 CLIFF BRAKE
 [ALICE pelvis safety and reflex fixtures] Expected text matched: "CLIFF BRAKE"
- us=2063
+ us=35979
+MARGIN_X2=90 ZERO SPEED BEFORE EDGE
+[ALICE pelvis safety and reflex fixtures] Expected text matched: "ZERO SPEED BEFORE EDGE"
 PICKUP BRAKE
 [ALICE pelvis safety and reflex fixtures] Expected text matched: "PICKUP BRAKE"
 HUNGRY LIFT=0
@@ -35,7 +39,7 @@ HUNGRY LIFT=0
 PARK DEPLOY
 [ALICE pelvis safety and reflex fixtures] Expected text matched: "PARK DEPLOY"
 ALLOCATIONS=0
-TICKS=1828 ELAPSED_US=3656059 MAX_US=2079 MISSED=0
+TICKS=1831 ELAPSED_US=3661977 MAX_US=2348 MISSED=0
 PELVIS PASS
 [ALICE pelvis safety and reflex fixtures] Expected text matched: "PELVIS PASS"
 [ALICE pelvis safety and reflex fixtures] delay 50ms

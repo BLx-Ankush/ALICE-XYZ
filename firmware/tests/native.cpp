@@ -2,11 +2,21 @@
 #undef NDEBUG
 #endif
 #include "reflex.h"
+#include "cliff.h"
 #include <stdio.h>
 #include <assert.h>
 #include <stdlib.h>
 using namespace alice;
 int main(){
+ for(int k=-200;k<=200;k++){
+  float v=k*.01f,limit=speedLimit(v);
+  assert(limit>=0&&limit<=.35f&&limit*limit<=2*mu_g*fmaxf(0,lookahead-fabsf(v)*pipeline)+1e-6f);
+  assert(limit*pipeline+limit*limit/(2*mu_g)<lookahead);
+ }
+ assert(speedLimit(NAN)==0&&speedLimit(INFINITY)==0);
+ int zones[16];for(auto &z:zones)z=100;
+ for(int k=0;k<4;k++){assert(cliffRange(zones)==100);zones[k]=280;}
+ assert(cliffRange(zones)==280);zones[15]=0;assert(cliffRange(zones)==0);
  Input i;i.sensors=i.link=true;i.v=13;i.soc=80;
  i.vel=.2f;for(auto &x:i.mm)x=100;
  Safety a;a.step(i);assert(!a.brake&&a.allow_heavy_arm_lift);

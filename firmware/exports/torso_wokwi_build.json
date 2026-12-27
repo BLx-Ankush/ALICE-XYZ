@@ -7,5 +7,19 @@
     "firmware.bin": "30c76619b839161e976a38aa6ba446e1e3e91e47fb827e1efc8786a12060e9af",
     "firmware.elf": "0732a2d694fb5bdd1fa02316a6a6538b56e1e17d9c9314a9cc267eb9aab1189f"
   },
+  "sources": {
+    "firmware/torso_spine_fw/platformio.ini": "f88b52960d72ef569d99e09f29ef4f8a50a72b6fd50ee3858af9ec678e18d606",
+    "firmware/torso_spine_fw/src/main.cpp": "7a2e45e51a7fbb83b59ae7f59a41b79ccdd1fbec05d0d5ea2b8ac8c09a9674f7",
+    "firmware/torso_spine_fw/src/media.h": "613d19b2f1fd1dce340cd28bdfc0e9ac1ac8bbe1d654ea1fae95a0abe7b6cd12",
+    "firmware/shared_protocol/allocation_audit.h": "e5e9716604cd5342dc3f7123813496a29ac24df3134914605aa49f935c5bfd78",
+    "firmware/shared_protocol/cliff.h": "03dc7c7414ef459016c94eb8c098bc8c1a590b460d7dc56ac8a170240b8367af",
+    "firmware/shared_protocol/io.h": "44fc53ef011bbbacab122562b89f4e0622d9a43afca15fadf4c7865aa5dd3654",
+    "firmware/shared_protocol/locomotion_policy_runner.h": "2ddc34065e0e13b68f137a2f2fb7f2cf0f00b00cab1189ef23f2c8bf43c40a1a",
+    "firmware/shared_protocol/policy_weights_loco.h": "fe209f800f730f53913a7493523669e74a6e8dc262f96aaaf025d390ebe28d46",
+    "firmware/shared_protocol/protocol.h": "9cffe19271a466e10b97216629a2ff849f179f5a0222e74d678d8464ed045057",
+    "firmware/shared_protocol/reflex.h": "655c2e98ab336d40a17ceb415e88b30ea05b5498e3b65508c1da7f6fa25fb483",
+    "firmware/shared_protocol/stewart_ik.h": "d69583e876b2dd9b68cf9351631d4a0a0f19015e88e0a0d7e03fd9caa6faeb6e",
+    "firmware/shared_protocol/upper_policy_runner.h": "3ac772aa9ce89bdbe6e65e757303a912c36d2b87862f78cb9110838a2d89da6b"
+  },
   "pass": true
 }

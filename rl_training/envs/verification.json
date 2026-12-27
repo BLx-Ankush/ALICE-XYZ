@@ -7,7 +7,7 @@
   "physics_hz": 500,
   "limitations": [
     "Simulated virtual plant. Sensor acquisition latency, electrical transients and physical motor constants require measurement.",
-    "The pit timing assumes ideal 500 Hz ranges. The jaw pads and two-handle load are contact proxies.",
+    "Pit test uses persistent 4/16 zone drops, simulated optics, IMU and active CoM balance recovery. Jaw pads and load are contact proxies.",
     "No trained policy or hardware qualification. The neutral Stewart pose is sensitive to load."
   ],
   "integrity_start": {
@@ -19,6 +19,21 @@
       "verified": 257,
       "manifest_sha256": "8b93226f4c0fe66210cc80425c291e7195927883b7237d78650131a89ed51a6e"
     }
+  },
+  "acquisition": {
+    "frame_us": 16700,
+    "phase_us": 8350,
+    "imu_us": 2000,
+    "zones": 16,
+    "quorum": 4,
+    "nominal_lookahead_mm": 80.0,
+    "budget_ms": 45.0,
+    "friction": 0.3,
+    "command_cap_m_s": 0.35,
+    "fallback_cap_m_s": 0.15,
+    "steady_bound_m_s": 0.5664348228032171,
+    "overspeed_veto": true,
+    "pitch_and_drop_veto": true
   },
   "sb3": {
     "AliceLocomotionBalanceEnv": {
@@ -80,24 +95,88 @@
   },
   "pit": {
     "front": {
-      "drop_mm": 179.96227445048024,
-      "time_to_first_ray_upper_bound_ms": 2,
-      "time_to_braking_torque_upper_bound_ms": 4,
+      "drop_mm": 172.79118113989514,
+      "raw_tick": 1934,
+      "brake_tick": 1946,
+      "command_cap_m_s": 0.35,
+      "masked_until_80mm": false,
+      "approach_m_s": 0.3695006955857372,
+      "time_to_braking_torque_upper_bound_ms": 26.0,
       "wheel_torque_Nm": [
         -0.95,
         -0.95
       ],
-      "axle_margin_mm": 96.71863237745572
+      "sighting_margin_mm": 549.1179339286971,
+      "peak_forward_excursion_mm": 130.61427228454338,
+      "axle_margin_mm": 418.50366164415374,
+      "final_speed_m_s": -3.645963628601329e-08,
+      "peak_recovery_body_speed_m_s": 0.5001163609783408,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 9.139890351573644e-06,
+      "settled_drift_mm": 0.0012985715174274048
     },
     "rear": {
-      "drop_mm": 179.95976717123597,
-      "time_to_first_ray_upper_bound_ms": 2,
-      "time_to_braking_torque_upper_bound_ms": 4,
+      "drop_mm": 177.64359547298668,
+      "raw_tick": 1601,
+      "brake_tick": 1612,
+      "command_cap_m_s": 0.35,
+      "masked_until_80mm": false,
+      "approach_m_s": 0.37500008897969184,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
       "wheel_torque_Nm": [
         0.95,
         0.95
       ],
-      "axle_margin_mm": 105.72631771583174
+      "sighting_margin_mm": 471.3317543709661,
+      "peak_forward_excursion_mm": 130.66417201514645,
+      "axle_margin_mm": 340.6675823558196,
+      "final_speed_m_s": -5.687817913057384e-07,
+      "peak_recovery_body_speed_m_s": 0.5059459149741005,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 9.217155779433884e-06,
+      "settled_drift_mm": 0.0012919705230096667
+    },
+    "front_80mm": {
+      "drop_mm": 172.77407287232884,
+      "raw_tick": 2678,
+      "brake_tick": 2689,
+      "command_cap_m_s": 0.15,
+      "masked_until_80mm": true,
+      "approach_m_s": 0.15644570333225755,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
+      "wheel_torque_Nm": [
+        -0.6551671638115897,
+        -0.655168557807166
+      ],
+      "sighting_margin_mm": 79.73680692710494,
+      "peak_forward_excursion_mm": 53.545963175896105,
+      "axle_margin_mm": 26.19084375120884,
+      "final_speed_m_s": 3.946315809130141e-07,
+      "peak_recovery_body_speed_m_s": 0.2137674748430812,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 3.856292249010893e-06,
+      "settled_drift_mm": 0.0005180286042349991
+    },
+    "rear_80mm": {
+      "drop_mm": 177.6506869140506,
+      "raw_tick": 1634,
+      "brake_tick": 1645,
+      "command_cap_m_s": 0.15,
+      "masked_until_80mm": true,
+      "approach_m_s": 0.16258647032319168,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
+      "wheel_torque_Nm": [
+        0.6808077088196787,
+        0.6808123895337415
+      ],
+      "sighting_margin_mm": 79.69808931160172,
+      "peak_forward_excursion_mm": 55.5172657509988,
+      "axle_margin_mm": 24.180823560602917,
+      "final_speed_m_s": 1.439120288089928e-07,
+      "peak_recovery_body_speed_m_s": 0.22145393752803827,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 3.94939468146592e-06,
+      "settled_drift_mm": 0.0005305064334493181
     }
   },
   "payload": {
@@ -125,40 +204,40 @@
   },
   "balance": {
     "flat": {
-      "distance_m": 1.017825542318901,
+      "distance_m": 1.015328941380428,
       "peak_axle_z_m": 0.05493196460690905,
       "simulated_s": 3.999999999999781,
-      "elapsed_s": 0.564914900023723,
-      "final_speed_m_s": 0.3587424480995818,
+      "elapsed_s": 0.6091633999894839,
+      "final_speed_m_s": 0.35874588926983464,
       "target_m_s": 0.34,
-      "final_mean_abs_roll_rad": 2.7542963357518603e-06
+      "final_mean_abs_roll_rad": 2.7694921249121763e-06
     },
     "slope": {
-      "distance_m": 1.029965859036156,
-      "peak_axle_z_m": 0.06304235738649175,
+      "distance_m": 1.0288222803463603,
+      "peak_axle_z_m": 0.06305487292559885,
       "simulated_s": 3.999999999999781,
-      "elapsed_s": 0.5481373000075109,
-      "final_speed_m_s": 0.3732878855895661,
+      "elapsed_s": 0.6523471999971662,
+      "final_speed_m_s": 0.3708098944597788,
       "target_m_s": 0.34,
-      "final_mean_abs_roll_rad": 0.02778563778847456
+      "final_mean_abs_roll_rad": 0.027680356465280057
     },
     "curb": {
-      "distance_m": 0.9093254356187817,
-      "peak_axle_z_m": 0.07358491216636852,
+      "distance_m": 0.9204971307130838,
+      "peak_axle_z_m": 0.07350491739612036,
       "simulated_s": 3.999999999999781,
-      "elapsed_s": 0.5960491999867372,
-      "final_speed_m_s": 0.3635040650867538,
+      "elapsed_s": 0.6499321000010241,
+      "final_speed_m_s": 0.37510235190671526,
       "target_m_s": 0.34,
-      "final_mean_abs_roll_rad": 0.034551448859274386
+      "final_mean_abs_roll_rad": 0.0346162473782897
     },
     "stair": {
-      "distance_m": 0.8598898458829813,
-      "peak_axle_z_m": 0.08494541808906748,
+      "distance_m": 0.8632766632673695,
+      "peak_axle_z_m": 0.08493639185624496,
       "simulated_s": 3.999999999999781,
-      "elapsed_s": 0.8978388000105042,
-      "final_speed_m_s": 0.3596411001012944,
+      "elapsed_s": 0.6303011999989394,
+      "final_speed_m_s": 0.36038975073357166,
       "target_m_s": 0.34,
-      "final_mean_abs_roll_rad": 0.0003597762771096313
+      "final_mean_abs_roll_rad": 7.475876121162628e-05
     }
   },
   "integrity_end": {
@@ -174,13 +253,15 @@
   "source_hashes": {
     "__init__.py": "ad3eae31849210244ddd24b64338a182b494bf878b636c45cd5b800c6e03d339",
     "baselines.py": "158d29bd4805b884cd66a0386cce5ded3b8be9ff2dcb54c1e497c75fce5d4126",
-    "core.py": "d5f893e203cb7ad598426fca52c5197c4f8d39c3424212da700a8a138543136f",
-    "plant.py": "eef73225c5ba83cf3ac457acf838c5d06d081d4f370a7d07951493f73c5b27f7",
+    "core.py": "e46efd1cfcd82823e0484b6f9792ed722831ccafb53c4e2d380d255f63828232",
+    "fold.py": "d11dd57806483132a22176b9860ec7d89944ee5ecad07ea2d68bb35d802e7c36",
+    "optical.py": "776219dd9ccd414f6d8b9a79e29905b7477290adca80ece26f4c631961cc9190",
+    "plant.py": "3ef21b128a93eaf23696bda10ee6ea24b520b64dcd369d24220fe51adffb171c",
     "policy_test.py": "9e7c195cbece4f980513dea76f6a4be7d23fe66db8894bdfd4463913b092ba05",
-    "tasks.py": "6104541db050dc244359c8f95ba01f135a8de38a6ce36556b796909eb6efa2a5",
-    "verify.py": "c3369d9762bb5084de93face363ba0c014f6f1857ce1f0410b98c352d653eaed"
+    "tasks.py": "f516bda6c37fcbf7d04abb527263c203a3e4d0373748a96264881f5b27ce0348",
+    "verify.py": "85ef223d720b3c28a5d2360a38ce01bf9672cf45bdc5bb7eb12aaf31516639b0"
   },
-  "tests": 6,
+  "tests": 7,
   "passed": true,
   "failures": []
 }

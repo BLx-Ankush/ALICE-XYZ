@@ -1,0 +1,45 @@
+{
+  "mode": "MODE_FOLD_TO_CARRY",
+  "solver": "4.2.0",
+  "source_sha256": "d11dd57806483132a22176b9860ec7d89944ee5ecad07ea2d68bb35d802e7c36",
+  "mjcf_sha256": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6",
+  "audit_sha256": "82d437e0baeb60a3b3de617a725f38e000311438664a5c4ae7be7aad1b0dff5d",
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "dt_s": 0.002,
+  "ticks": 2500,
+  "support": "Virtual carry grip resists rotation only. Wheels support all weight.",
+  "peak_grip_moment_Nm": 1.0337209407612546,
+  "warnings": 0,
+  "knee_lower_rad": {
+    "L": -1.3697100906376276,
+    "R": -1.3697100906376276
+  },
+  "settled_knee_rad": {
+    "L": -1.369710099861191,
+    "R": -1.3697100746260558
+  },
+  "CAD_mm": 338.8276467299939,
+  "highest_mesh": "spring_R",
+  "folded_z_height_mm": 338.691305306682,
+  "settled_span_mm": 5.32600734004518e-06,
+  "wheel_tangent_height_mm": 338.82015101573444,
+  "settled_samples": 20,
+  "max_settled_joint_speed_SI": 0.0002641580877234473,
+  "self_collisions": 0,
+  "tested_pairs_per_tick": 455,
+  "min_gap_mm": 1.0499999999995513,
+  "collision_scope": "All distinct-body MJCF collision primitives by signed distance, plus solver contacts. Not full B-Rep.",
+  "visuals": 246,
+  "below_floor_visual_only_mm": {
+    "loom_hip_L": -12.434675551535799,
+    "loom_hip_R": -12.434677233595215,
+    "shank_L_wire": -14.980954319097412,
+    "shank_R_wire": -14.980958164687548
+  },
+  "measurement": "Floor-to-highest transformed mesh vertex. Wheel tangent removes soft contact compression. Frozen standing cable visuals do not deform like CAD looms.",
+  "passed": true
+}

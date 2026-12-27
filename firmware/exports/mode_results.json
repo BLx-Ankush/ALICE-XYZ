@@ -1,0 +1,36 @@
+{
+  "modes": {
+    "Standing balance": {
+      "ticks": 1500,
+      "pitch_rad": 0.023335669721147097
+    },
+    "0 W park / virtual detents": {
+      "ticks": 1000,
+      "peak_motor_command": 0,
+      "stand_contact": true,
+      "passive_detents_assumed": true
+    },
+    "250 g lift + hip counter-lean": {
+      "ticks": 650,
+      "lift_mm": 31.915380300284845,
+      "counterlean_rad": -0.21804599101148456
+    },
+    "Stewart gaze circle + antenna wiggle": {
+      "ticks": 1600,
+      "rod_constraints": 6,
+      "pitch_yaw_antenna_span_rad": [
+        0.12267274218372069,
+        0.2789861318563224,
+        0.7126915612463892,
+        0.7128002551089532
+      ]
+    },
+    "Carry pod / virtual grip": {
+      "ticks": 2500,
+      "height_mm": 338.69130530376634,
+      "tangent_mm": 338.82015101286146
+    }
+  },
+  "source_sha256": "f1535b39bb6fed400dadcf38902059bd85507347f0a5357faaee3119223f13db",
+  "passed": true
+}

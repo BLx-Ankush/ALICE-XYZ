@@ -13,6 +13,7 @@ ARM_START = np.tile([2.37, 0., 1.65, .011], 2)
 TOFS = ('FL', 'FR', 'RL', 'RR')
 RAY_MASK = np.array([1, 0, 0, 0, 0, 0], np.uint8)
 TERRAIN = ('flat', 'pit', 'stair', 'slope', 'curb', 'bump')
+PIT_EDGE = 1.55
 
 
 def arena(terrain, payload=False):
@@ -38,11 +39,9 @@ def arena(terrain, payload=False):
                       contype='1', conaffinity='6', friction='1.1 .002 .001')
 
     if terrain == 'pit':
-        # ±220 mm to lips, 180 mm drop, 300 mm wide pits on either side.
-        box('island', 0, 0, -.12, .22, 1., .12)
-        box('lower', 0, 0, -.30, 3., 1., .12)
-        for sign in (-1, 1):
-            box('bank'+str(sign), sign*1.52, 0, -.12, 1., 1., .12)
+        # Room for a rolling approach with oblique optics and a 180 mm drop.
+        box('island', 0, 0, -.12, PIT_EDGE, 2., .12)
+        box('lower', 0, 0, -.30, 5., 2., .12)
     elif terrain == 'slope':
         box('banked', 0, 0, -.12/np.cos(.05), 3., 1., .12, .05)
     else:

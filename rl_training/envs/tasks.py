@@ -6,6 +6,7 @@ import mujoco as mj
 from cad import stewart_ik as ik
 from .core import AliceBase, rpy
 from .plant import ARM_START, JAWS, WHEELS
+from .optical import safe_speed, SPEED, SHORT_RANGE_SPEED
 
 
 class AliceLocomotionBalanceEnv(AliceBase):
@@ -15,9 +16,20 @@ class AliceLocomotionBalanceEnv(AliceBase):
         super().__init__(6, terrain, **kwargs)
 
     def reset_task(self, options):
-        self.speed = options.get('speed', self.np_random.uniform(-.25, .5))
+        self.limited_view = bool(options.get('limited_view', False))
+        if self.limited_view and self.terrain != 'pit':
+            raise ValueError('limited_view is a pit fault fixture')
+        self.request = options.get('speed', self.np_random.uniform(-.25, .5))
         self.yaw_rate = options.get('yaw_rate', 0.)
         self.start_x = self.data.qpos[0]
+
+    def sample(self):
+        super().sample()
+        limit = safe_speed(self.vx)
+        self.overspeed = abs(self.vx) > limit
+        self.speed_limit = min(limit, SHORT_RANGE_SPEED if self.limited_view else SPEED)
+        self.speed = (0. if self.brake or not self.cliff.completed.all()
+                      else np.clip(self.request, -self.speed_limit, self.speed_limit))
 
     def set_target(self, action):
         self.command[:6] = action * [.30, .30, 1., .30, .30, 1.]

@@ -47,7 +47,7 @@
     ],
     "dual_oled_happy": true,
     "dual_oled_hungry": true,
-    "sha256": "e815c8702b90e52001418b4b46e9706d5eb4c5bf196164b654e5aec13b95e49e"
+    "sha256": "b4e09f4966d8cb619cd74bd5b03d108d03a5533bb2596c702d7eb6c068291ef0"
   },
   "sha256": {
     ".cache/platformio/build/torso_wokwi/firmware.bin": "30c76619b839161e976a38aa6ba446e1e3e91e47fb827e1efc8786a12060e9af",

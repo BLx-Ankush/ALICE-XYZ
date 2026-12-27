@@ -25,6 +25,9 @@ def build(target):
         stage.mkdir(parents=True,exist_ok=True)
         for ext in ['.elf','.bin']:shutil.copyfile(root/('firmware'+ext),stage/('firmware'+ext))
     result=dict(exit=run.returncode,warnings=len(re.findall(r'(?im)\bwarning\s*:',text)),errors=len(re.findall(r'(?im)\berror\s*:',text)),platformio_core=str(PLATFORMIO_CORE_DIR),sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.glob("firmware.*") if p.suffix in (".elf",".bin")})
+    inputs=[project/'platformio.ini',*sorted((project/'src').rglob('*')),*sorted((F/'shared_protocol').glob('*.h'))]
+    result['sources']={p.relative_to(F.parent).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
+                       for p in inputs if p.is_file() and p.suffix in ('.cpp','.h','.ini')}
     result['pass']=run.returncode==result['warnings']==result['errors']==0 and len(result['sha256'])==2
     (F/'exports'/(target+'_build.json')).write_text(json.dumps(result,indent=2))
     return result['pass']

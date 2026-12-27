@@ -4,13 +4,28 @@
 #include <SPI.h>
 #include "locomotion_policy_runner.h"
 #ifndef ALICE_WOKWI
-#include <VL53L1X.h>
-VL53L1X tof[4];
+#include <vl53l5cx_class.h>
 #endif
+#include "cliff.h"
 using namespace alice;
 namespace {
 constexpr int shutdownPin[]={21,47,48,45}, pwm[]={6,40},dir[]={7,41},brk[]={15,42},encA[]={38,1},encB[]={39,2};
 constexpr int CS_IMU=10,IMU_INT1=14,VBAT_ADC=3,USB_PRESENT=35;
+#ifndef ALICE_WOKWI
+VL53L5CX tof[]={{&Wire,shutdownPin[0]},{&Wire,shutdownPin[1]},{&Wire,shutdownPin[2]},{&Wire,shutdownPin[3]}};
+VL53L5CX_ResultsData frame;
+float up[3]={0,0,1};
+// CAD optical axes in pelvis coordinates. Confirm zone order and FoV on each module.
+int projectZone(int i,int z,int mm,const float *g){
+ constexpr float axis[][3]={{.779060f,.253132f,-.573576f},{.779060f,-.253132f,-.573576f},
+  {-.694680f,-.434084f,-.573576f},{-.694680f,.434084f,-.573576f}};
+ constexpr float tangent[]={-.303347f,-.098491f,.098491f,.303347f};
+ const float *a=axis[i];
+ const float u=tangent[z%4],v=tangent[z/4],sx=a[1]/.819152f,sy=-a[0]/.819152f;
+ float dot=g[0]*(a[0]+u*sx-v*a[2]*sy)+g[1]*(a[1]+u*sy+v*a[2]*sx)+g[2]*(a[2]-.819152f*v);
+ return mm>0&&dot<0?int(lroundf(-mm*dot/sqrtf(1+u*u+v*v)-(i<2?80.444f:77.444f))):0;
+}
+#endif
 SPIClass imu(FSPI);
 volatile int32_t count[2];
 void IRAM_ATTR left(){count[0]+=digitalRead(39)?1:-1;}
@@ -23,7 +38,7 @@ constexpr bool virtualDrive=true;
 // The frozen release has no qualified wheel polarity, shaft offsets or stand contact switch.
 constexpr bool virtualDrive=false;
 #endif
-struct Sample {int mm[4]={};uint32_t seen[4]={},power=0;float v=0,amps=0,soc=-1;};
+struct Sample {int margin2=0;int mm[4]={};uint32_t seen[4]={},power=0;float v=0,amps=0,soc=-1;};
 Sample shared;
 portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
 bool devices=false,canOK=false;
@@ -42,28 +57,42 @@ bool startTof(int i){
  Wire.beginTransmission(0x29);Wire.write(uint8_t(0));Wire.write(uint8_t(1));Wire.write(uint8_t(0x30+i));
  return Wire.endTransmission()==0;
 #else
- tof[i].setTimeout(60);
- if(!tof[i].init())return false;
- tof[i].setAddress(0x30+i);
- if(!tof[i].setDistanceMode(VL53L1X::Short)||!tof[i].setMeasurementTimingBudget(20000))return false;
- tof[i].startContinuous(22);return true;
+ auto &t=tof[i];
+ return !t.begin()&&!t.init_sensor((0x30+i)<<1)&&
+  !t.vl53l5cx_set_resolution(VL53L5CX_RESOLUTION_4X4)&&
+  !t.vl53l5cx_set_ranging_mode(VL53L5CX_RANGING_MODE_CONTINUOUS)&&
+  !t.vl53l5cx_set_ranging_frequency_hz(60);
 #endif
 }
 void sensors(void*){
  Sample s;Battery battery;uint32_t last=0;
  for(;;){
   for(int i=0;i<4;i++){
-   int range=0;
+   int zones[16]={};
 #ifdef ALICE_WOKWI
+   static uint8_t seq[4]={};
    Wire.beginTransmission(0x30+i);Wire.write(uint8_t(0));Wire.write(uint8_t(0x96));
-   if(!Wire.endTransmission(false)&&Wire.requestFrom(uint8_t(0x30+i),size_t(2),true)==2){
-    int msb=Wire.read();range=msb*256+Wire.read();
+   if(!Wire.endTransmission(false)&&Wire.requestFrom(uint8_t(0x30+i),size_t(19),true)==19){
+    uint8_t next=Wire.read();
+    for(int z=0;z<16;z++)zones[z]=2*Wire.read();
+    int moving=Wire.read(),margin=Wire.read();
+    if(i==0&&!moving&&margin>0)s.margin2=margin;
+    if(next==seq[i])continue; // rereading a held frame never renews freshness
+    seq[i]=next;
    }
 #else
-   if(!tof[i].dataReady())continue;
-   int raw=tof[i].read(false);
-   if(tof[i].ranging_data.range_status==VL53L1X::RangeValid)range=raw-(i<2?82:79);
+   uint8_t ready=0;
+   if(!tof[i].vl53l5cx_check_data_ready(&ready)){
+    if(!ready)continue;
+    if(!tof[i].vl53l5cx_get_ranging_data(&frame)){
+     float g[3];
+     portENTER_CRITICAL(&mux);memcpy(g,up,sizeof(g));portEXIT_CRITICAL(&mux);
+     for(int z=0;z<16;z++)if(frame.target_status[z]==5||frame.target_status[z]==9)
+       zones[z]=projectZone(i,z,frame.distance_mm[z],g);
+    }
+   }
 #endif
+   int range=cliffRange(zones);
    s.mm[i]=range;s.seen[i]=micros();
    portENTER_CRITICAL(&mux);
    shared.mm[i]=range;shared.seen[i]=s.seen[i];
@@ -104,19 +133,31 @@ void step(uint32_t now,bool overdue){
  const float gx=be(b+6)*.00106526f,gy=be(b+8)*.00106526f,gz=be(b+10)*.00106526f;
  static float pitch=0,roll=0;
  pitch=.98f*(pitch+.002f*gy)+.02f*x.pitch;roll=.98f*(roll+.002f*gx)+.02f*x.roll;
+#ifndef ALICE_WOKWI
+ float g[]={-sinf(pitch),cosf(pitch)*sinf(roll),cosf(pitch)*cosf(roll)};
+ portENTER_CRITICAL(&mux);memcpy(up,g,sizeof(g));portEXIT_CRITICAL(&mux);
+#endif
  Frame f;uint16_t id;
  for(int i=0;canOK&&i<4&&receive(id,f);i++)if(id==INTENT)intent.accept(id,f,now);
  x.link=intent.fresh(now);
  x.vel=intent.last.get(0)*.001f;x.yaw=intent.last.get(2)*.001f;x.owner=intent.last.d[4]&1;
  static bool fold=false;if(x.link&&(intent.last.d[4]&2))fold=true;x.fold=fold;
 #ifdef ALICE_WOKWI
- x.link=true;x.vel=.15f;
+ x.link=true;x.vel=.80f; // deliberate over-request
  static uint32_t deployed=0;
  if(safety.mode==MODE_AUTO_PARK_0W&&!deployed)deployed=now;
  x.supported=deployed&&now-deployed>250000;
 #endif
+ static int32_t prev[2]={};
+ static float speed=0;
+ int32_t l=count[0],r=count[1];speed=.9f*speed+.1f*((l-prev[0])+(r-prev[1]))*.055f*6.283185f/(2*.002f*1024);
+ prev[0]=l;prev[1]=r;
+ // Full-view stress fixture. Default preview assumes only 80 mm of reliable range.
+ const float limit=fminf(speedLimit(speed),virtualDrive?.35f:.15f);
+ x.vel=clip(x.vel,-limit,limit);
+ x.sensors&=fabsf(speed)<=limit&&fabsf(pitch+.020f*gy)<=.52f;
  safety.step(x);
- static float a[6]={};static int32_t prev[2]={};
+ static float a[6]={};
  if(safety.brake)wheels(true,a);
 #ifdef ALICE_WOKWI
  const uint32_t brakeAt=micros();
@@ -126,9 +167,6 @@ void step(uint32_t now,bool overdue){
  if(prior&&now-prior>maxPeriod)maxPeriod=now-prior;
  prior=now;
 #endif
- static float speed=0;
- int32_t l=count[0],r=count[1];speed=.9f*speed+.1f*((l-prev[0])+(r-prev[1]))*.055f*6.283185f/(2*.002f*1024);
- prev[0]=l;prev[1]=r;
  float obs[12]={pitch,roll,gy,gx,speed,safety.velocity,gz,safety.yaw};
  for(int i=0;i<4;i++)obs[8+i]=(x.mm[i]-100)/180.f;
  static uint32_t policyAt=0;
@@ -147,8 +185,8 @@ void step(uint32_t now,bool overdue){
   targets[0]+=lean;targets[2]+=lean;
  }
  if(safety.mode==MODE_AUTO_PARK_0W){targets[0]=targets[2]=.687014f;targets[1]=targets[3]=-.308741f;targets[4]=-1.710423f;}
- // CAD asks for -1.369710 rad. Respect frozen -1.32 rad travel and withhold lock.
- if(safety.mode==MODE_FOLD_TO_CARRY){targets[0]=targets[2]=.684855f;targets[1]=targets[3]=-1.32f;}
+ // Same travel as the runtime CAD fold. Lock still needs independent feedback.
+ if(safety.mode==MODE_FOLD_TO_CARRY){targets[0]=targets[2]=.684855f;targets[1]=targets[3]=-1.36971009f;}
  // Always retain computed outputs for a debugger without enabling hardware actuation.
  static volatile float preview[5] __attribute__((used));
  for(int j=0;j<5;j++)preview[j]=targets[j];
@@ -163,12 +201,17 @@ void step(uint32_t now,bool overdue){
  }
 #ifdef ALICE_WOKWI
  static int phase=0;
- if(phase==0&&safety.mode==NORMAL&&x.mm[0]==100){Serial.println("BOOT PELVIS OK");phase++;}
+ if(phase==0&&safety.mode==NORMAL&&x.mm[0]==100){Serial.printf("APPROACH_MM_S=%d\n",int(safety.velocity*1000));Serial.println("BOOT PELVIS OK");phase++;}
  if(phase==1&&(safety.flags&FRONT)&&safety.brake&&dropUs){
   uint32_t us=brakeAt-dropUs;Serial.printf("SAMPLE_TO_BRAKE=%lu\n",(unsigned long)(brakeAt-s.seen[0]));Serial.printf("CLIFF BRAKE us=%lu\n",(unsigned long)us);
-  if(us<10000)phase++;
+  if(us>=16700&&us<=40000)phase++;
  }
- if(phase==2&&x.gravity<.45f&&safety.tuck&&safety.brake){Serial.println("PICKUP BRAKE");phase++;}
+ static bool stopped=false;
+ if(phase==2&&!stopped&&s.margin2>0){
+  Serial.printf("MARGIN_X2=%d ZERO SPEED BEFORE EDGE\n",s.margin2);
+  stopped=true;
+ }
+ if(phase==2&&stopped&&x.gravity<.45f&&safety.tuck&&safety.brake){Serial.println("PICKUP BRAKE");phase++;}
  if(phase==3&&safety.mode==MODE_HUNGRY_SEEK_OWNER&&!safety.allow_heavy_arm_lift){Serial.println("HUNGRY LIFT=0");phase++;}
  if(phase==4&&safety.mode==MODE_AUTO_PARK_0W&&targets[4]<-1.7f){Serial.println("PARK DEPLOY");phase++;}
  if(phase==5&&(safety.flags&PARKED)){for(unsigned k=0;k<tick_audit::calls&&k<4;k++){Serial.printf("CALL_SITE=%08lx\n",(unsigned long)tick_audit::origin[k]);}Serial.printf("ALLOCATIONS=%lu\n",(unsigned long)tick_audit::calls);Serial.printf("TICKS=%lu ELAPSED_US=%lu MAX_US=%lu MISSED=%lu\n",(unsigned long)cycles,(unsigned long)(now-start),(unsigned long)maxPeriod,(unsigned long)late);Serial.println("PELVIS PASS");phase++;}
@@ -191,7 +234,7 @@ void setup(){
 #else
  pinMode(USB_PRESENT,INPUT);canOK=canStart();
 #endif
- Wire.begin(SDA_PIN,SCL_PIN,400000);Wire.setTimeOut(4);
+ Wire.begin(SDA_PIN,SCL_PIN,1000000);Wire.setTimeOut(8);
  for(int p:shutdownPin){pinMode(p,OUTPUT);digitalWrite(p,LOW);}
  pinMode(IMU_INT1,INPUT);pinMode(VBAT_ADC,INPUT);
  pinMode(CS_IMU,OUTPUT);digitalWrite(CS_IMU,HIGH);imu.begin(12,13,11,10);
@@ -200,6 +243,15 @@ void setup(){
  v=0x0f;icm(0x4f,&v,1,false);v=0x0f;icm(0x50,&v,1,false);
  bool power=inaStart(16000);ok&=power;Serial.printf("INA=%d\n",power);
  for(int i=0;i<4;i++){bool got=startTof(i);ok&=got;Serial.printf("TOF %02x=%d\n",0x30+i,got);}
+#ifndef ALICE_WOKWI
+ // Start each pair a half period apart. Actual phase drift requires bench measurement.
+ for(int i=0;ok&&i<4;i+=2){
+  uint32_t start=micros();
+  ok=!tof[i].vl53l5cx_start_ranging();
+  while(micros()-start<8350)delayMicroseconds(5);
+  ok&=!tof[i+1].vl53l5cx_start_ranging();
+ }
+#endif
  sts.begin();
  for(int i=1;i<=5;i++){bool got=sts.ping(i);ok&=got;Serial.printf("STS %d=%d\n",i,got);}
  devices=ok&&audit;

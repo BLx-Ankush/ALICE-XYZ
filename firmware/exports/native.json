@@ -6,6 +6,7 @@
   "max_error_rad": 8.971678351177292e-06,
   "reference": "cad/stewart_ik.py alphas_deg rounded to 0.001 degrees",
   "checks": [
+    "401 signed speed bounds, invalid speed, 4/16 zone quorum and invalid zone",
     "front and rear veto at >35 mm",
     "absent range",
     "airborne and roll",

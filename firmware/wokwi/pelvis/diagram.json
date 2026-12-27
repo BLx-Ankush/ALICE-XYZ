@@ -204,6 +204,30 @@
       "trace:D5",
       "gray",
       []
+    ],
+    [
+      "tof_cliff:LEFT",
+      "trace:D6",
+      "gray",
+      []
+    ],
+    [
+      "tof_cliff:RIGHT",
+      "trace:D7",
+      "gray",
+      []
+    ],
+    [
+      "esp:15",
+      "tof_cliff:BL",
+      "gray",
+      []
+    ],
+    [
+      "esp:42",
+      "tof_cliff:BR",
+      "gray",
+      []
     ]
   ],
   "dependencies": {}

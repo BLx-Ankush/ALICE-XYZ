@@ -1,6 +1,6 @@
 {
-  "status": "VIRTUAL_TESTS_PASSED_WITH_HOLDS",
-  "gate3_complete": false,
+  "status": "VIRTUAL_VERIFIED_READY_FOR_GATE4",
+  "gate3_complete": true,
   "hardware_release": false,
   "physical_flash": false,
   "integrity": {
@@ -33,44 +33,185 @@
   },
   "ik_max_rad": 8.971678351177292e-06,
   "fold": {
-    "knees": {
-      "L": {
-        "needed_rad": -1.369710090637624,
-        "lower_limit_rad": -1.32,
-        "limited_rad": -1.32,
-        "hip_height_difference_mm": 5.715982711180402,
-        "reachable": false
-      },
-      "R": {
-        "needed_rad": -1.369710090637624,
-        "lower_limit_rad": -1.32,
-        "limited_rad": -1.32,
-        "hip_height_difference_mm": 5.715982711180402,
-        "reachable": false
-      }
+    "mode": "MODE_FOLD_TO_CARRY",
+    "solver": "4.2.0",
+    "source_sha256": "d11dd57806483132a22176b9860ec7d89944ee5ecad07ea2d68bb35d802e7c36",
+    "mjcf_sha256": "db735ae0a69e5fb88b291d11d4cbe25ac27b254640ea942549bf257a8393a2c6",
+    "audit_sha256": "82d437e0baeb60a3b3de617a725f38e000311438664a5c4ae7be7aad1b0dff5d",
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "dt_s": 0.002,
+    "ticks": 2500,
+    "support": "Virtual carry grip resists rotation only. Wheels support all weight.",
+    "peak_grip_moment_Nm": 1.0337209407612546,
+    "warnings": 0,
+    "knee_lower_rad": {
+      "L": -1.3697100906376276,
+      "R": -1.3697100906376276
     },
-    "gate1_CAD_mm": 338.8276467299939,
-    "estimated_mm_at_limited_travel": 344.5436294411743,
-    "method": "FK at CAD fold hip angle with wheel tangent to a flat floor, unchanged upper pose. Estimate only. Lock, support and pack draw have no physical feedback in this verification."
+    "settled_knee_rad": {
+      "L": -1.369710099861191,
+      "R": -1.3697100746260558
+    },
+    "CAD_mm": 338.8276467299939,
+    "highest_mesh": "spring_R",
+    "folded_z_height_mm": 338.691305306682,
+    "settled_span_mm": 5.32600734004518e-06,
+    "wheel_tangent_height_mm": 338.82015101573444,
+    "settled_samples": 20,
+    "max_settled_joint_speed_SI": 0.0002641580877234473,
+    "self_collisions": 0,
+    "tested_pairs_per_tick": 455,
+    "min_gap_mm": 1.0499999999995513,
+    "collision_scope": "All distinct-body MJCF collision primitives by signed distance, plus solver contacts. Not full B-Rep.",
+    "visuals": 246,
+    "below_floor_visual_only_mm": {
+      "loom_hip_L": -12.434675551535799,
+      "loom_hip_R": -12.434677233595215,
+      "shank_L_wire": -14.980954319097412,
+      "shank_R_wire": -14.980958164687548
+    },
+    "measurement": "Floor-to-highest transformed mesh vertex. Wheel tangent removes soft contact compression. Frozen standing cable visuals do not deform like CAD looms.",
+    "passed": true
   },
-  "holds": [
-    "The frozen CAD fold knee delta lies outside both frozen MJCF limits. Carry lock and standby below 2 W remain unproved.",
-    "The VL53L1X build uses 20 ms ranging. Injected ranges test reaction only. Real acquisition cannot satisfy the 10 ms end-to-end target in this configuration.",
+  "virtual_holds": [],
+  "hardware_holds": [
+    "Bench qualification required for VL53L5CX FoV, module orientation, address sequencing, phase drift, I2C throughput, wheel friction, balance and brake lag. The fixture returns normalized zones.",
+    "Wokwi uses a longitudinal brake model without tipping. The firmware overspeed veto uses its command cap. The MuJoCo veto uses the theoretical braking bound. MuJoCo uses active balance recovery. The 0.35 m/s command requires full modeled view. The 80 mm view uses a 0.15 m/s command.",
+    "Carry assumes a stabilizing moment and non-deforming cable visuals. Physical carry lock, gripper offsets, passive park detents and standby below 2 W are unverified.",
     "Hardware actuation stays inhibited. Stand support is emulated. No zero-watt holding or power, SoC, motor and sensor calibration measurements.",
     "The virtual CAN and mic stimuli exercise firmware decoding and synthesized channel timing. TWAI wire arbitration, four real microphones, speaker output and owner identification remain unverified.",
     "Gate 2 physical holds remain active. No physical flashing or load tests."
   ],
-  "report_sha256": "a83f9743613edb1f2e8f7827836fb635e5c745895973d2be146de638cbc8fb63",
+  "report_sha256": "68e62bc22681ab7e7b86c6350dba14edc97584d5959ff6dc192e9454e3914f53",
+  "env_ignored": true,
+  "acquisition": {
+    "frame_us": 16700,
+    "phase_us": 8350,
+    "imu_us": 2000,
+    "zones": 16,
+    "quorum": 4,
+    "nominal_lookahead_mm": 80.0,
+    "budget_ms": 45.0,
+    "friction": 0.3,
+    "command_cap_m_s": 0.35,
+    "fallback_cap_m_s": 0.15,
+    "steady_bound_m_s": 0.5664348228032171,
+    "overspeed_veto": true,
+    "pitch_and_drop_veto": true
+  },
+  "cliff_runs": {
+    "front": {
+      "drop_mm": 172.79118113989514,
+      "raw_tick": 1934,
+      "brake_tick": 1946,
+      "command_cap_m_s": 0.35,
+      "masked_until_80mm": false,
+      "approach_m_s": 0.3695006955857372,
+      "time_to_braking_torque_upper_bound_ms": 26.0,
+      "wheel_torque_Nm": [
+        -0.95,
+        -0.95
+      ],
+      "sighting_margin_mm": 549.1179339286971,
+      "peak_forward_excursion_mm": 130.61427228454338,
+      "axle_margin_mm": 418.50366164415374,
+      "final_speed_m_s": -3.645963628601329e-08,
+      "peak_recovery_body_speed_m_s": 0.5001163609783408,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 9.139890351573644e-06,
+      "settled_drift_mm": 0.0012985715174274048
+    },
+    "rear": {
+      "drop_mm": 177.64359547298668,
+      "raw_tick": 1601,
+      "brake_tick": 1612,
+      "command_cap_m_s": 0.35,
+      "masked_until_80mm": false,
+      "approach_m_s": 0.37500008897969184,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
+      "wheel_torque_Nm": [
+        0.95,
+        0.95
+      ],
+      "sighting_margin_mm": 471.3317543709661,
+      "peak_forward_excursion_mm": 130.66417201514645,
+      "axle_margin_mm": 340.6675823558196,
+      "final_speed_m_s": -5.687817913057384e-07,
+      "peak_recovery_body_speed_m_s": 0.5059459149741005,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 9.217155779433884e-06,
+      "settled_drift_mm": 0.0012919705230096667
+    },
+    "front_80mm": {
+      "drop_mm": 172.77407287232884,
+      "raw_tick": 2678,
+      "brake_tick": 2689,
+      "command_cap_m_s": 0.15,
+      "masked_until_80mm": true,
+      "approach_m_s": 0.15644570333225755,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
+      "wheel_torque_Nm": [
+        -0.6551671638115897,
+        -0.655168557807166
+      ],
+      "sighting_margin_mm": 79.73680692710494,
+      "peak_forward_excursion_mm": 53.545963175896105,
+      "axle_margin_mm": 26.19084375120884,
+      "final_speed_m_s": 3.946315809130141e-07,
+      "peak_recovery_body_speed_m_s": 0.2137674748430812,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 3.856292249010893e-06,
+      "settled_drift_mm": 0.0005180286042349991
+    },
+    "rear_80mm": {
+      "drop_mm": 177.6506869140506,
+      "raw_tick": 1634,
+      "brake_tick": 1645,
+      "command_cap_m_s": 0.15,
+      "masked_until_80mm": true,
+      "approach_m_s": 0.16258647032319168,
+      "time_to_braking_torque_upper_bound_ms": 24.0,
+      "wheel_torque_Nm": [
+        0.6808077088196787,
+        0.6808123895337415
+      ],
+      "sighting_margin_mm": 79.69808931160172,
+      "peak_forward_excursion_mm": 55.5172657509988,
+      "axle_margin_mm": 24.180823560602917,
+      "final_speed_m_s": 1.439120288089928e-07,
+      "peak_recovery_body_speed_m_s": 0.22145393752803827,
+      "settled_window_ms": 500,
+      "settled_max_abs_speed_m_s": 3.94939468146592e-06,
+      "settled_drift_mm": 0.0005305064334493181
+    }
+  },
+  "chip_stop": {
+    "margin_mm": 45.0,
+    "zero_speed": true,
+    "method": "2 kHz Wokwi integrator, both brake GPIOs, margin quantized in 0.5 mm steps"
+  },
+  "demo_modes": [
+    "Standing balance",
+    "0 W park / virtual detents",
+    "250 g lift + hip counter-lean",
+    "Stewart gaze circle + antenna wiggle",
+    "Carry pod / virtual grip"
+  ],
+  "mujoco_regressions_passed": 7,
   "metrics": {
     "pelvis": {
-      "frequency_hz": 499.9919,
-      "max_interval_us": 2079,
+      "frequency_hz": 500.0031,
+      "max_interval_us": 2348,
       "tick_allocations": 0,
       "latency_us": [
-        2063
+        35979
       ],
       "logic_analyzer": {
-        "decoded_valid_commands": 1862,
+        "decoded_valid_commands": 1865,
         "ping_ids": [
           1,
           2,
@@ -79,16 +220,43 @@
           5
         ],
         "cliff_to_brakes_us": [
-          2037.367,
-          2058.092
+          35986.884,
+          35989.409
         ],
         "pickup_to_brakes_us": [
-          125.387,
-          131.733
+          212.875,
+          215.354
         ],
+        "optics": {
+          "frame_us": 16700.0,
+          "phase_us": 8350.0,
+          "max_clock_error_us": 0.0,
+          "full_drop_frame_us": 33350.0,
+          "frames": [
+            222,
+            222
+          ]
+        },
+        "frame_to_brakes_us": [
+          2636.884,
+          2639.409
+        ],
+        "cliff_stop": {
+          "model": "VCD brake pins + constant friction, flat ground",
+          "speed_m_s": 0.35,
+          "mu_min": 0.3,
+          "lookahead_mm": 80,
+          "brake_lag_us": 5000,
+          "pipeline_us": 40989.409,
+          "stop_us": 159915.675,
+          "residual_m_s": 0,
+          "wheel_margin_mm": 44.8416,
+          "brakes_held": true
+        },
         "kickstand_requested": true,
+        "park_to_torque_off_us": 254091.808,
         "torque_disabled": true,
-        "sha256": "519ea62aec07f23849297cf1552cdcfab5e291bb93e820ff23dcd7e485283ff8"
+        "sha256": "cd4ccf456bf486d01e916c5160f8961139aa4253196409c7d98af196c665e5ab"
       }
     },
     "torso": {
@@ -131,7 +299,7 @@
         ],
         "dual_oled_happy": true,
         "dual_oled_hungry": true,
-        "sha256": "e815c8702b90e52001418b4b46e9706d5eb4c5bf196164b654e5aec13b95e49e"
+        "sha256": "b4e09f4966d8cb619cd74bd5b03d108d03a5533bb2596c702d7eb6c068291ef0"
       }
     }
   }
